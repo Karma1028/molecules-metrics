@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T08:15:57.370Z",
+  "generatedAt": "2026-11-29T07:50:11.359Z",
   "interests": [
     {
       "id": "football",
@@ -179,7 +179,7 @@
       "link": "https://huggingface.co/papers/2611.33885",
       "date": "2026-11-25T00:00:00.000Z",
       "summary": "3D layout-controlled image editing gives users explicit control over object placement and camera viewpoint. In a sequence of edits, however, the latest image can lose the appearance of an object when it is occluded or leaves view. The target layout specifies where the object shou…",
-      "score": 3,
+      "score": 4,
       "source": "Hugging Face Daily Papers",
       "tags": [
         "photo"
@@ -190,7 +190,7 @@
       "link": "https://huggingface.co/papers/2611.34782",
       "date": "2026-11-25T00:00:00.000Z",
       "summary": "Pretrained visual representations accelerate generative learning by abstracting away appearance and spatial detail. Yet the same abstraction makes the return to pixels far harder, shifting much of the burden onto a larger decoder. We ask why the representation-to-pixel path shoul…",
-      "score": 2,
+      "score": 4,
       "source": "Hugging Face Daily Papers",
       "tags": []
     },
@@ -210,7 +210,7 @@
       "link": "https://huggingface.co/papers/2611.34232",
       "date": "2026-11-25T00:00:00.000Z",
       "summary": "Computer-using agents are increasingly expected to complete realistic user goals rather than isolated GUI actions. However, existing benchmarks typically isolate web, mobile, or desktop environments, leaving it unclear whether a single generalist agent can execute long-horizon wo…",
-      "score": 107,
+      "score": 115,
       "source": "Hugging Face Daily Papers",
       "tags": [
         "ai"
@@ -221,7 +221,7 @@
       "link": "https://huggingface.co/papers/2611.34852",
       "date": "2026-11-25T00:00:00.000Z",
       "summary": "Deep research agents gather information from multiple sources and synthesize it into reports on complex, open-ended questions. Existing benchmarks assess report quality along several dimensions, but lack a dedicated knowledge-centric evaluation of which research directions a repo…",
-      "score": 24,
+      "score": 26,
       "source": "Hugging Face Daily Papers",
       "tags": []
     },
@@ -230,7 +230,7 @@
       "link": "https://huggingface.co/papers/2611.34290",
       "date": "2026-11-25T00:00:00.000Z",
       "summary": "Modern video foundation models generate high-quality short clips, but preserving long-video consistency and correctly depicting event-driven state changes remain challenging. Existing agentic workflows face these challenges because continual planning and repair accumulate context…",
-      "score": 27,
+      "score": 29,
       "source": "Hugging Face Daily Papers",
       "tags": [
         "ai"
@@ -241,7 +241,7 @@
       "link": "https://huggingface.co/papers/2611.34813",
       "date": "2026-11-25T00:00:00.000Z",
       "summary": "Video generation models are increasingly evaluated as visual reasoners: given a first frame and a natural-language prompt, can the model produce the video in which the specified task is carried out? The paradigm is considered advantageous because the reasoning is native to the vi…",
-      "score": 61,
+      "score": 65,
       "source": "Hugging Face Daily Papers",
       "tags": [
         "ai"
@@ -252,7 +252,7 @@
       "link": "https://huggingface.co/papers/2611.34693",
       "date": "2026-11-25T00:00:00.000Z",
       "summary": "Interactive world models must generate video continuously while responding promptly to user actions. Real-time throughput alone leaves input latency unresolved: coarse generation blocks delay action updates, and generation after input adds work to the response path. We introduce…",
-      "score": 21,
+      "score": 22,
       "source": "Hugging Face Daily Papers",
       "tags": []
     },
@@ -261,7 +261,7 @@
       "link": "https://huggingface.co/papers/2611.34457",
       "date": "2026-11-25T00:00:00.000Z",
       "summary": "Recent video generators produce realistic videos, yet controlling how scenes unfold remains challenging. Structural proxies, such as animated 3D blockouts, guide generation by specifying scene layout, motion, camera behavior, and event order. However, these coarse inputs leave de…",
-      "score": 36,
+      "score": 37,
       "source": "Hugging Face Daily Papers",
       "tags": [
         "photo"
@@ -272,7 +272,7 @@
       "link": "https://huggingface.co/papers/2611.34051",
       "date": "2026-11-25T00:00:00.000Z",
       "summary": "Linear attention offers an efficient solution for long-sequence modeling via linear complexity and fixed-size recurrent states. Gated DeltaNet-2 (GDN-2) introduces independent channel-wise control over erasure and writing, enhancing state-update expressiveness and in-context retr…",
-      "score": 129,
+      "score": 137,
       "source": "Hugging Face Daily Papers",
       "tags": []
     },
@@ -281,7 +281,7 @@
       "link": "https://huggingface.co/papers/2611.32238",
       "date": "2026-11-24T00:00:00.000Z",
       "summary": "Agent-orchestrated robot systems combine the general reasoning capability of multimodal agents with the precise physical control of learned visuomotor policies. Yet such systems often fail at the moment of handoff: a policy is reliable only from a limited set of start states, whi…",
-      "score": 7,
+      "score": 8,
       "source": "Hugging Face Daily Papers",
       "tags": [
         "ai"
@@ -292,7 +292,7 @@
       "link": "https://huggingface.co/papers/2611.32993",
       "date": "2026-11-24T00:00:00.000Z",
       "summary": "Structured clinical decisions from volumetric computed tomography (CT) require anatomically grounded predictions and calibrated confidence estimates. However, existing 3D medical multimodal models often suffer from uncalibrated autoregressive decoding and shortcut reliance on irr…",
-      "score": 3,
+      "score": 5,
       "source": "Hugging Face Daily Papers",
       "tags": []
     },
@@ -301,7 +301,7 @@
       "link": "https://huggingface.co/papers/2611.30025",
       "date": "2026-11-23T00:00:00.000Z",
       "summary": "Conventional artificial neurons separate spatial feature aggregation from continuous physical time, limiting their ability to model irregular observations. We introduce the Damped Atomic Wave Integration Neuron (DAWIN), a continuous-time primitive for replacing standard neural la…",
-      "score": 2,
+      "score": 3,
       "source": "Hugging Face Daily Papers",
       "tags": [
         "ai"
@@ -312,7 +312,7 @@
       "link": "https://huggingface.co/papers/2611.30723",
       "date": "2026-11-23T00:00:00.000Z",
       "summary": "Speech language models (LMs) generate speech as sequences of discrete tokens. Their tokenizer must therefore preserve both acoustic detail and linguistic content at a low bitrate. Semantic-enhanced tokenizers may lose acoustic detail, whereas acoustic-oriented tokenizers retain a…",
-      "score": 2,
+      "score": 3,
       "source": "Hugging Face Daily Papers",
       "tags": []
     },
@@ -321,7 +321,7 @@
       "link": "https://huggingface.co/papers/2611.30494",
       "date": "2026-11-23T00:00:00.000Z",
       "summary": "As large language models (LLMs) are used in more and more new tasks, context engineering becomes a fundamental method to efficiently steer LLMs by constructing instruction prompts or metadata without intensive training. A growing number of LLM context engineering (LCE) approaches…",
-      "score": 4,
+      "score": 7,
       "source": "Hugging Face Daily Papers",
       "tags": [
         "ai"
@@ -332,7 +332,7 @@
       "link": "https://huggingface.co/papers/2611.31516",
       "date": "2026-11-23T00:00:00.000Z",
       "summary": "Initialization-free bundle adjustment (InitFree BA) aims to jointly recover camera poses and scene structure without requiring an initial global estimate. It is a very challenging problem, especially compared to traditional BA where a good estimation is assumed. While recent meth…",
-      "score": 1,
+      "score": 2,
       "source": "Hugging Face Daily Papers",
       "tags": [
         "photo"
@@ -341,33 +341,33 @@
   ],
   "news": [
     {
-      "title": "Vitor Roque opens fire on Barcelona: 'They didn't talk to me' - Goal.com",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQXNpTU81UEZMX2RCNnoxUjJHbF9WVUhDNUxZb213Wi03LTZuNkxMOXFFTDd5WWhlbzZoZDJPUEhsbU5McGFwOWlvd082ZTdBandzREVDSHF5c2xfc3FXb0FuaXh1WENWaFJvNmJ0Y3U2bkFKWVBTUmpVWXV3dkJCVmZmVTZjSWlNUmhfTDh3bDI3YU8td1B0MUFweXhjVWFmNS0tUjJ1el9GcGFpc0RV?oc=5",
-      "date": "2026-11-28T08:06:48.000Z",
-      "summary": "Vitor Roque opens fire on Barcelona: 'They didn't talk to me'&nbsp;&nbsp;Goal.com",
-      "source": "Google News",
+      "title": "The Beach Boys’ Mike Love Dies at 85",
+      "link": "https://pitchfork.com/story/the-beach-boys-mike-love-dies-at-85/",
+      "date": "2026-11-29T04:48:23.000Z",
+      "summary": "A co-founder of the legendary group, Love had a contentious relationship with his bandmates for decades",
+      "source": "Pitchfork",
       "tags": [
-        "football"
+        "music"
       ]
     },
     {
-      "title": "How will Barcelona line up against Deportivo in their next La Liga match? - Barca Blaugranes",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYkdpZnNKQnRXSFFTVnV5a2VGMlBhVE16ZzBRdzhfZXdvR0Z1OTNybU5iVExWMjJBVEYtU3IzWnozTWlkc0p2ZWl3dXZEcHYwTHFMcE1yc25hb1IwQ283OTJhbkRLSllBVlBIVS1xdFVuZjVrOVhIWTVNdUx6dnRwNGU5OUJZQUo5Z3NfNmZIUGpkbGxyYTdPMTNmUHdhVDczNW9V?oc=5",
-      "date": "2026-11-28T08:00:00.000Z",
-      "summary": "How will Barcelona line up against Deportivo in their next La Liga match?&nbsp;&nbsp;Barca Blaugranes",
-      "source": "Google News",
+      "title": "What It’s Actually Like to Shoot With Viltrox’s 35-Pound, $100,000 Cinema Lenses",
+      "link": "https://petapixel.com/2026/11/28/what-its-actually-like-to-shoot-with-viltroxs-35-pound-100000-cinema-lenses/",
+      "date": "2026-11-28T15:00:01.000Z",
+      "summary": "For the last couple of years at photo and video trade shows, Chinese lens maker Viltrox has always had a pair of very attention-grabbing optics on display: the Luna 30-300mm T4 Zoom 10x ($100,000) and 42-420mm T5.6 Zoom 10x ($100,000). These beefy, incredibly expensive bright whi…",
+      "source": "PetaPixel",
       "tags": [
-        "football"
+        "photo"
       ]
     },
     {
-      "title": "Marc Casado tells Deportivo boss ‘four things that could be useful’ against Barcelona - Barca Blaugranes",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPT2JKTHJfZXg4eGpMWEh3ZjUtN1ZlNGJXeE9iSlBEZ3F4RzRmakJxY3BkU2d0VnVDUGttcVlCR1JHWVBpUkI1TnM1bXItbFJBZkdTMlhqTXNHUk1YTm5GWl9uSmFaU1hZNXVsM2F5VTVWaXpVRHJtRk5oeENWY1dZUURzZV9jNWhxaDZCeDBVUWk0ZFlEQl9QQm5VdzFWc1ZjYlhYMlhyVE5GallLci1xejVzU2lkRnFySlE?oc=5",
-      "date": "2026-11-28T04:00:00.000Z",
-      "summary": "Marc Casado tells Deportivo boss ‘four things that could be useful’ against Barcelona&nbsp;&nbsp;Barca Blaugranes",
-      "source": "Google News",
+      "title": "Photographer Captured Northern England in the 1970s Before It Disappeared",
+      "link": "https://petapixel.com/2026/11/28/photographer-captured-northern-england-in-the-1970s-before-it-disappeared/",
+      "date": "2026-11-28T13:00:01.000Z",
+      "summary": "In the 1970s, Peter Mitchell drove a delivery truck around the British city of Leeds and photographed the city between drops: shopkeepers in their doorways, factory gates, cafés, scrapyards, and terraced streets halfway to demolition. [Read More]",
+      "source": "PetaPixel",
       "tags": [
-        "football"
+        "photo"
       ]
     },
     {
@@ -431,16 +431,6 @@
       ]
     },
     {
-      "title": "Marc Casado sends message to Alejandro Balde and defends Lamine Yamal ahead of Deportivo’s clash with Barcelona - Barca Blaugranes",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWUhRb0ZGNV9XeVJqZkpzS0VVWlFXY0RNVV9nVTJQRWZCUWJsOUVaUk5mVDdJTjhGSktCeXJyTnY3TXZWNWc3enVKQ2NJeENNak1kb1lDMERYd2NoVlJnaFVGSjd0OEotSnlkZTYtY0xyWjhVblJEWXNfTHZ5STRHMFhmWWd0NnZtNlZEU29STTBuS0JoUmVNamVvRGcwZ1RqTG53RkJxRXlnbmUwVzNoejlTUF9JVHg1c3dtQTNlT0w0QQ?oc=5",
-      "date": "2026-11-27T16:00:00.000Z",
-      "summary": "Marc Casado sends message to Alejandro Balde and defends Lamine Yamal ahead of Deportivo’s clash with Barcelona&nbsp;&nbsp;Barca Blaugranes",
-      "source": "Google News",
-      "tags": [
-        "football"
-      ]
-    },
-    {
       "title": "The Killers’ Dave Keuning Survived a “Major Stroke” This Month",
       "link": "https://pitchfork.com/story/the-killers-dave-keuning-survived-a-major-stroke-this-month/",
       "date": "2026-11-27T15:58:32.000Z",
@@ -448,16 +438,6 @@
       "source": "Pitchfork",
       "tags": [
         "music"
-      ]
-    },
-    {
-      "title": "Barcelona loanee invokes Messi: 'Criticism of Yamal makes me laugh' - Goal.com",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORjR3bmpfSjFCN2NfeW95NENjOGNkQUFVRmo2ZjFTVWhYdjFZZGlWV21mRFZ0OXBOUVdtOHh6RjdzSm16eVd4X0ZyaXhOYmV5d1U1akptQmE4UlhXNXZYc1ZVQzV4ZXdvd0dzZndtMkVHdTVnMEdMazJ6ZTJvRjB2QVJIZ29rdG83UUJoSUhQT2ZnQldHNXAtcktaeFloSU50NEtaVlJreklUai10aGp0S0pfSTd2cHM?oc=5",
-      "date": "2026-11-27T15:57:03.000Z",
-      "summary": "Barcelona loanee invokes Messi: 'Criticism of Yamal makes me laugh'&nbsp;&nbsp;Goal.com",
-      "source": "Google News",
-      "tags": [
-        "football"
       ]
     },
     {
@@ -478,56 +458,6 @@
       "source": "PetaPixel",
       "tags": [
         "photo"
-      ]
-    },
-    {
-      "title": "Rodri back with the group as Barça return to work - FC Barcelona Website",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSkFIZmNlYmJScU9NVk5qWEpPVV91bmp1LUZiRzhxMTR0cm4yeXZhVnRZOGRQbV9wZEhSdlZTSmZicEpCZGw4NWZVU25HT2d1ZXp2T1owZl9Bd0M5NEYzN1FwWWVTTUlWVkRNVzkwUjRyVjNZTmZnY0J4aWV3LUpPS0ZlMndnMXNrN0MwTUpQZnIwWXNIbkFHcS04VExZdkltWkhEdHJfaWhoTjZ1amJkUVJVdw?oc=5",
-      "date": "2026-11-27T12:43:49.000Z",
-      "summary": "Rodri back with the group as Barça return to work&nbsp;&nbsp;FC Barcelona Website",
-      "source": "Google News",
-      "tags": [
-        "football"
-      ]
-    },
-    {
-      "title": "Investigation Reveals Who Betrayed Photographer Secretly Documenting Nazi-Occupied France",
-      "link": "https://petapixel.com/2026/11/27/investigation-reveals-who-betrayed-photographer-secretly-documenting-nazi-occupied-france/",
-      "date": "2026-11-27T12:00:54.000Z",
-      "summary": "A new investigation has uncovered how a brave photographer, who risked his life taking hundreds of pictures of Nazi-occupied France, may have been betrayed by two neighbors. [Read More]",
-      "source": "PetaPixel",
-      "tags": [
-        "photo"
-      ]
-    },
-    {
-      "title": "How a Photographer Got a Credit on Jennifer Lopez’s Instagram Account",
-      "link": "https://petapixel.com/2026/11/27/how-a-photographer-got-a-credit-on-jennifer-lopezs-instagram-account/",
-      "date": "2026-11-27T10:36:38.000Z",
-      "summary": "A photographer has revealed how he managed to get a credit on Jennifer Lopez's Instagram account after the star initially reposted his video without any attribution. [Read More]",
-      "source": "PetaPixel",
-      "tags": [
-        "photo"
-      ]
-    },
-    {
-      "title": "FC Barcelona News: 27 November 2026; Rodri and Andreas Christensen set to return, Alejandro Balde injury confirmed - Barca Blaugranes",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOenBkUy1VMlZmWE1DZnEyanExdUI3TEVvaHZpSWxwaEpDNHF1RmRwUHNvY1I5eDZrZnZ3aGRUSzA5OFdxbFBCaFVtektoeFlwbkxGd2NzWUFYNXhqcGxnbHBTMkxLTkxNeVVZU2lYeXlVd3dvZ0tYLUNtdXJPVHB5aVphQk8wSnYyb0M5UHBQa084WTh4WXdLM0FBSmR1SmxVaFpvTFFvVWVJWW5JTFBmd1NBcW5za2E1UVRnaHA1MEpDTjN4ckRXa001WklNVUJTX2FMdUk2TWlHQ3U3?oc=5",
-      "date": "2026-11-27T10:00:00.000Z",
-      "summary": "FC Barcelona News: 27 November 2026; Rodri and Andreas Christensen set to return, Alejandro Balde injury confirmed&nbsp;&nbsp;Barca Blaugranes",
-      "source": "Google News",
-      "tags": [
-        "football"
-      ]
-    },
-    {
-      "title": "New headache: Rodri's return sparks battle for places at Barcelona - Goal.com",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTzNsZmJVM01FRU1DTzF4cWhrOEpmU2tBTjRlcnpfMlN1ZEZhdXdaRE5DbkZZVGt6Uy1CeXZGU3BDNjdsSW1ab2NtZl9FbDVyVk9FSU9XdjBOZFhzbU0zYkg1TEdlTjl6dGxfeDcyS21aOFdydS1xNXpCcmxjVWJVWUFNMHI1Z0lZd0ZHaFl2SWppOUFaRHhXYlV4VHAzVkl6TEs3cHpILXRvNUFxcWgzYWZSbEFOaS1p?oc=5",
-      "date": "2026-11-27T07:46:17.000Z",
-      "summary": "New headache: Rodri's return sparks battle for places at Barcelona&nbsp;&nbsp;Goal.com",
-      "source": "Google News",
-      "tags": [
-        "football"
       ]
     },
     {
@@ -575,16 +505,6 @@
       "link": "https://pitchfork.com/story/duran-durans-andy-taylor-dies-at-65/",
       "date": "2026-11-25T22:25:46.000Z",
       "summary": "The guitarist was diagnosed with prostate cancer in 2018",
-      "source": "Pitchfork",
-      "tags": [
-        "music"
-      ]
-    },
-    {
-      "title": "Bradford Cox Reveals Autism Diagnosis",
-      "link": "https://pitchfork.com/story/bradford-cox-reveals-autism-diagnosis/",
-      "date": "2026-11-25T19:17:29.000Z",
-      "summary": "“I didn’t understand that I was unable to stop talking, that I was in this neurodivergent state”",
       "source": "Pitchfork",
       "tags": [
         "music"
