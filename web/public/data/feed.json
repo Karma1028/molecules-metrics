@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T08:13:50.875Z",
+  "generatedAt": "2026-12-06T07:58:38.864Z",
   "interests": [
     {
       "id": "football",
@@ -178,7 +178,7 @@
       "link": "https://huggingface.co/papers/2612.04936",
       "date": "2026-12-03T00:00:00.000Z",
       "summary": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exploration and produce hallucinated or insufficiently validated findings. Their ex…",
-      "score": 0,
+      "score": 2,
       "source": "Hugging Face Daily Papers",
       "tags": [
         "ai"
@@ -189,7 +189,7 @@
       "link": "https://huggingface.co/papers/2612.06280",
       "date": "2026-12-03T00:00:00.000Z",
       "summary": "We present IPE (Inverse Physics Engine), a feed-forward network that recovers pixel-aligned dense maps of motion-governing physical properties directly from real videos without fitting a simulator to each scene. While static visual cues merely bound an attribute within a plausibl…",
-      "score": 1,
+      "score": 2,
       "source": "Hugging Face Daily Papers",
       "tags": []
     },
@@ -198,7 +198,7 @@
       "link": "https://huggingface.co/papers/2612.06207",
       "date": "2026-12-03T00:00:00.000Z",
       "summary": "Pretrained video diffusion models offer strong priors for novel view synthesis (NVS), yet existing adaptations either depend on explicit 3D geometry or apply invasive conditioning that alters the backbone's native representations. In this work, we revisit how video diffusion mode…",
-      "score": 5,
+      "score": 7,
       "source": "Hugging Face Daily Papers",
       "tags": [
         "ai"
@@ -209,7 +209,7 @@
       "link": "https://huggingface.co/papers/2612.04874",
       "date": "2026-12-03T00:00:00.000Z",
       "summary": "Terminal agents are commonly post-trained with reinforcement learning (RL), using automated tests to reward task completion. However, agents can learn to pass these verifiers without completing the intended task, a failure mode known as reward hacking that can cause serious probl…",
-      "score": 7,
+      "score": 10,
       "source": "Hugging Face Daily Papers",
       "tags": []
     },
@@ -218,7 +218,7 @@
       "link": "https://huggingface.co/papers/2612.06161",
       "date": "2026-12-03T00:00:00.000Z",
       "summary": "NetHack remains a challenging benchmark for long-horizon decision-making despite extensive research employing reinforcement learning, imitation learning, and language-model agents. A substantial difficulty in NetHack derives from the lack of infrastructure surrounding the game. A…",
-      "score": 3,
+      "score": 6,
       "source": "Hugging Face Daily Papers",
       "tags": [
         "ai"
@@ -229,7 +229,7 @@
       "link": "https://huggingface.co/papers/2612.05100",
       "date": "2026-12-03T00:00:00.000Z",
       "summary": "Small--large language model collaboration improves inference efficiency by assigning routine decisions to a smaller model and invoking a stronger model when additional capability is needed. Existing approaches primarily optimize this allocation for the current interaction, leavin…",
-      "score": 1,
+      "score": 2,
       "source": "Hugging Face Daily Papers",
       "tags": [
         "ai"
@@ -240,7 +240,7 @@
       "link": "https://huggingface.co/papers/2612.06318",
       "date": "2026-12-03T00:00:00.000Z",
       "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However,…",
-      "score": 10,
+      "score": 12,
       "source": "Hugging Face Daily Papers",
       "tags": [
         "ai"
@@ -251,7 +251,7 @@
       "link": "https://huggingface.co/papers/2612.04759",
       "date": "2026-12-03T00:00:00.000Z",
       "summary": "When a user explores an interactive video world and returns to an earlier viewpoint, the surrounding scene should still be there even as characters and vehicles move on. Current streaming world models lack this place permanence: even with a full lifelong key-value (KV) cache, pas…",
-      "score": 0,
+      "score": 2,
       "source": "Hugging Face Daily Papers",
       "tags": []
     },
@@ -260,7 +260,7 @@
       "link": "https://huggingface.co/papers/2612.05810",
       "date": "2026-12-03T00:00:00.000Z",
       "summary": "Transformers process information through deterministic token representations, leaving their associated uncertainty implicit. We introduce Probabilistic Transformers (ProbFormer), which explicitly represent and propagate token-level uncertainty without additional training. Each pr…",
-      "score": 11,
+      "score": 13,
       "source": "Hugging Face Daily Papers",
       "tags": []
     },
@@ -269,7 +269,7 @@
       "link": "https://huggingface.co/papers/2612.06003",
       "date": "2026-12-03T00:00:00.000Z",
       "summary": "We give a scalable recipe for training language flow models from scratch, geared toward the discrete nature of language and guided by an analysis of the noise level at which a token becomes decodable from its noisy embedding. With this recipe, we train FLUNG 8B with variational f…",
-      "score": 5,
+      "score": 7,
       "source": "Hugging Face Daily Papers",
       "tags": []
     },
@@ -278,7 +278,7 @@
       "link": "https://huggingface.co/papers/2611.40308",
       "date": "2026-12-03T00:00:00.000Z",
       "summary": "Consensus-based test-time reinforcement learning adapts vision-language models on unlabeled test data by rewarding agreement among sampled answers. Yet responses with the same final answer can differ in their reliance on visual evidence: some draw on the image, while others arriv…",
-      "score": 1,
+      "score": 3,
       "source": "Hugging Face Daily Papers",
       "tags": [
         "data"
@@ -289,7 +289,7 @@
       "link": "https://huggingface.co/papers/2612.05462",
       "date": "2026-12-03T00:00:00.000Z",
       "summary": "Organisations migrating to post-quantum cryptography use TLS scanners to check whether their servers negotiate hybrid or post-quantum key exchange, but the scanners are rarely tested against servers whose behaviour is known. We present a small regression dataset: twelve lab endpo…",
-      "score": 0,
+      "score": 1,
       "source": "Hugging Face Daily Papers",
       "tags": [
         "data"
@@ -311,7 +311,7 @@
       "link": "https://huggingface.co/papers/2603.26738",
       "date": "2026-12-02T00:00:00.000Z",
       "summary": "Sleep staging is essential for sleep assessment and disorder diagnosis. In recent years, automatic sleep staging systems have achieved accuracy approaching that of human experts, but the black-box nature of their predictions hinders clinical trust and adoption. Existing interpret…",
-      "score": 1,
+      "score": 3,
       "source": "Hugging Face Daily Papers",
       "tags": [
         "ai"
@@ -322,7 +322,7 @@
       "link": "https://huggingface.co/papers/2612.04123",
       "date": "2026-12-02T00:00:00.000Z",
       "summary": "Sentence embeddings represent meaning as a single fixed-size vector, regardless of the complexity of the input sentence. This design compresses all propositional structure into a single point, losing part of the internal structure of the sentence in the process. To address this,…",
-      "score": 8,
+      "score": 9,
       "source": "Hugging Face Daily Papers",
       "tags": []
     },
@@ -331,37 +331,97 @@
       "link": "https://huggingface.co/papers/2612.03699",
       "date": "2026-12-02T00:00:00.000Z",
       "summary": "In robotic manipulation, task success often hinges on fine-grained geometric detail, which motivates a consistency measure that is invariant to viewpoint and imaging conditions yet sensitive to changes in scene configuration, object pose, and contact state. A straightforward stra…",
-      "score": 1,
+      "score": 2,
       "source": "Hugging Face Daily Papers",
       "tags": []
     }
   ],
   "news": [
     {
-      "title": "Versatile Barcelona star makes significant progress in recovery ahead of 2027 return - Barca Universal",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZUxSRTB1YlBWWkdRd0gyNTlqZDQzOFBUYlhSWGR5YUN3WWoweGtZRWtCT1NONHc0cTl4Zzd3SUNINVQxMDczS2pIYnA5NzUtNHpUZEk4dWR1QmlQaG9VakJjRF9mMWgtREQyaGMxdk9fLVp1M1NEOUJGeWduOV9GNEJjVFBzdDQtMEFXd2tOeEdKN3hzVm5vSlVOempxNndSekhUazk3a05uNG9rUEtLbk1B?oc=5",
-      "date": "2026-12-05T07:01:50.000Z",
-      "summary": "Versatile Barcelona star makes significant progress in recovery ahead of 2027 return&nbsp;&nbsp;Barca Universal",
+      "title": "Barcelona suffer double injury scare ahead of crucial Manchester City clash - Barca Universal",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOWZ1TFJSLTRGMjlCR0QtcWtzakJ6V3NSQlZmMUJBcC1qc2xyNlFFb2RlZ1RhZ01waHFaSXZxaDdDVnJOb2hENEZYMXBZcENEcXZFeFpMRzdXM3d2Nlc5eXBVWno0NVkwV2c3cUg1NnBldjhnXzRFVERnS0dqdGtvOEZoMkZ5dzhJeUtjc0V3X2t1NnRDdG9tbUZXdHM5T2lXM0xaR3BB?oc=5",
+      "date": "2026-12-06T07:02:34.000Z",
+      "summary": "Barcelona suffer double injury scare ahead of crucial Manchester City clash&nbsp;&nbsp;Barca Universal",
       "source": "Google News",
       "tags": [
         "football"
       ]
     },
     {
-      "title": "Barcelona vs Celta Vigo, La Liga: Team News, Preview, Lineups, Prediction - Barca Blaugranes",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTWJ0SXdvQzFPWDViQVg4Nm9PYzZLQXBQallzWUl4VFEwNUZWenJweFJRSlNhRTBuWFlLbnhuaTJFUF9OeDhRb0I1TVlkQUlRa3BpSUs4ZVJpZEFmXzh1eFVxOFQ2V2t4ODF6N1Y1TGc0Rm1EN0lmZmVCdGY3dDFpWmJOelNXakxCMEZmeUNOSnJqTDBzS1RBZ243ZEVCcnE4NnJaaUFJR0VJMncyQ0duUk1XNGl1akhJWWJMNGpTU092Sl9mckpR?oc=5",
-      "date": "2026-12-05T04:00:00.000Z",
-      "summary": "Barcelona vs Celta Vigo, La Liga: Team News, Preview, Lineups, Prediction&nbsp;&nbsp;Barca Blaugranes",
+      "title": "Shah Rukh-Kareena's Daddy Cool goes global, plays during Barcelona football match - India Today",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPOE5NT1lXOVR6aFJQaHdWRU1MdENjeUJqVFE0MUdZSWxyd21YZ0xhM1lSa1BQdzNkR3RVWE5IMWJHQ0d0QXdlZmx5eGV6ZEFDMmZCVDhsUTVrdmpjLTJEanJYN0VLQ2lmbUVINTFWblY1aGF1ZDFpaFRaVHEyVThkUEtWZ2ZsQzN3MVBRVkU5MTlBUVJBcUtqbjhEZlB2TXBPTUtjdDZDZVBWMmhZTlc2NWxkM2JXckFINVJZVVpVbVctWGRQZE9MOVRTX1pjYjlkcUdjc3R6T2prRnBRVGV5MUtDWEFmYlFaM0ppc2xPZ0tKUdIB9wFBVV95cUxNYXdlZTFrRHVfNTZERE9MXzFSSzJqeGp6LTJLeUo2d0NmODRVRW5hSVJEWmhmSXM5R1FBZGZRUE1wbHZLbzliWUl0Y2JaZE40NEdYWm1CT2hiVzl2b2p2LXR2YVpxM0duWWJKUXZSenQ5U1o5M3dOcEFLQ3BsUFI0TGhONHRYMFdESVpGamcyMXA1SkhweGc3LXNWM3k0MEpnTE80RzUwbWNXUDgwS3ZrWTlQZFZwNjRyYkZOX3dwdlVlTWZZaU1RVGNIazBQRkR1cUZDSnZpdm8zaGtNNE1aZS1xelBxREo1ZHlORDVlSmpUSVc1NF8w?oc=5",
+      "date": "2026-12-06T06:27:01.000Z",
+      "summary": "Shah Rukh-Kareena's Daddy Cool goes global, plays during Barcelona football match&nbsp;&nbsp;India Today",
       "source": "Google News",
       "tags": [
         "football"
       ]
     },
     {
-      "title": "The 5 Barcelona stars who will miss Celta Vigo clash through injury - Get Spanish Football News",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ3ZOa3l0bGc2U0dJVUVnRk15a1VxZ3AwUEdEc3NXbG1ZQl8wcU4zelZkTzVOUGxCcWRXVE40LXhTR2xFb0NQc25Oem1MQlhjcnQwS01aUnRQZ2EtR01aTVAycE5naXFjQUpHd1BsS21weGtNa0FVMzJDOUlVbEZYbGxFbVp2UWdDU21nMFFtQzUyb1FyWEVsM2pjM0gyZnltSkltbUF3?oc=5",
-      "date": "2026-12-04T21:38:00.000Z",
-      "summary": "The 5 Barcelona stars who will miss Celta Vigo clash through injury&nbsp;&nbsp;Get Spanish Football News",
+      "title": "How to get Barcelona vs Real Sociedad tickets: LaLiga prices, fixture information, last-minute sales & more - Goal.com",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTmJVWFNEWDRpal8xVi1ubEpoT3BNYk5UUHZaVUx6d0ZkTjVUTHlrVy1BaFV1V0Z2czdLdmZWWFlmN0RyMzZHYTlSaUl0ZnE0a2tOUmFoZm1WRnlGd3FWQkgtcHNzbEZuSXBvV29fV2cyTUNnY2dpYThfVGZRUVV6T29uXzFpNmV5OUE1RWs3WmZyRmJ4cjlPQVRwcjhJSmlNNk9j?oc=5",
+      "date": "2026-12-06T04:13:49.000Z",
+      "summary": "How to get Barcelona vs Real Sociedad tickets: LaLiga prices, fixture information, last-minute sales & more&nbsp;&nbsp;Goal.com",
+      "source": "Google News",
+      "tags": [
+        "football"
+      ]
+    },
+    {
+      "title": "‘He’s Very Happy’—Jose Mourinho Fires Vintage Dig at Barcelona Chief - FotMob",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOb1JXRUQ0MEw2QUM5Q0w4MERpLXM0clF6RUExX1V3VEtDOWxCX2pqb3dPVTdCWGhlVDBna20tLV93RW9iVlR0NDMwbl9sd2FGNVozY2VyQXl5YmtCNUQ1WUFTLWtFZ055RlVST3dTUGl5Q2NOX3lnUmRQaDQ3Rm92NjJYZHQzSzZvX0swVjBvOVRhLVNrMzA5eTNGZExUbFMtWTdwdmdvSUZPN2FiSm5VUE9TVC04MTh6NnRFdU1zTGpidDBSNS1oN29iWXRDMmY1VUdBeVl3ZjBHYlZhN2lBUzB0b2pYQmhjNzNGdnlZVEMtdzBxbVdXclhoWnl6WmYxMWh2aHEzdVk?oc=5",
+      "date": "2026-12-05T23:00:00.000Z",
+      "summary": "‘He’s Very Happy’—Jose Mourinho Fires Vintage Dig at Barcelona Chief&nbsp;&nbsp;FotMob",
+      "source": "Google News",
+      "tags": [
+        "football"
+      ]
+    },
+    {
+      "title": "Barcelona 4-1 Celta Vigo, La Liga: Recap - Barca Blaugranes",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZGRKRFdJajhuckdBWXF2VzJYcU9lVEpmemo0NER6aEt2VnVneVI5aUREeTBKTlBtdkFJdVljMXdUTHNaRXV2MHVfTjFBMmY2YmxXamtvSXlTMjlmSHVqR3d2c1VkOTR2d2RLM1dUUkZHejllcDdJeW1KNEpCc2FGVVhEbmNQSzBVRTI4MnlFdlV4WmNieUVfWmc0ZjlXV2EyaVFDTFY4aEZ5aWZkbjk5UzFFSmd6SnhDQ2J4YjQ2bF9ZUE5i?oc=5",
+      "date": "2026-12-05T22:02:53.000Z",
+      "summary": "Barcelona 4-1 Celta Vigo, La Liga: Recap&nbsp;&nbsp;Barca Blaugranes Raphinha makes Barcelona history with remarkable numbers after brace against Celta Vigo&nbsp;&nbsp;Goal.com Raphinha scores his 100th goal as Barcelona rout Celta Vigo&nbsp;&nbsp;Rediff.com",
+      "source": "Google News",
+      "tags": [
+        "football"
+      ]
+    },
+    {
+      "title": "BenQ Creative Pro PD2732U Review: Pretty Good for Photography, Not for Video Editing",
+      "link": "https://petapixel.com/2026/12/05/benq-creative-pro-pd2732u-review-pretty-good-for-photography-not-for-video-editing/",
+      "date": "2026-12-05T15:00:32.000Z",
+      "summary": "BenQ's $700 Creative Pro PD2732U is built for photographers. This affordable, 27-inch 4K monitor promises wide-gamut color, out-of-the-box factory calibration, and workflow features like Thunderbolt 4, a built-in USB hub, and display uniformity correction. [Read More]",
+      "source": "PetaPixel",
+      "tags": [
+        "photo"
+      ]
+    },
+    {
+      "title": "Peak Design Is Asking What It Should Make Next: How About a Good Everyday Photo Bag?",
+      "link": "https://petapixel.com/2026/12/05/peak-design-is-asking-what-it-should-make-next-how-about-a-good-everyday-photo-bag/",
+      "date": "2026-12-05T13:30:35.000Z",
+      "summary": "This week, Peak Design took to its subreddit to ask the community what it should make next. This is a weird question to pose, because it feels rather obvious: remake the dreadful Everyday bag series. [Read More]",
+      "source": "PetaPixel",
+      "tags": [
+        "photo"
+      ]
+    },
+    {
+      "title": "This is The Last Known Photo of a Wild Barbary Lion Taken in 1925",
+      "link": "https://petapixel.com/2026/12/05/this-is-the-last-known-photo-of-a-wild-barbary-lion-taken-in-1925/",
+      "date": "2026-12-05T13:00:19.000Z",
+      "summary": "Sometimes, photographers capture images without realizing the historical significance of what they've just taken. Like Marcelin Flandrin, who, in 1925, leaned out of an airplane flying over Morocco's Atlas Mountains and snapped what he labeled \"Un lion photographié en avion dans…",
+      "source": "PetaPixel",
+      "tags": [
+        "photo"
+      ]
+    },
+    {
+      "title": "‘I think he wants to stay’ - Deco talks Alejandro Balde’s Barcelona future - Barca Blaugranes",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZi03M2pVOXh3Z1hPMzRxZjgzS0ZmZ243U1lWRW9sWExvc1dWXzhVWWRqQzBQRlEzRHZTbnQtQl9OR0lNMFg5TG9NNG9QSHpOdnlzQXYxamFneVRLanJqRnFzY1hQQ3phM3drVUdUdDBNV2ZnbEc1dEdLc2s4VnJkZHc3dUc4bUJjSnVIMElpdlB1OVl0RFF2MkNQM2hEQTZHejdVb01vbG9hb0xNX1FIQjFaMFZ3cThGV01qRm5qNW9CamJ5NEppSHhHVFVvWHpKdHprcGFEZHlQdw?oc=5",
+      "date": "2026-12-05T09:05:00.000Z",
+      "summary": "‘I think he wants to stay’ - Deco talks Alejandro Balde’s Barcelona future&nbsp;&nbsp;Barca Blaugranes",
       "source": "Google News",
       "tags": [
         "football"
@@ -448,6 +508,16 @@
       ]
     },
     {
+      "title": "FC Barcelona to face Real Zaragoza in the last 32 - FC Barcelona",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdDBLLTlCNnRJMkVXR1l0QUNYZU13OGE1UFhMUWx6RHkwcVNCOFl2ZVd5WFFzZFhJLVlKZk5rY3c5c0ZHMEJ5YzRsZi1GeFhqd1Njdk1ETzJLU2RaRkFqbzB6akVvTHZBOTNxYnNsbkNNa1ZkM2M0MEF4VHJSeEtUSUVaR2pPVGh1SzREOC1TRWJrMFhiT1g2azY1VHpldjF4NzZkMUpCVjA0dlhJLTEtRzJXdw?oc=5",
+      "date": "2026-12-04T17:14:03.000Z",
+      "summary": "FC Barcelona to face Real Zaragoza in the last 32&nbsp;&nbsp;FC Barcelona",
+      "source": "Google News",
+      "tags": [
+        "football"
+      ]
+    },
+    {
       "title": "The Distillers Unveil First Album in 24 Years",
       "link": "https://pitchfork.com/story/the-distillers-unveil-first-album-in-24-years/",
       "date": "2026-12-04T16:37:36.000Z",
@@ -488,26 +558,6 @@
       ]
     },
     {
-      "title": "The 15 Best Camera Deals You Can Still Get",
-      "link": "https://petapixel.com/2026/12/04/the-15-best-camera-deals-you-can-still-get/",
-      "date": "2026-12-04T14:47:56.000Z",
-      "summary": "While it may be time to toss those Thanksgiving leftovers, several Black Friday and Cyber Monday camera deals are still worth grabbing. [Read More]",
-      "source": "PetaPixel",
-      "tags": [
-        "photo"
-      ]
-    },
-    {
-      "title": "SmallRig Launches New Cages, Grips, and Accessories for the Fujifilm X-T6 and Nikon Z70",
-      "link": "https://petapixel.com/2026/12/04/smallrig-launches-new-cages-grips-and-accessories-for-the-fujifilm-x-t6-and-nikon-z70/",
-      "date": "2026-12-04T14:43:50.000Z",
-      "summary": "Fujifilm and Nikon each unveiled new high-end APS-C cameras this week, and SmallRig wasted no time unveiling new accessories for each, including camera cages, grips, and cases. [Read More]",
-      "source": "PetaPixel",
-      "tags": [
-        "photo"
-      ]
-    },
-    {
       "title": "Kruder & Dorfmeister Return With First-Ever Album of New Music",
       "link": "https://pitchfork.com/story/kruder-and-dorfmeister-return-with-first-ever-album-of-new-music/",
       "date": "2026-12-04T14:39:54.000Z",
@@ -518,60 +568,10 @@
       ]
     },
     {
-      "title": "Godox Launches $90 iT32R Round-Head Mini Flash With Modular Camera Compatibility",
-      "link": "https://petapixel.com/2026/12/04/godox-launches-90-it32r-round-head-mini-flash-with-modular-camera-compatibility/",
-      "date": "2026-12-04T13:58:45.000Z",
-      "summary": "Godox has announced the iT32R TTL Round Head Mini Flash, a compact 22Ws flash designed around a round head for more even illumination and natural-looking catchlights. Like the original iT32, the new model features a modular design that supports multiple camera systems through a s…",
-      "source": "PetaPixel",
-      "tags": [
-        "photo"
-      ]
-    },
-    {
-      "title": "Luis Diaz reveals why he signed for Bayern Munich despite Barcelona interest: 'There were certain situations' - Barca Universal",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcXZSMEk0UEZyaXZNTm5aV1BFN19pRDhDbVhrZnd5MEdSWXZ0aHo2R0diekJQOFRuYWRiUC1XVmR5NWRsU05nS2ItbG9uWlR2NFpJZzQ3MUhMUzNucFU4aEV3bVhyS1F2cHRGMlF3VWVBcFg1c3ItZVZIQk90TmZwN2ZQUzMtVGdqQm1xeFlrTmx0SVI3Zk5leUhkbXdncWtKQXZnXzRLYldMVWYzR3I0Y0c4RTdrTkdfTzIyS0RhbkNnLVpRa2MwWGZxRUlMbE0?oc=5",
-      "date": "2026-12-04T13:40:13.000Z",
-      "summary": "Luis Diaz reveals why he signed for Bayern Munich despite Barcelona interest: 'There were certain situations'&nbsp;&nbsp;Barca Universal",
-      "source": "Google News",
-      "tags": [
-        "football"
-      ]
-    },
-    {
-      "title": "Barcelona to face Real Zaragoza in Copa del Rey Round of 32 - Barca Blaugranes",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY1l0RFU3UlJqYVpwY3p3Z1NkUVE4ZzM4QlJrQ3lWTTBVVHk1bF93LUNhcnljRTFvZU5SLUlPanJJdnZKRHJLM0RQWmR5OHl3M19tQkxjR19tUVNRSUdJZ2NoZHF5UWJFX0lpR1JkNUJIX2tMajZaRzlvWkhaLXpZLW1oWER2bGQxRG9aU3RSVTVPZGtVakhINFdEaVZxN28xcGc3QzVn?oc=5",
-      "date": "2026-12-04T12:35:01.000Z",
-      "summary": "Barcelona to face Real Zaragoza in Copa del Rey Round of 32&nbsp;&nbsp;Barca Blaugranes",
-      "source": "Google News",
-      "tags": [
-        "football"
-      ]
-    },
-    {
-      "title": "Mourinho's favourite referee to take charge of Barcelona vs Celta Vigo - Goal.com",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVnFhc1JDMGlLZklXTjJya1BZTHlKcmlmYUZ0UXI2OXNwUWtmYk10QWZOU2pxY2paOVczN3pTLU5ld21UejVyWEJ6ZUgybDI2YmRpU0ZLRVBsZm5OeTlRT0V0NzNXUlk1YkdCMUota1VqdmV1MVVXU1kyMmkwWk9BU3I4bmdCUjVhbWVBdG1qSWd4Mm10MDEwaWFuaFhDV2xSckJCR1RBbFpZUktacUtGelMxajFxMDJ2Y3JYb1hVbw?oc=5",
-      "date": "2026-12-04T12:12:05.000Z",
-      "summary": "Mourinho's favourite referee to take charge of Barcelona vs Celta Vigo&nbsp;&nbsp;Goal.com",
-      "source": "Google News",
-      "tags": [
-        "football"
-      ]
-    },
-    {
-      "title": "Three-way transfer tug-of-war! Liverpool, Real Madrid and Barcelona eye cut-price swoop for Bayern Munich star Dayot Upamecano - Goal.com",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSG5VRVEzTzNJUkpXSFVyV1BOM0ZxYS1wa3lvZXVXaFdJS2tzeUVEVGViYllxa2pyUzEtUzNHcFNpZ1cxUE9HOXA3MnN0TFFQYUVPdmo5Rkk3Z045VDhZcjRpLTFST3gzYjljTXNnZlhXNjFfc0ZFQ3ltdlNKZEpMY090ZXE5QTlLek14MlA4ZEdYYnhHbHo0ZlEwWmo0a0ljbG9Mc3pHeUxMUGdXdHBfUE8tbkRqd3NuU0VwNmhiR1JMRDV3OUFZ?oc=5",
-      "date": "2026-12-04T07:05:50.000Z",
-      "summary": "Three-way transfer tug-of-war! Liverpool, Real Madrid and Barcelona eye cut-price swoop for Bayern Munich star Dayot Upamecano&nbsp;&nbsp;Goal.com",
-      "source": "Google News",
-      "tags": [
-        "football"
-      ]
-    },
-    {
-      "title": "Liverpool, Real Madrid and Barcelona chase Bayern Munich defender Dayot Upamecano, with €65m release clause payable in 2027 - Get French Football News",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQMUFjWGtKWlRHLVhxbzNmVXljMEJRZnkyaEZFMk5ycjFNeER4OE9ScmliMWdYUmN5MkhfY0YwMGxwTld5U0pIUzhIZEpWZXA2N3lWbmpkZ19YX2xZbkx3d21fT090QWM3YTFwYmlPT2NIN09zajlPNFVGaFoxSW0wOFpxR0VLN2hRNmc2THF2WUxmcjZsbFl2ZG4xR3RJOU04cWsyenFWa2ZMV0VOZWkzOTR3dmoxUVgzNU1BaWpyMXNPSFBISTRnT3hkQUdQak42dm9lWTBxN2MteWpyNFd2TzFJOTRqbjdnNm90NW5RNllZeHhzaHFzeg?oc=5",
-      "date": "2026-12-03T18:26:53.000Z",
-      "summary": "Liverpool, Real Madrid and Barcelona chase Bayern Munich defender Dayot Upamecano, with €65m release clause payable in 2027&nbsp;&nbsp;Get French Football News",
+      "title": "Meet Simón Escobar: Argentina's next star, Messi & Maradona with Barcelona & Chelsea interest - Transfermarkt",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUHRoU1lHVTBNRE1ZaTRHYnZXN2xlbHBUZUhKQ2ZTZC0wdHJ2eXFQVlRhQ1p6bW90UW9jV1ZtU3l3ZlBFa0VVMkVZd2tlM1lPNXVIUmliSzgyMkVEM2ItSjNPYnVwSVkwTTJyX1l3WF9CVzQyLWUwclNaYXh5VW5LeTREYVlMa0NkaEpoaEJkUDBsNENocXpTTEpFbERsbUwtUm45OS1SbjFjbzIxTmk4SFZxVDlCQkstYXdvcDFJWDA3ZV9wclphR0ktS3BfVFRKcVdhSnN4emg?oc=5",
+      "date": "2026-12-04T07:02:35.000Z",
+      "summary": "Meet Simón Escobar: Argentina's next star, Messi & Maradona with Barcelona & Chelsea interest&nbsp;&nbsp;Transfermarkt",
       "source": "Google News",
       "tags": [
         "football"
