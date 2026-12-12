@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T15:34:21.294Z",
+  "generatedAt": "2026-12-12T14:59:01.533Z",
   "interests": [
     {
       "id": "football",
@@ -111,16 +111,6 @@
       ]
     },
     {
-      "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
-      "link": "https://arxiv.org/abs/2612.17284v1",
-      "date": "2026-12-10T18:46:25.000Z",
-      "summary": "Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural test of temporal understanding in video and world models. We revisit evaluations of AoT and reveal that asymmetric video codec artifacts persist in videos and their embeddings, providing shor…",
-      "source": "arXiv stat.ML + cs.LG",
-      "tags": [
-        "data"
-      ]
-    },
-    {
       "title": "Learning Acoustic Scene Decomposition",
       "link": "https://arxiv.org/abs/2612.17263v1",
       "date": "2026-12-10T18:35:09.000Z",
@@ -174,11 +164,20 @@
       ]
     },
     {
+      "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+      "link": "https://huggingface.co/papers/2612.17284",
+      "date": "2026-12-10T00:00:00.000Z",
+      "summary": "Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural test of temporal understanding in video and world models. We revisit evaluations of AoT and reveal that asymmetric video codec artifacts persist in videos and their embeddings, providing shor…",
+      "score": 5,
+      "source": "Hugging Face Daily Papers",
+      "tags": []
+    },
+    {
       "title": "How to Train a Frontier LLM-based ASR Model",
       "link": "https://huggingface.co/papers/2612.15931",
       "date": "2026-12-10T00:00:00.000Z",
       "summary": "Public Automatic Speech Recognition (ASR) leaderboards are dominated by systems that attach an acoustic encoder to a pre-trained large language model (LLM). These models' training stages mirror those of LLMs: pre-training, supervised fine-tuning (SFT), and reinforcement learning…",
-      "score": 1,
+      "score": 2,
       "source": "Hugging Face Daily Papers",
       "tags": [
         "ai"
@@ -198,7 +197,7 @@
       "link": "https://huggingface.co/papers/2612.16694",
       "date": "2026-12-10T00:00:00.000Z",
       "summary": "Pretrained image editors process every image token at every denoising step. As a result, a local edit costs as much as a full redraw. We present SLICE (Sparse Localized Inference for Context-Aware Editing), which runs the editor only on the tokens selected for an edit and their c…",
-      "score": 21,
+      "score": 23,
       "source": "Hugging Face Daily Papers",
       "tags": []
     },
@@ -207,7 +206,7 @@
       "link": "https://huggingface.co/papers/2612.16400",
       "date": "2026-12-10T00:00:00.000Z",
       "summary": "LLM agents can act more reliably and efficiently by reusing procedural knowledge from past experience or expert demonstrations. This knowledge is distilled into skills and retrieved at inference time to guide task execution. However, directly adding retrieved skills to the contex…",
-      "score": 3,
+      "score": 5,
       "source": "Hugging Face Daily Papers",
       "tags": [
         "ai"
@@ -218,7 +217,7 @@
       "link": "https://huggingface.co/papers/2612.17132",
       "date": "2026-12-10T00:00:00.000Z",
       "summary": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observat…",
-      "score": 16,
+      "score": 20,
       "source": "Hugging Face Daily Papers",
       "tags": []
     },
@@ -236,7 +235,7 @@
       "link": "https://huggingface.co/papers/2612.16851",
       "date": "2026-12-10T00:00:00.000Z",
       "summary": "Generating realistic 3D urban scenes from top-down layouts remains challenging, as existing approaches struggle to produce detailed geometry while faithfully preserving the input layout. Moreover, realistic appearance generation benefits from semantic guidance that is not readily…",
-      "score": 28,
+      "score": 29,
       "source": "Hugging Face Daily Papers",
       "tags": []
     },
@@ -245,7 +244,7 @@
       "link": "https://huggingface.co/papers/2612.17336",
       "date": "2026-12-10T00:00:00.000Z",
       "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction…",
-      "score": 21,
+      "score": 24,
       "source": "Hugging Face Daily Papers",
       "tags": []
     },
@@ -254,7 +253,7 @@
       "link": "https://huggingface.co/papers/2612.17246",
       "date": "2026-12-10T00:00:00.000Z",
       "summary": "Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly without using the image. To study this gap, we define latent knowl…",
-      "score": 80,
+      "score": 86,
       "source": "Hugging Face Daily Papers",
       "tags": []
     },
@@ -272,7 +271,7 @@
       "link": "https://huggingface.co/papers/2612.16918",
       "date": "2026-12-10T00:00:00.000Z",
       "summary": "Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose MiDiVLA, a framework for learning latent actions from unlabeled Internet videos through multi-sca…",
-      "score": 33,
+      "score": 36,
       "source": "Hugging Face Daily Papers",
       "tags": []
     },
@@ -281,68 +280,301 @@
       "link": "https://huggingface.co/papers/2612.17181",
       "date": "2026-12-10T00:00:00.000Z",
       "summary": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software tur…",
-      "score": 93,
+      "score": 127,
       "source": "Hugging Face Daily Papers",
       "tags": []
     },
     {
-      "title": "Unlocking Compositional Visual Generation via Reinforcement Learning",
-      "link": "https://huggingface.co/papers/2612.16496",
-      "date": "2026-12-10T00:00:00.000Z",
-      "summary": "We introduce Imago, an online reinforcement learning (RL) post-training recipe for compositional text-to-image (T2I) generation. While online RL can unlock latent compositional capability in pretrained T2I models, prior work centers on policy objectives and leaves evaluation, rew…",
+      "title": "Preserving Task Principles in Recursive Self-Play",
+      "link": "https://huggingface.co/papers/2612.14114",
+      "date": "2026-12-09T00:00:00.000Z",
+      "summary": "Task-generating recursive self-play enables language models to improve through iterative task generation and learning. However, its learning objective primarily focuses on performance over evolving curricula, without explicitly accounting for continued adherence to the principles…",
       "score": 1,
       "source": "Hugging Face Daily Papers",
       "tags": []
     },
     {
-      "title": "EfficientStream: Towards Real-Time Streaming Video Understanding on Mobile Devices",
-      "link": "https://huggingface.co/papers/2612.17232",
-      "date": "2026-12-10T00:00:00.000Z",
-      "summary": "A video assistant on a phone or smart glasses must keep pace with the camera, retrieve events from long ago, and speak only when it should. Current streaming video LLMs miss at least one of these needs. Rebuilding the context at every step is slower than real time, keeping only r…",
+      "title": "Machine-Checked Computational Group Theory in Lean 4: Operational Schreier-Sims Stabilizer Chains, BSGS Sifting, and Backtrack Ordered Partitions",
+      "link": "https://huggingface.co/papers/2609.38492",
+      "date": "2026-12-09T00:00:00.000Z",
+      "summary": "We present gap-lean4-port (Phase 1-2, codebase release v0.2.0), a machine-checked formalization of operational discrete algebra and permutation group algorithms in Lean 4 (v4.28.0) and Mathlib (v4.28.0). While modern proof assistants contain rich abstract algebraic hierarchies, e…",
       "score": 2,
       "source": "Hugging Face Daily Papers",
+      "tags": []
+    },
+    {
+      "title": "Steer-S1: Scaling World-Action Models via Steerability Pretraining",
+      "link": "https://huggingface.co/papers/2612.15277",
+      "date": "2026-12-09T00:00:00.000Z",
+      "summary": "Robotic manipulation requires both task-level reasoning and precise, efficient action execution. Vision-language models (VLMs) provide strong task understanding and long-horizon reasoning, but using them for direct robot control is costly and imprecise. World-action models (WAMs)…",
+      "score": 5,
+      "source": "Hugging Face Daily Papers",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+      "link": "https://huggingface.co/papers/2612.15230",
+      "date": "2026-12-09T00:00:00.000Z",
+      "summary": "A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing methods to open-web search presents challenges in verification, attribution, and edit…",
+      "score": 33,
+      "source": "Hugging Face Daily Papers",
+      "tags": [
+        "ai"
+      ]
+    }
+  ],
+  "news": [
+    {
+      "title": "Barcelona working towards sealing 16-year-old La Masia prodigy’s contract renewal - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ1ladllPWXFRZnhnQXVJY3hvblVIRXkyRFFBM05WdTBuU0dpa2c2clg5eGlhbWN5V21mQmtnMkxPYk9hakw5OWd0UEVzN1dUczcxZW1CVWMwYkoxN2lqSC1TZDdvbWNkVUd4Uld1SlQ5czJJcjFscXlPY0JtM28zaDVLTTFYeHRDVXUtYmNPZ2FxNjQ2d3Jv?oc=5",
+      "date": "2026-12-12T14:19:00.000Z",
+      "summary": "Barcelona working towards sealing 16-year-old La Masia prodigy’s contract renewal&nbsp;&nbsp;Yahoo Sports",
+      "source": "Google News",
+      "tags": [
+        "football"
+      ]
+    },
+    {
+      "title": "Tamron in 2026: A Very Successful New Direction",
+      "link": "https://petapixel.com/2026/12/12/tamron-in-2026-a-very-successful-new-direction/",
+      "date": "2026-12-12T14:00:13.000Z",
+      "summary": "Tamron's odd lens-counting methodology aside, the company undoubtedly had a strong showing in 2026. It released three new zoom lenses — all of which proved good, and some award-winning. [Read More]",
+      "source": "PetaPixel",
       "tags": [
         "photo"
       ]
     },
     {
-      "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
-      "link": "https://huggingface.co/papers/2612.17335",
-      "date": "2026-12-10T00:00:00.000Z",
-      "summary": "Streaming feed-forward 3D Gaussian Splatting (3DGS) processes a stream of input images, enabling scalable reconstruction of long sequences and scene updates as new observations arrive. However, existing methods predict pixel-aligned Gaussians and therefore generate redundant Gaus…",
-      "score": 26,
-      "source": "Hugging Face Daily Papers",
-      "tags": []
-    },
-    {
-      "title": "GitHubAD: A Full-History Test Collection for Tracing Vulnerabilities to Their Fixing Commits",
-      "link": "https://huggingface.co/papers/2612.16034",
-      "date": "2026-12-10T00:00:00.000Z",
-      "summary": "Patch tracing ranks the commits of a software repository to find the commit that fixes a disclosed vulnerability, identified by its Common Vulnerabilities and Exposures (CVE) number. Security tools need this commit to decide whether a software version contains the fix, yet most G…",
-      "score": 1,
-      "source": "Hugging Face Daily Papers",
-      "tags": []
-    }
-  ],
-  "news": [
-    {
-      "title": "‘It’s never easy’ – Hansi Flick offers update on Barcelona’s hunt for a new defender in January - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZVcwM293czJQckRXU3Qtazh2UktsSXRDdmhpejN5Y0tzOXZLaUJOZFJlRG1mLW9WTjFVNngtd2dIa0N6Mld4SmNPbGEwN3NhenQtbktWQkMydVpMTHFHLVc2dmtDbEFoX1lPNGtSZ25TZTVNTTlaRmtpU2lOdXdRU0dfZURGTmpHOGhkTE1n?oc=5",
-      "date": "2026-12-11T15:00:00.000Z",
-      "summary": "‘It’s never easy’ – Hansi Flick offers update on Barcelona’s hunt for a new defender in January&nbsp;&nbsp;Yahoo Sports",
+      "title": "Barcelona winger Anthony Gordon reveals why Spain's kick-offs are tougher than English football - Goal.com",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWlJmQUhfUHhiejlRcHcxazY0dEd4dEk3RWcyY25rSW9kZHpxaFNCVlFXOUJwV3NQNWdOdERrQUZUWDVudHJLMXlSejVLcnZlVDZkSDBVYWE2X0lOc3ZwT1F6TTJuUGd5YW9RT3EtM04xY1k1TGVBenBhNFRNaTdsTE0zVXVPcWZKVjlSdFVnc0UyUGlUdVF6a1drclN1bjFfM05ucldiZ3VISjczcWdSY2lBOXNNMms?oc=5",
+      "date": "2026-12-12T13:33:00.000Z",
+      "summary": "Barcelona winger Anthony Gordon reveals why Spain's kick-offs are tougher than English football&nbsp;&nbsp;Goal.com",
       "source": "Google News",
       "tags": [
         "football"
       ]
     },
     {
-      "title": "Malaga coach defiant: we won't drown against Barcelona without swimming and fighting - Goal.com",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTHdIYl9mTjRTZklDSERFVzhUWVpaZmNYUmFubkRkdE9yN3ZLQkh1VVo5bVg0SmpUN0pHRnVGeWRaNGlkUEdoMU5rSFdaRE5CUXVaM1BtQVBEdzA4QThMNWVySXlzNGtuWEg3enJkclFldk40OUVnMGlBc2pqVENsYVhzbU9JUHRtV3Ruclp6REgzWHpNYmlwWHlyODk0VFkxWkRRSkwwWGd0dXRJcFp1WWRzdnJzNm1BaGdEc3NIanVfYXVHV1BsM0ZxWkhFdHd2?oc=5",
-      "date": "2026-12-11T14:57:36.000Z",
-      "summary": "Malaga coach defiant: we won't drown against Barcelona without swimming and fighting&nbsp;&nbsp;Goal.com",
+      "title": "New plastic uses atomic chaos to block heat without sacrificing strength",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261209235654.htm",
+      "date": "2026-12-12T13:22:11.000Z",
+      "summary": "Researchers have discovered a way to slow the movement of heat through plastics by disrupting vibrations at the atomic level, creating a flame-retardant material without sacrificing desirable mechanical properties. The breakthrough could lead to advanced thermal insulation for ev…",
+      "source": "ScienceDaily Chemistry",
+      "tags": [
+        "chem"
+      ]
+    },
+    {
+      "title": "‘Everyone likes Erling Haaland’ - Joan Laporta responds to talk of Barcelona interest in Man City star - Barca Blaugranes",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcUNwd1F2NTJMczJ0bU9ZLU1MTjJvYUJubGFJWHVfOFBGeUF4VGg2OThsR3Nlb2d1d3hwMWRmUlgtcVdqX3g0RnVocVFDN256U0VuR2NORXlWaHBuMGNhT0llbjVINWRLQmFodnpPX1hrYnczM3MtSzVBNlR4UGNQTjh1NzBqZ2lyalNDVF81ZmFtRlotV3BpVHUwM0dnejhkemtMZDAwYkZ3NEhUT0RSSmdQV0I?oc=5",
+      "date": "2026-12-12T12:00:00.000Z",
+      "summary": "‘Everyone likes Erling Haaland’ - Joan Laporta responds to talk of Barcelona interest in Man City star&nbsp;&nbsp;Barca Blaugranes",
       "source": "Google News",
       "tags": [
         "football"
+      ]
+    },
+    {
+      "title": "Is teenage superstar Lamine Yamal at risk of burnout?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cw33gygd82nyo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-12T08:31:45.000Z",
+      "summary": "Barcelona and Spain have a generational talent in Lamine Yamal, but a growing list of fitness problems and a huge workload are raising questions about how carefully his career is being managed.",
+      "source": "BBC Sport",
+      "tags": [
+        "football"
+      ]
+    },
+    {
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "date": "2026-12-12T06:09:21.000Z",
+      "summary": "Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/ Comments URL: https://news.ycombinator.com/item?id=50863065 Points: 377 # Comments: 114",
+      "source": "Hacker News",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "FC Barcelona announce squad for La Liga match against Málaga - Barca Blaugranes",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORXJ6TWtqRUNQNEdlVF9aZmlyQTVZMk9rWVByR0lFRUsxWnhVOFF4WGdHM3NReWFoYlJBQTlCTkN3RFhmUHpxeko1cGVwUjVJQ2ZzRFQyNW5ySTBPUlVfNWxwOUJKVl9GVG9wSjBoLTQxY3d1UGhndkFsOFAyM2NQb2tsQkM5ZlRuUmVtVnRxeGM2eGhKSW10MWhHVUIzRXJGMTJiMw?oc=5",
+      "date": "2026-12-12T06:00:00.000Z",
+      "summary": "FC Barcelona announce squad for La Liga match against Málaga&nbsp;&nbsp;Barca Blaugranes",
+      "source": "Google News",
+      "tags": [
+        "football"
+      ]
+    },
+    {
+      "title": "Yo La Tengo Detail Spring 2027 Tour",
+      "link": "https://pitchfork.com/story/yo-la-tengo-detail-spring-2027-tour/",
+      "date": "2026-12-11T23:20:30.000Z",
+      "summary": "Experience “An Evening With Yo La Tengo” across North America in May and June",
+      "source": "Pitchfork",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "title": "Partizan Belgrade 83-76 Barça: Defeat in Serbia - FC Barcelona Website",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRWF6akp6RUdyMl85cUZNWHFDd3lkN2tuVFBCaDBER1BGdzJHaWxRT3FsTjRjSVpPSThuMWpST2szRGF2SlpoLXVqdnM5ak1seTMtS2NBbDJNUHEtYVZKNUJnU0hWN3pFczFPMXZpYnljN29Nb01WOHhJRE43cEtUSFJHejczLVc2cmdpXzJJdzYzenhFMnRaS2djSjd0MXVmWEFxLWxncktvRFpDYnpScEFR?oc=5",
+      "date": "2026-12-11T23:00:20.000Z",
+      "summary": "Partizan Belgrade 83-76 Barça: Defeat in Serbia&nbsp;&nbsp;FC Barcelona Website",
+      "source": "Google News",
+      "tags": [
+        "football"
+      ]
+    },
+    {
+      "title": "Nikon Japan Warns of a Z70 Shortage",
+      "link": "https://petapixel.com/2026/12/11/nikon-japan-warns-of-a-z70-shortage/",
+      "date": "2026-12-11T23:00:13.000Z",
+      "summary": "The Nikon Z70 is a great camera. Photographers appear to agree, prompting Nikon to warn Japanese customers that they might not receive Z70 preorders on time. [Read More]",
+      "source": "PetaPixel",
+      "tags": [
+        "photo"
+      ]
+    },
+    {
+      "title": "Gotye Sues Doechii for $10 Million Over “Anxiety” Sample",
+      "link": "https://pitchfork.com/story/gotye-seeks-dollar10-million-from-doechii-over-anxiety-sample/",
+      "date": "2026-12-11T22:17:58.000Z",
+      "summary": "In a new lawsuit, the singer claims he has “not received a single dollar” from Doechii’s hit",
+      "source": "Pitchfork",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "title": "Photographer Captures Stunning 4K Timelapse of French Polynesia’s Night Skies",
+      "link": "https://petapixel.com/2026/12/11/photographer-captures-stunning-4k-timelapse-of-french-polynesias-night-skies/",
+      "date": "2026-12-11T22:00:44.000Z",
+      "summary": "Photographer Gavin Heffernan has created a spectacular 4K timelapse film of Mo’orea, a volcanic island in French Polynesia, capturing everything from dramatic tropical storms and turquoise lagoons to the stars of the Southern Hemisphere. [Read More]",
+      "source": "PetaPixel",
+      "tags": [
+        "photo"
+      ]
+    },
+    {
+      "title": "From £45m Arsenal signing to £8.6m Barcelona bargain: Gabriel Jesus's agent reveals where he will end his career - Sports Mole",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMFIzaEpiR19uVHpIT2F5aWhfeWROdjQ3R0VSNy1CRDJpSnlrVUlRX21YT2Z3ZkN3UU1DVVZtX01LMFRydDl3eFF2V2NGN1p4NUNxcUdIQ0Q5R05zMjZ4dEpsQU85V1Jfek9aX2xncnhURDZuOU9TRDhMZW9BTXZZalVvWndhMVpEM2NmQnFTRHJFeG9pNERGNjQzQndBSEgyY2lRQTk3RThmLXpzQ29RSGFJSlV5cF9RaHgwX05jZ25VUHNQemhia28zUlNXclZUVmExcTJpN1JVQUc3c0IwVDhTdlA?oc=5",
+      "date": "2026-12-11T22:00:43.000Z",
+      "summary": "From £45m Arsenal signing to £8.6m Barcelona bargain: Gabriel Jesus's agent reveals where he will end his career&nbsp;&nbsp;Sports Mole",
+      "source": "Google News",
+      "tags": [
+        "football",
+        "ai"
+      ]
+    },
+    {
+      "title": "A First Look China Lucky’s Brand-New Chromogenic Black-and-White Film",
+      "link": "https://petapixel.com/2026/12/11/a-first-look-china-luckys-brand-new-chromogenic-black-and-white-film/",
+      "date": "2026-12-11T21:30:46.000Z",
+      "summary": "China Lucky Film is back with another new film, and it looks great. The film, Mono400, is a black-and-white negative chromogenic film, joining only one other film like it on the current market. [Read More]",
+      "source": "PetaPixel",
+      "tags": [
+        "photo"
+      ]
+    },
+    {
+      "title": "Urth Debuts Magnetic Filter Kit for Photographers",
+      "link": "https://petapixel.com/2026/12/11/urth-debuts-magnetic-filter-kit-for-photographers/",
+      "date": "2026-12-11T21:00:46.000Z",
+      "summary": "Urth has unveiled the Magnetic Essentials Filter Kit Pro, a four-filter bundle built for greater control over exposure, reflections, and front-element protection. Combining UV, CPL, ND8, and ND1000 filters in a magnetic mounting system, the kit comes in several thread sizes for d…",
+      "source": "PetaPixel",
+      "tags": [
+        "photo"
+      ]
+    },
+    {
+      "title": "Trail Camera Captures Another Cougar Cub in Michigan After 100-Year Gap",
+      "link": "https://petapixel.com/2026/12/11/trail-camera-captures-another-cougar-cub-in-michigan-after-100-year-gap/",
+      "date": "2026-12-11T20:58:38.000Z",
+      "summary": "A trail camera has captured a rare glimpse of a young cougar in Michigan, marking the third cougar cub confirmed in the state in two years after more than a century without documented reproduction. The Michigan Department of Natural Resources (DNR) identified an approximately thr…",
+      "source": "PetaPixel",
+      "tags": [
+        "photo"
+      ]
+    },
+    {
+      "title": "Japan’s CP+2027 Photography Show Will Be the Largest Ever",
+      "link": "https://petapixel.com/2026/12/11/japans-cp2027-photography-exhibition-will-be-the-largest-ever/",
+      "date": "2026-12-11T19:33:10.000Z",
+      "summary": "Japan's annual international Camera and Imaging Show (CP+) is returning to the Pacifico Yokohama center from February 25 through February 28, 2027. It will feature 138 exhibitors and around 800 on-site sessions, making it the biggest show in the event's history. [Read More]",
+      "source": "PetaPixel",
+      "tags": [
+        "photo"
+      ]
+    },
+    {
+      "title": "Three talking points ahead of Malaga vs Barcelona | La Liga MD 16 - Barca Universal",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaXZkVXA0MFNHcnRmZzh4TlBTcXRCZUdnaEFYRG1xUWlSM3UzRGlYT3VaNG10dFFac0liZTZ1eEk4TjdueVhuZlVBaXJ5U2NDRDVzUTFncG5Jcm1TVS1XSmU0V3VCRzI1dWxVbTZ2cGQxYlZYeFZRZndqVHdhQnJ4bWdxWGZ2TUZwLVlORmdEOHBEY0FQNmc?oc=5",
+      "date": "2026-12-11T19:17:01.000Z",
+      "summary": "Three talking points ahead of Malaga vs Barcelona | La Liga MD 16&nbsp;&nbsp;Barca Universal",
+      "source": "Google News",
+      "tags": [
+        "football"
+      ]
+    },
+    {
+      "title": "Award-Winning Cameras and Lenses On Sale At B&H",
+      "link": "https://petapixel.com/2026/12/11/award-winning-cameras-and-lenses-on-sale-at-bh/",
+      "date": "2026-12-11T18:55:12.000Z",
+      "summary": "The 2026 PetaPixel Awards recognize some of the year's most notable photo and video gear, and several discounted models from this year's list are available now, including a powerful MacBook Pro, cameras, and lenses. [Read More]",
+      "source": "PetaPixel",
+      "tags": [
+        "photo"
+      ]
+    },
+    {
+      "title": "Watch MIKE Reflect on One-Sided Relationships in “Mt. Misery” Video",
+      "link": "https://pitchfork.com/story/watch-mike-reflect-on-one-sided-relationships-in-mt-misery-video/",
+      "date": "2026-12-11T18:45:28.000Z",
+      "summary": "It’s the New York rapper’s first solo track since last year’s Showbiz!",
+      "source": "Pitchfork",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "title": "Hear Dead Man’s Bones’ New Song “Blue Light”",
+      "link": "https://pitchfork.com/story/hear-dead-mans-bones-new-song-blue-light/",
+      "date": "2026-12-11T17:22:13.000Z",
+      "summary": "The second comeback single from Ryan Gosling and Zach Shields’ ooky-spooky folk duo",
+      "source": "Pitchfork",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "title": "The Weeknd and Justice Premiere New Song in GTA VI Universe",
+      "link": "https://pitchfork.com/story/the-weeknd-and-justice-premiere-new-song-in-gta-vi-universe/",
+      "date": "2026-12-11T17:02:39.000Z",
+      "summary": "An animated Abel Tesfaye rematerialises IRL to duet with Michael McDonald in an elaborate Game Awards performance",
+      "source": "Pitchfork",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "title": "Ask HN: Technical books for learning AI?",
+      "link": "https://news.ycombinator.com/item?id=50854831",
+      "date": "2026-12-11T15:57:15.000Z",
+      "summary": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect! Comments URL: https://news.ycombinator.com/item?id=50854831 Points: 275…",
+      "source": "Hacker News",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "MJ Lenderman Shares Holiday Song “J. Christmas”",
+      "link": "https://pitchfork.com/story/mj-lenderman-shares-holiday-song-j-christmas/",
+      "date": "2026-12-11T15:35:13.000Z",
+      "summary": "“Santa and the mall cops/All said goodbye to joy”",
+      "source": "Pitchfork",
+      "tags": [
+        "music"
       ]
     },
     {
@@ -356,43 +588,13 @@
       ]
     },
     {
-      "title": "Hansi Flick: 'We want to keep our eight point lead' - FC Barcelona Website",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNU0NoOUJlSGxRN2piWGhlUzg5WVJEZ3plM29uaktxVnY1LW81UEZIajFKcGRMNVU4NXdWaDZMemNMTm1EYTJNSE5VZlU4dTNOdW83OTlaaUxvYzBpWXJ2clFFUWFJT3p4a2E2YkVaWU9zdy1aczV0aE9iYVB4bktieF9EVFp4QS15Mzh5dUpNVjhLZklydkFLdnpFVDgwaUVEcmhjRGs1a0V2eWgybnVabk00MlhOb1hFOGtaV1dB?oc=5",
-      "date": "2026-12-11T14:19:24.000Z",
-      "summary": "Hansi Flick: 'We want to keep our eight point lead'&nbsp;&nbsp;FC Barcelona Website",
+      "title": "For the First Time Post-Lionel Messi, Barcelona Are Once Again the Best Team in the World - Opta Analyst",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc0FaT256emxQMjFydzBRTWw3OHRVRHBVQlJjWUpZejhXT1VvWGY0bk1yQVFNSzV2WGZCcGgyU0t5X2ZsdEQ3ek54dzJWeGdaRXlXUWJENXVGTmFScW5nMzJTc1ZvZE16bjFpaVEzTV9YS19xb3F1VWNlM25JSTB0ZUJHM0pLUkFKVUVtTEh5cmQ?oc=5",
+      "date": "2026-12-11T11:41:03.000Z",
+      "summary": "For the First Time Post-Lionel Messi, Barcelona Are Once Again the Best Team in the World&nbsp;&nbsp;Opta Analyst",
       "source": "Google News",
       "tags": [
         "football"
-      ]
-    },
-    {
-      "title": "Godox Joins the Keychain Camera Craze With Film Roll, Cassette Tape, and Cat Designs",
-      "link": "https://petapixel.com/2026/12/11/godox-joins-the-keychain-camera-craze-with-film-roll-cassette-tape-and-cat-designs/",
-      "date": "2026-12-11T14:16:08.000Z",
-      "summary": "Godox has jumped into the keychain camera craze in style, debuting three very different models — including a Tamagotchi-looking camera shaped like a cat. [Read More]",
-      "source": "PetaPixel",
-      "tags": [
-        "photo"
-      ]
-    },
-    {
-      "title": "Photographer Recovers His Stolen Fujifilm X100VI After Spotting It On Facebook Marketplace",
-      "link": "https://petapixel.com/2026/12/11/photographer-recovers-his-stolen-fujifilm-x100vi-after-spotting-it-on-facebook-marketplace/",
-      "date": "2026-12-11T12:10:09.000Z",
-      "summary": "A photographer recovered his stolen Fujifilm X100VI after spotting a suspicious mark on Facebook Marketplace and identifying the camera by his engraving. [Read More]",
-      "source": "PetaPixel",
-      "tags": [
-        "photo"
-      ]
-    },
-    {
-      "title": "Camera Tripod Mistaken for Rifle Sparks 911 Emergency at University of Massachusetts",
-      "link": "https://petapixel.com/2026/12/11/camera-tripod-mistaken-for-rifle-sparks-911-emergency-at-university-of-massachusetts/",
-      "date": "2026-12-11T11:20:51.000Z",
-      "summary": "A man carrying a tripod across the University of Massachusetts Amherst campus sparked an emergency alert after his camera gear was mistaken for a rifle. [Read More]",
-      "source": "PetaPixel",
-      "tags": [
-        "photo"
       ]
     },
     {
@@ -406,141 +608,10 @@
       ]
     },
     {
-      "title": "Instagram Expands Its Video Editing App, Offering Free Cloud Storage",
-      "link": "https://petapixel.com/2026/12/11/instagram-expands-its-video-editing-app-offering-free-cloud-storage/",
-      "date": "2026-12-11T10:24:57.000Z",
-      "summary": "Meta has introduced new subscription options for Edits, its video-editing app, adding cloud storage and expanded access to AI-powered tools. [Read More]",
-      "source": "PetaPixel",
-      "tags": [
-        "ai",
-        "photo"
-      ]
-    },
-    {
-      "title": "Hansi Flick considering Barcelona academy debuts for Copa del Rey clash against Real Zaragoza - report - Barca Universal",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcGRkRTIzRjZVckhKZ0piS3g2RDVBWFhOUGp4QW9VYVRycnJRd1B4V3NzX09BYmRFS04tbHNJeEpsYkY0WjY3cGl0NE9qa0RYZnFfMFlqZGRrdTZfSlRLbWRJellfWWJxWVdGR0VlcVg1TUpERVdnZmhDLWpmSWVjalRhbmtua295cl9JTG1Hb1dERWNZalhQbHl4UktncHdMVDJKTS1ZVGZCOTI0QVZ2YnVzMWw2RTdjUjRfQmx2N3hhUmR3TXpV?oc=5",
-      "date": "2026-12-11T09:21:36.000Z",
-      "summary": "Hansi Flick considering Barcelona academy debuts for Copa del Rey clash against Real Zaragoza - report&nbsp;&nbsp;Barca Universal",
-      "source": "Google News",
-      "tags": [
-        "football"
-      ]
-    },
-    {
-      "title": "New danger: Barcelona star pays the price for Flick's plan - Goal.com",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORzRCV3k0Y0x6dzZCZ1BrWEJsb0xUa2Z3Vm5wUWhKX1c0azRab1RIZkRucnFlY3pHRS0xNzR5aktyU3Z3cDBKT2Ffek9iS2dtY25xV2NPdldORTBUZGdoS0lTRFBrTDBiUWM2ODJnX3ZLX1VOc3F4dlQxVWNzQUNscnhnbVRtdmEwb29Ub3dSZ2NmVDZ5a2MxRG9kaFhLcFBsTlJGZlpIaG5EWm9SRlE?oc=5",
-      "date": "2026-12-11T07:56:22.000Z",
-      "summary": "New danger: Barcelona star pays the price for Flick's plan&nbsp;&nbsp;Goal.com",
-      "source": "Google News",
-      "tags": [
-        "football"
-      ]
-    },
-    {
-      "title": "Transfer Rumors: Arsenal Ready Shock Vinicius Jr Offer; Haaland’s Barcelona Blow - Sports Illustrated",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUEtpVVZTWEExeEFlTWJOSEhQLV9lcDVrTmQ1cTk5bmxJRE1mNVdITUhxZ1ZJbDNzc3dEZGluc2xTNFc4bEs2NktDQW5yRTY5c3FzTTlrVjUwT0V3WjJmV1dyQlc4b01MNEVCeU8yeUtlYm5LT3RfdDhtV2hTWnVZMlR0S0NCN1B6cFJKTF9rcDNzOGZVb3E1TVU4ZFc?oc=5",
-      "date": "2026-12-11T00:05:00.000Z",
-      "summary": "Transfer Rumors: Arsenal Ready Shock Vinicius Jr Offer; Haaland’s Barcelona Blow&nbsp;&nbsp;Sports Illustrated",
-      "source": "Google News",
-      "tags": [
-        "football"
-      ]
-    },
-    {
       "title": "Don McLean, Chronicler of the ’60s With “American Pie,” Dies at 81",
       "link": "https://pitchfork.com/story/don-mclean-chronicler-of-the-60s-with-american-pie-dies-at-81/",
       "date": "2026-12-10T21:56:07.000Z",
       "summary": "The folk singer-songwriter suffered a heart attack related to complications from heart disease",
-      "source": "Pitchfork",
-      "tags": [
-        "music"
-      ]
-    },
-    {
-      "title": "goat (jp) Plot 2027 North American Tour",
-      "link": "https://pitchfork.com/story/goat-jp-plot-2027-north-american-tour/",
-      "date": "2026-12-10T21:51:41.000Z",
-      "summary": "The Osaka band will make stops in New York, Los Angeles, Toronto, and more",
-      "source": "Pitchfork",
-      "tags": [
-        "music"
-      ]
-    },
-    {
-      "title": "Chroma Six:17 Review: The Most Well-Rounded Medium Format Panoramic Camera",
-      "link": "https://petapixel.com/2026/12/10/chroma-six17-review-the-most-well-rounded-medium-format-panoramic-camera/",
-      "date": "2026-12-10T21:05:18.000Z",
-      "summary": "Earlier this year, I compared my experiences with three medium format panoramic cameras, citing pros and cons of using each. Not long after, Chroma asked if I would take a look at the Six:17 camera system to see how it stacked up, and I'm glad they did. [Read More]",
-      "source": "PetaPixel",
-      "tags": [
-        "photo"
-      ]
-    },
-    {
-      "title": "Eric Cantona says Barcelona star Lamine Yamal ‘can become the best player in history’ - Barca Blaugranes",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMnk5dUFPODc5d2lpakJKMXFlQWVyU1BnbFJaUkl0ZFJXd1ZfZmc5dFJIdzBzYXUxalc5b3lPQ2xjQ1hLUEs5cEt1VnMtbUt6dVgtVS1LY05FVHI1Z183TmRaeU5GYWhrU3lYWHZPdEdaT0pKRmVSNmdyWVR3ZmtSYXF6UHQyTFI3Rm5PZGV5Z2txYmt4WlpHZ3Rrd280aDVMWk9qRjhyOUpLZFJDNjZZR3VXNA?oc=5",
-      "date": "2026-12-10T21:00:00.000Z",
-      "summary": "Eric Cantona says Barcelona star Lamine Yamal ‘can become the best player in history’&nbsp;&nbsp;Barca Blaugranes",
-      "source": "Google News",
-      "tags": [
-        "football"
-      ]
-    },
-    {
-      "title": "Lindsey Buckingham Is an Indie Rock Artist Now",
-      "link": "https://pitchfork.com/story/lindsey-buckingham-is-an-indie-rock-artist-now/",
-      "date": "2026-12-10T20:14:18.000Z",
-      "summary": "The former Fleetwood Mac musician will release his next solo album on Secretly Canadian",
-      "source": "Pitchfork",
-      "tags": [
-        "music"
-      ]
-    },
-    {
-      "title": "Randy Newman Wrote a Song About Taylor Swift",
-      "link": "https://pitchfork.com/story/randy-newman-wrote-a-song-about-taylor-swift/",
-      "date": "2026-12-10T19:23:38.000Z",
-      "summary": "In it, he calls her “the greatest celebrity the world has ever known”",
-      "source": "Pitchfork",
-      "tags": [
-        "music"
-      ]
-    },
-    {
-      "title": "Falcam’s TreeRoot Pro Is Taller and Has a Substantially Improved Ball Head",
-      "link": "https://petapixel.com/2026/12/10/falcams-treeroot-pro-is-taller-and-has-a-substantially-improved-ball-head/",
-      "date": "2026-12-10T18:07:37.000Z",
-      "summary": "Falcam has announced the TreeRoot Pro, an upgraded version of its lightweight TreeRoot travel tripod that features a new center column, taller reach, and a substantially improved ball head. [Read More]",
-      "source": "PetaPixel",
-      "tags": [
-        "photo"
-      ]
-    },
-    {
-      "title": "The Geminids Meteor Shower Peaks This Weekend: Where to Get the Best View",
-      "link": "https://petapixel.com/2026/12/10/the-geminids-meteor-shower-peaks-this-weekend-where-to-get-the-best-view/",
-      "date": "2026-12-10T17:28:12.000Z",
-      "summary": "The strongest annual meteor shower is coming to town this weekend, and all stargazers need to see the Geminids is a clear patch of sky. [Read More]",
-      "source": "PetaPixel",
-      "tags": [
-        "photo"
-      ]
-    },
-    {
-      "title": "Don Pettit on Shooting 1.2 Million Photos in Orbit and Why Space Gear Gets Burned Up",
-      "link": "https://petapixel.com/2026/12/10/don-pettit-on-shooting-1-2-million-photos-in-orbit-and-why-space-gear-gets-burned-up/",
-      "date": "2026-12-10T17:21:01.000Z",
-      "summary": "Nikon has a long history with NASA and space science. Astronauts aboard the International Space Station (ISS) famously use Nikon cameras, including the Nikon Z9, and the Z9 even traveled to the Moon aboard the Artemis II mission earlier this year. As part of its ongoing commitmen…",
-      "source": "PetaPixel",
-      "tags": [
-        "photo"
-      ]
-    },
-    {
-      "title": "OsamaSon Drop-Dashes Into Sonic the Hedgehog 4 Soundtrack",
-      "link": "https://pitchfork.com/story/osamason-drop-dashes-into-sonic-the-hedgehog-4-soundtrack/",
-      "date": "2026-12-10T16:01:03.000Z",
-      "summary": "Give “Too Fast 4 U!” a spin now",
       "source": "Pitchfork",
       "tags": [
         "music"
@@ -554,36 +625,6 @@
       "source": "ScienceDaily Chemistry",
       "tags": [
         "chem"
-      ]
-    },
-    {
-      "title": "Ellie Goulding Drops Lawsuit Against Ex-Managers Over Live Nation Ties",
-      "link": "https://pitchfork.com/story/ellie-goulding-drops-lawsuit-against-ex-managers-over-live-nation-ties/",
-      "date": "2026-12-10T01:45:56.000Z",
-      "summary": "Goulding had accused TaP Management’s Benedict Mawson and Edward Millett of failing to disclose a business relationship that constituted a conflict of interest",
-      "source": "Pitchfork",
-      "tags": [
-        "music"
-      ]
-    },
-    {
-      "title": "A Twin Peaks Video Game Is Coming",
-      "link": "https://pitchfork.com/story/a-twin-peaks-video-game-is-coming/",
-      "date": "2026-12-09T23:56:00.000Z",
-      "summary": "With the blessing of David Lynch’s estate",
-      "source": "Pitchfork",
-      "tags": [
-        "music"
-      ]
-    },
-    {
-      "title": "Barcelona vs Man City - UEFA.com",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSEpHX0RMUmZsYkJfNWw0dTNfUUpKdXpIX2pYTXpZVjBGVUFWdjJwQlhYSGhDY1pBWERJM28wRFpwNkd1c3pNUUVXbGdXZy1kVldNNXZieG40LUtwd0pMVVplNGs0SUF0T3BwSHdrXzFsNk5yTURzXzVEQ1VGRUxPVlR0eTE?oc=5",
-      "date": "2026-12-08T08:00:00.000Z",
-      "summary": "Barcelona vs Man City&nbsp;&nbsp;UEFA.com",
-      "source": "Google News",
-      "tags": [
-        "football"
       ]
     },
     {
@@ -631,16 +672,6 @@
       "link": "https://www.sciencedaily.com/releases/2026/11/261123005341.htm",
       "date": "2026-11-24T11:18:20.000Z",
       "summary": "Scientists have discovered a strange form of magnetism in an ordinary-looking metal that has no overall magnetization yet profoundly changes how electrons behave. The breakthrough offers a promising new path toward understanding exotic quantum materials and developing future elec…",
-      "source": "ScienceDaily Chemistry",
-      "tags": [
-        "chem"
-      ]
-    },
-    {
-      "title": "Einstein’s relativity just upended a fundamental rule of chemistry",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261120075602.htm",
-      "date": "2026-11-20T12:56:02.000Z",
-      "summary": "A surprising discovery at Brown University is challenging one of chemistry's most fundamental textbook explanations. Researchers found direct evidence that Einstein's theory of relativity changes how heavy atoms form triple bonds, causing normally distinct types of chemical bonds…",
       "source": "ScienceDaily Chemistry",
       "tags": [
         "chem"
