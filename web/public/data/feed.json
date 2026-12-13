@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T14:59:01.533Z",
+  "generatedAt": "2026-12-13T13:43:56.280Z",
   "interests": [
     {
       "id": "football",
@@ -217,7 +217,7 @@
       "link": "https://huggingface.co/papers/2612.17132",
       "date": "2026-12-10T00:00:00.000Z",
       "summary": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observat…",
-      "score": 20,
+      "score": 22,
       "source": "Hugging Face Daily Papers",
       "tags": []
     },
@@ -253,7 +253,7 @@
       "link": "https://huggingface.co/papers/2612.17246",
       "date": "2026-12-10T00:00:00.000Z",
       "summary": "Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly without using the image. To study this gap, we define latent knowl…",
-      "score": 86,
+      "score": 89,
       "source": "Hugging Face Daily Papers",
       "tags": []
     },
@@ -262,7 +262,7 @@
       "link": "https://huggingface.co/papers/2612.17162",
       "date": "2026-12-10T00:00:00.000Z",
       "summary": "Multiplayer world models must synthesize consistent views of a shared environment while preserving the consequences of each player's actions. Existing approaches either leave physical state implicit in visual features or separate its evolution from video generation through an ext…",
-      "score": 6,
+      "score": 7,
       "source": "Hugging Face Daily Papers",
       "tags": []
     },
@@ -271,7 +271,7 @@
       "link": "https://huggingface.co/papers/2612.16918",
       "date": "2026-12-10T00:00:00.000Z",
       "summary": "Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose MiDiVLA, a framework for learning latent actions from unlabeled Internet videos through multi-sca…",
-      "score": 36,
+      "score": 37,
       "source": "Hugging Face Daily Papers",
       "tags": []
     },
@@ -280,7 +280,7 @@
       "link": "https://huggingface.co/papers/2612.17181",
       "date": "2026-12-10T00:00:00.000Z",
       "summary": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software tur…",
-      "score": 127,
+      "score": 133,
       "source": "Hugging Face Daily Papers",
       "tags": []
     },
@@ -289,7 +289,7 @@
       "link": "https://huggingface.co/papers/2612.14114",
       "date": "2026-12-09T00:00:00.000Z",
       "summary": "Task-generating recursive self-play enables language models to improve through iterative task generation and learning. However, its learning objective primarily focuses on performance over evolving curricula, without explicitly accounting for continued adherence to the principles…",
-      "score": 1,
+      "score": 2,
       "source": "Hugging Face Daily Papers",
       "tags": []
     },
@@ -307,7 +307,7 @@
       "link": "https://huggingface.co/papers/2612.15277",
       "date": "2026-12-09T00:00:00.000Z",
       "summary": "Robotic manipulation requires both task-level reasoning and precise, efficient action execution. Vision-language models (VLMs) provide strong task understanding and long-horizon reasoning, but using them for direct robot control is costly and imprecise. World-action models (WAMs)…",
-      "score": 5,
+      "score": 6,
       "source": "Hugging Face Daily Papers",
       "tags": [
         "ai"
@@ -318,7 +318,7 @@
       "link": "https://huggingface.co/papers/2612.15230",
       "date": "2026-12-09T00:00:00.000Z",
       "summary": "A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing methods to open-web search presents challenges in verification, attribution, and edit…",
-      "score": 33,
+      "score": 35,
       "source": "Hugging Face Daily Papers",
       "tags": [
         "ai"
@@ -327,13 +327,113 @@
   ],
   "news": [
     {
-      "title": "Barcelona working towards sealing 16-year-old La Masia prodigy’s contract renewal - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ1ladllPWXFRZnhnQXVJY3hvblVIRXkyRFFBM05WdTBuU0dpa2c2clg5eGlhbWN5V21mQmtnMkxPYk9hakw5OWd0UEVzN1dUczcxZW1CVWMwYkoxN2lqSC1TZDdvbWNkVUd4Uld1SlQ5czJJcjFscXlPY0JtM28zaDVLTTFYeHRDVXUtYmNPZ2FxNjQ2d3Jv?oc=5",
-      "date": "2026-12-12T14:19:00.000Z",
-      "summary": "Barcelona working towards sealing 16-year-old La Masia prodigy’s contract renewal&nbsp;&nbsp;Yahoo Sports",
+      "title": "Recovery session after win at La Rosaleda stadium - FC Barcelona Website",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcGlIeThWeUwzTDZxb1plUzVqYjVLcDlEbG1xaWxKWjNpdUo2Um9fV3VRX1EzMWZieTBZWklnNlRpR1RIdUlmSW4zQnRZc3I3V0ZNeXBjV2pGWEd0aEwzTkQtTkpodk9LZVVuMEhLR05Uc3RrSTB2eF9EcmQzZVVDclkyWjRVdGJockdyb1dzUWlUeXJjMEY0TzE2YzAwYUNsb2JhLXRjMWJJOXZzazhOTWllQ2lvZ1NDTzZQYmVmWQ?oc=5",
+      "date": "2026-12-13T13:05:16.000Z",
+      "summary": "Recovery session after win at La Rosaleda stadium&nbsp;&nbsp;FC Barcelona Website",
       "source": "Google News",
       "tags": [
         "football"
+      ]
+    },
+    {
+      "title": "Ricoh Pentax in 2026: The Death of the Pentax DSLR Casts a Long Shadow",
+      "link": "https://petapixel.com/2026/12/13/ricoh-pentax-in-2026-the-death-of-the-pentax-dslr-casts-a-long-shadow/",
+      "date": "2026-12-13T13:00:27.000Z",
+      "summary": "2026 was tough for Ricoh Pentax. On one hand, the Ricoh GR IV released last year is so popular that it is regularly sold out. On the other, the current Pentax K-series DSLR lineup is discontinued. Medium highs and very low lows. [Read More]",
+      "source": "PetaPixel",
+      "tags": [
+        "photo"
+      ]
+    },
+    {
+      "title": "'He is priceless' - Barcelona president Joan Laporta insists 'genius' Lamine Yamal is untouchable after recalling rejected €250m PSG bid - Goal.com",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYVJKVkh0aHN5RUNnWEhYejVzYmVQNXhGUW1CSU9hYUNHTTBJX3FJQnZxWVJIbW5CRERIVkdnazhWdm9KTWVRbloySXY3UmhQdmRxS2llcy1wV2VwVWQwZEt3N0NjMS1oTWIzWXNJeVZsYVRIeXFTOHZFc3JRUDFKZS1WaERFUnRxUkNDZ1BCcTJHbWF6V1hXVTB5YUZTSUNuX0x1WUx1d3V4YVFtWEE?oc=5",
+      "date": "2026-12-13T12:56:18.000Z",
+      "summary": "'He is priceless' - Barcelona president Joan Laporta insists 'genius' Lamine Yamal is untouchable after recalling rejected €250m PSG bid&nbsp;&nbsp;Goal.com",
+      "source": "Google News",
+      "tags": [
+        "football"
+      ]
+    },
+    {
+      "title": "Leica Documentary Celebrates a Century of Photography and the People Behind the Camera",
+      "link": "https://petapixel.com/2026/12/13/leica-documentary-celebrates-a-century-of-photography-and-the-people-behind-the-camera/",
+      "date": "2026-12-13T12:00:53.000Z",
+      "summary": "Leica is marking a century of photography with Leica – A Century of Vision, a documentary exploring the photographers, images, and historical moments shaped by the company's cameras. Featuring perspectives from influential photographers across generations, the film examines how L…",
+      "source": "PetaPixel",
+      "tags": [
+        "photo"
+      ]
+    },
+    {
+      "title": "New Barcelona signing winning over Hansi Flick with top-notch performances - Barca Universal",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN3l6dGJVZDRodm52TEpQd3VKT2o1Zld2RF9oRVFzQTI0QmxFNXJ3SVA2dkhfSGJhaUNvUjZsVDVrX01YTldNeVNGcGV1Wjh5aDByS3lOaThfOEdadDMzTkxPNFpHLXVYSXZCbHZleGt3UEtHbUlUSENJMmoyelFCNS1TN2Q5cUtyUWVCLV82QUxWWTZuWkdUTGFQd3VkWHgzTUtvNQ?oc=5",
+      "date": "2026-12-13T10:03:03.000Z",
+      "summary": "New Barcelona signing winning over Hansi Flick with top-notch performances&nbsp;&nbsp;Barca Universal",
+      "source": "Google News",
+      "tags": [
+        "football"
+      ]
+    },
+    {
+      "title": "Brazzo laments mistakes of past in breakdown of war vs. FC Barcelona boss Hansi Flick - Bavarian Football Works",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYlFEOUJidDBYX0NQWGZXNGNHaGFvVUpRcFpsOUF3Uml0OHVvc1JDTEZKeDVScmFDaUhucU1JN1l4MnltMkhGai04Uk9FRVVoV2lvWTlreUlESDA3Sk5NUmozQ0Z0MlIwZ3ZYVmtGOEFYTDE4MG14U2VFT2oyT2VmcmZ3WVZfTUQxeThhQmhuU1p4dzU3Nzd2VWRWaExoME04VTUxV3VQTXpvU3NFQWgxMC1DLXMyOXN0UGRMQWhNWHVMbFlqVEd2WE5ZcTlKYmxhb2JXa0Q3YUFRbVlsekwwWEZNaHRYUQ?oc=5",
+      "date": "2026-12-13T06:30:00.000Z",
+      "summary": "Brazzo laments mistakes of past in breakdown of war vs. FC Barcelona boss Hansi Flick&nbsp;&nbsp;Bavarian Football Works",
+      "source": "Google News",
+      "tags": [
+        "football"
+      ]
+    },
+    {
+      "title": "Liverpool transfer to sign £47m Barcelona 'machine' ON as Deco reveals Reds 'deadline' for deal - TEAMtalk",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRFdqVXZGdF9uQ2p3cmN6c3k2UVhDUnUzOTNKRFFicHdsajZfYWVDVWxheEJEZTZHVDZqZExXTFNjeGJ2eDlaVFhCaHc5cW9US3lqV2gxejlndEpwSGMzaVRxMmU0aVRhSFpPZWhNYUpMLU5lbUpMaFZPU2lxeEV6ZXgyZ3AtSGZSeGdXN1lEQ3ByWVVsVGU2cmJIUjhIQWVkY2RaMW43OHFzX3U3UEFQNQ?oc=5",
+      "date": "2026-12-13T06:04:43.000Z",
+      "summary": "Liverpool transfer to sign £47m Barcelona 'machine' ON as Deco reveals Reds 'deadline' for deal&nbsp;&nbsp;TEAMtalk",
+      "source": "Google News",
+      "tags": [
+        "football"
+      ]
+    },
+    {
+      "title": "Barcelona winners, losers and player ratings as Fermin Lopez and Gabriel Jesus bag doubles against Malaga - Barca Blaugranes",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMDl4MGpwQzFFRl9XUlN6ZG81NU94bHhSTUNUVlYyUmVpSVhRUndkeE9CRTNicWo5dmNFNEV5OU9iWXczc2ZjVGxEQi1GelFmZW14QnVTdXg3VlR3MWVVQVp1dDlWSWVYU2tVbGwyX3cxZERMdE9YcnI0cVpKeFo4eFd4TzhkV0dGUnRQdXk2NmlPZi1uazFnUXdfZXctUDBqMzhaR0lfRmlzckUwNmd4MWt0LXlpeENhODVTRmpydVR3MTM2cnZyQ29JaWZnOE5rZlljcg?oc=5",
+      "date": "2026-12-12T21:20:00.000Z",
+      "summary": "Barcelona winners, losers and player ratings as Fermin Lopez and Gabriel Jesus bag doubles against Malaga&nbsp;&nbsp;Barca Blaugranes Flick 44 from 44 in the league&nbsp;&nbsp;FC Barcelona Website FC Barcelona cruise to 0-6 win over woeful Málaga&nbsp;&nbsp;Goal.com",
+      "source": "Google News",
+      "tags": [
+        "football"
+      ]
+    },
+    {
+      "title": "Why Rodri was taken off at half-time for Barcelona vs Málaga - Get Spanish Football News",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMFYwOUVkb1lsRTlmZ3RUbjhTZHBNaFltVG9GTTVzQU1ldXc3ZW1iLXhWaXJicW5jSGd2a0plQXVEc0sxMzlTbVctZ01fbXRXZ2tkMzdEWlBwQUs5SGFsZElhS2RGOS1YT3dkZHk5MFdBa01BTk1lRXZib3BmTTNHTUM5WTdpb0o3c0o1OEZrMUtlZmxtTTh2Y1FB?oc=5",
+      "date": "2026-12-12T20:55:00.000Z",
+      "summary": "Why Rodri was taken off at half-time for Barcelona vs Málaga&nbsp;&nbsp;Get Spanish Football News",
+      "source": "Google News",
+      "tags": [
+        "football"
+      ]
+    },
+    {
+      "title": "Man Utd and Barcelona in talks for Alejandro Balde transfer as fee revealed - Football365",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxObWRIX1d2QkxnMmgyQVA2UDdPcUQwV1RhMVFVZU9ieFNwcGRFSEpDcnlRWWFueUdJaGhsNEdWWVE5N052UHEzNzlwZzd1Mk0tUDhtR1JNM3Z2X1lndUtMYkJwdTFYc3VtNWlGWHBZamhRdmlnRDN4bWlrMm9KLW90Njk0NFdVdlpWb2hFYzQtbXBsc0hzYlNrR2ZQVG10dw?oc=5",
+      "date": "2026-12-12T20:42:01.000Z",
+      "summary": "Man Utd and Barcelona in talks for Alejandro Balde transfer as fee revealed&nbsp;&nbsp;Football365",
+      "source": "Google News",
+      "tags": [
+        "football"
+      ]
+    },
+    {
+      "title": "Chris and Jordan’s List of the Best and Worst Cameras and Lenses of 2026",
+      "link": "https://petapixel.com/2026/12/12/chris-and-jordans-list-of-the-best-and-worst-cameras-and-lenses-of-2026/",
+      "date": "2026-12-12T15:00:29.000Z",
+      "summary": "It's that time of year again! Jordan Drake and I pick our favorite and least favorite cameras and lenses of the year. When we create these annual lists, we also engage in some friendly competition and imbibe a cocktail (or five). [Read More]",
+      "source": "PetaPixel",
+      "tags": [
+        "photo"
       ]
     },
     {
@@ -347,16 +447,6 @@
       ]
     },
     {
-      "title": "Barcelona winger Anthony Gordon reveals why Spain's kick-offs are tougher than English football - Goal.com",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWlJmQUhfUHhiejlRcHcxazY0dEd4dEk3RWcyY25rSW9kZHpxaFNCVlFXOUJwV3NQNWdOdERrQUZUWDVudHJLMXlSejVLcnZlVDZkSDBVYWE2X0lOc3ZwT1F6TTJuUGd5YW9RT3EtM04xY1k1TGVBenBhNFRNaTdsTE0zVXVPcWZKVjlSdFVnc0UyUGlUdVF6a1drclN1bjFfM05ucldiZ3VISjczcWdSY2lBOXNNMms?oc=5",
-      "date": "2026-12-12T13:33:00.000Z",
-      "summary": "Barcelona winger Anthony Gordon reveals why Spain's kick-offs are tougher than English football&nbsp;&nbsp;Goal.com",
-      "source": "Google News",
-      "tags": [
-        "football"
-      ]
-    },
-    {
       "title": "New plastic uses atomic chaos to block heat without sacrificing strength",
       "link": "https://www.sciencedaily.com/releases/2026/12/261209235654.htm",
       "date": "2026-12-12T13:22:11.000Z",
@@ -367,46 +457,6 @@
       ]
     },
     {
-      "title": "‘Everyone likes Erling Haaland’ - Joan Laporta responds to talk of Barcelona interest in Man City star - Barca Blaugranes",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcUNwd1F2NTJMczJ0bU9ZLU1MTjJvYUJubGFJWHVfOFBGeUF4VGg2OThsR3Nlb2d1d3hwMWRmUlgtcVdqX3g0RnVocVFDN256U0VuR2NORXlWaHBuMGNhT0llbjVINWRLQmFodnpPX1hrYnczM3MtSzVBNlR4UGNQTjh1NzBqZ2lyalNDVF81ZmFtRlotV3BpVHUwM0dnejhkemtMZDAwYkZ3NEhUT0RSSmdQV0I?oc=5",
-      "date": "2026-12-12T12:00:00.000Z",
-      "summary": "‘Everyone likes Erling Haaland’ - Joan Laporta responds to talk of Barcelona interest in Man City star&nbsp;&nbsp;Barca Blaugranes",
-      "source": "Google News",
-      "tags": [
-        "football"
-      ]
-    },
-    {
-      "title": "Is teenage superstar Lamine Yamal at risk of burnout?",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cw33gygd82nyo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-12T08:31:45.000Z",
-      "summary": "Barcelona and Spain have a generational talent in Lamine Yamal, but a growing list of fitness problems and a huge workload are raising questions about how carefully his career is being managed.",
-      "source": "BBC Sport",
-      "tags": [
-        "football"
-      ]
-    },
-    {
-      "title": "Search smuggling: AI rigs its research to prove its point",
-      "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-      "date": "2026-12-12T06:09:21.000Z",
-      "summary": "Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/ Comments URL: https://news.ycombinator.com/item?id=50863065 Points: 377 # Comments: 114",
-      "source": "Hacker News",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "title": "FC Barcelona announce squad for La Liga match against Málaga - Barca Blaugranes",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORXJ6TWtqRUNQNEdlVF9aZmlyQTVZMk9rWVByR0lFRUsxWnhVOFF4WGdHM3NReWFoYlJBQTlCTkN3RFhmUHpxeko1cGVwUjVJQ2ZzRFQyNW5ySTBPUlVfNWxwOUJKVl9GVG9wSjBoLTQxY3d1UGhndkFsOFAyM2NQb2tsQkM5ZlRuUmVtVnRxeGM2eGhKSW10MWhHVUIzRXJGMTJiMw?oc=5",
-      "date": "2026-12-12T06:00:00.000Z",
-      "summary": "FC Barcelona announce squad for La Liga match against Málaga&nbsp;&nbsp;Barca Blaugranes",
-      "source": "Google News",
-      "tags": [
-        "football"
-      ]
-    },
-    {
       "title": "Yo La Tengo Detail Spring 2027 Tour",
       "link": "https://pitchfork.com/story/yo-la-tengo-detail-spring-2027-tour/",
       "date": "2026-12-11T23:20:30.000Z",
@@ -414,16 +464,6 @@
       "source": "Pitchfork",
       "tags": [
         "music"
-      ]
-    },
-    {
-      "title": "Partizan Belgrade 83-76 Barça: Defeat in Serbia - FC Barcelona Website",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRWF6akp6RUdyMl85cUZNWHFDd3lkN2tuVFBCaDBER1BGdzJHaWxRT3FsTjRjSVpPSThuMWpST2szRGF2SlpoLXVqdnM5ak1seTMtS2NBbDJNUHEtYVZKNUJnU0hWN3pFczFPMXZpYnljN29Nb01WOHhJRE43cEtUSFJHejczLVc2cmdpXzJJdzYzenhFMnRaS2djSjd0MXVmWEFxLWxncktvRFpDYnpScEFR?oc=5",
-      "date": "2026-12-11T23:00:20.000Z",
-      "summary": "Partizan Belgrade 83-76 Barça: Defeat in Serbia&nbsp;&nbsp;FC Barcelona Website",
-      "source": "Google News",
-      "tags": [
-        "football"
       ]
     },
     {
@@ -457,17 +497,6 @@
       ]
     },
     {
-      "title": "From £45m Arsenal signing to £8.6m Barcelona bargain: Gabriel Jesus's agent reveals where he will end his career - Sports Mole",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMFIzaEpiR19uVHpIT2F5aWhfeWROdjQ3R0VSNy1CRDJpSnlrVUlRX21YT2Z3ZkN3UU1DVVZtX01LMFRydDl3eFF2V2NGN1p4NUNxcUdIQ0Q5R05zMjZ4dEpsQU85V1Jfek9aX2xncnhURDZuOU9TRDhMZW9BTXZZalVvWndhMVpEM2NmQnFTRHJFeG9pNERGNjQzQndBSEgyY2lRQTk3RThmLXpzQ29RSGFJSlV5cF9RaHgwX05jZ25VUHNQemhia28zUlNXclZUVmExcTJpN1JVQUc3c0IwVDhTdlA?oc=5",
-      "date": "2026-12-11T22:00:43.000Z",
-      "summary": "From £45m Arsenal signing to £8.6m Barcelona bargain: Gabriel Jesus's agent reveals where he will end his career&nbsp;&nbsp;Sports Mole",
-      "source": "Google News",
-      "tags": [
-        "football",
-        "ai"
-      ]
-    },
-    {
       "title": "A First Look China Lucky’s Brand-New Chromogenic Black-and-White Film",
       "link": "https://petapixel.com/2026/12/11/a-first-look-china-luckys-brand-new-chromogenic-black-and-white-film/",
       "date": "2026-12-11T21:30:46.000Z",
@@ -482,46 +511,6 @@
       "link": "https://petapixel.com/2026/12/11/urth-debuts-magnetic-filter-kit-for-photographers/",
       "date": "2026-12-11T21:00:46.000Z",
       "summary": "Urth has unveiled the Magnetic Essentials Filter Kit Pro, a four-filter bundle built for greater control over exposure, reflections, and front-element protection. Combining UV, CPL, ND8, and ND1000 filters in a magnetic mounting system, the kit comes in several thread sizes for d…",
-      "source": "PetaPixel",
-      "tags": [
-        "photo"
-      ]
-    },
-    {
-      "title": "Trail Camera Captures Another Cougar Cub in Michigan After 100-Year Gap",
-      "link": "https://petapixel.com/2026/12/11/trail-camera-captures-another-cougar-cub-in-michigan-after-100-year-gap/",
-      "date": "2026-12-11T20:58:38.000Z",
-      "summary": "A trail camera has captured a rare glimpse of a young cougar in Michigan, marking the third cougar cub confirmed in the state in two years after more than a century without documented reproduction. The Michigan Department of Natural Resources (DNR) identified an approximately thr…",
-      "source": "PetaPixel",
-      "tags": [
-        "photo"
-      ]
-    },
-    {
-      "title": "Japan’s CP+2027 Photography Show Will Be the Largest Ever",
-      "link": "https://petapixel.com/2026/12/11/japans-cp2027-photography-exhibition-will-be-the-largest-ever/",
-      "date": "2026-12-11T19:33:10.000Z",
-      "summary": "Japan's annual international Camera and Imaging Show (CP+) is returning to the Pacifico Yokohama center from February 25 through February 28, 2027. It will feature 138 exhibitors and around 800 on-site sessions, making it the biggest show in the event's history. [Read More]",
-      "source": "PetaPixel",
-      "tags": [
-        "photo"
-      ]
-    },
-    {
-      "title": "Three talking points ahead of Malaga vs Barcelona | La Liga MD 16 - Barca Universal",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaXZkVXA0MFNHcnRmZzh4TlBTcXRCZUdnaEFYRG1xUWlSM3UzRGlYT3VaNG10dFFac0liZTZ1eEk4TjdueVhuZlVBaXJ5U2NDRDVzUTFncG5Jcm1TVS1XSmU0V3VCRzI1dWxVbTZ2cGQxYlZYeFZRZndqVHdhQnJ4bWdxWGZ2TUZwLVlORmdEOHBEY0FQNmc?oc=5",
-      "date": "2026-12-11T19:17:01.000Z",
-      "summary": "Three talking points ahead of Malaga vs Barcelona | La Liga MD 16&nbsp;&nbsp;Barca Universal",
-      "source": "Google News",
-      "tags": [
-        "football"
-      ]
-    },
-    {
-      "title": "Award-Winning Cameras and Lenses On Sale At B&H",
-      "link": "https://petapixel.com/2026/12/11/award-winning-cameras-and-lenses-on-sale-at-bh/",
-      "date": "2026-12-11T18:55:12.000Z",
-      "summary": "The 2026 PetaPixel Awards recognize some of the year's most notable photo and video gear, and several discounted models from this year's list are available now, including a powerful MacBook Pro, cameras, and lenses. [Read More]",
       "source": "PetaPixel",
       "tags": [
         "photo"
@@ -558,16 +547,6 @@
       ]
     },
     {
-      "title": "Ask HN: Technical books for learning AI?",
-      "link": "https://news.ycombinator.com/item?id=50854831",
-      "date": "2026-12-11T15:57:15.000Z",
-      "summary": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect! Comments URL: https://news.ycombinator.com/item?id=50854831 Points: 275…",
-      "source": "Hacker News",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
       "title": "MJ Lenderman Shares Holiday Song “J. Christmas”",
       "link": "https://pitchfork.com/story/mj-lenderman-shares-holiday-song-j-christmas/",
       "date": "2026-12-11T15:35:13.000Z",
@@ -585,16 +564,6 @@
       "source": "Pitchfork",
       "tags": [
         "music"
-      ]
-    },
-    {
-      "title": "For the First Time Post-Lionel Messi, Barcelona Are Once Again the Best Team in the World - Opta Analyst",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc0FaT256emxQMjFydzBRTWw3OHRVRHBVQlJjWUpZejhXT1VvWGY0bk1yQVFNSzV2WGZCcGgyU0t5X2ZsdEQ3ek54dzJWeGdaRXlXUWJENXVGTmFScW5nMzJTc1ZvZE16bjFpaVEzTV9YS19xb3F1VWNlM25JSTB0ZUJHM0pLUkFKVUVtTEh5cmQ?oc=5",
-      "date": "2026-12-11T11:41:03.000Z",
-      "summary": "For the First Time Post-Lionel Messi, Barcelona Are Once Again the Best Team in the World&nbsp;&nbsp;Opta Analyst",
-      "source": "Google News",
-      "tags": [
-        "football"
       ]
     },
     {
