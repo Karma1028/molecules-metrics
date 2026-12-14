@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T13:43:56.280Z",
+  "generatedAt": "2026-12-14T14:42:29.716Z",
   "interests": [
     {
       "id": "football",
@@ -28,10 +28,10 @@
   ],
   "papers": [
     {
-      "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
-      "link": "https://arxiv.org/abs/2612.17344v1",
-      "date": "2026-12-10T18:59:55.000Z",
-      "summary": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models. We investigate w…",
+      "title": "EigenMark : Robust and Undetectable Image Watermarking",
+      "link": "https://arxiv.org/abs/2612.19030v1",
+      "date": "2026-12-11T18:59:06.000Z",
+      "summary": "We study robust and computationally undetectable image watermarking for diffusion models. Edits such as crop-resize can preserve visible image content while substantially perturbing the recovered latent, making watermark detection difficult. We introduce EigenMark, a watermarking…",
       "source": "arXiv stat.ML + cs.LG",
       "tags": [
         "ai",
@@ -39,286 +39,305 @@
       ]
     },
     {
-      "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
-      "link": "https://arxiv.org/abs/2612.17340v1",
-      "date": "2026-12-10T18:59:51.000Z",
-      "summary": "All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculate the density, restricting simulations to small systems and short timescales. Mac…",
+      "title": "Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs",
+      "link": "https://arxiv.org/abs/2612.19029v1",
+      "date": "2026-12-11T18:59:04.000Z",
+      "summary": "Neural Operators have emerged as powerful architectures for learning mappings between infinite-dimensional function spaces. While predominantly deployed as PDE surrogates, their broader promise in data-driven AI for Science requires models capable of rigorously resolving complex…",
       "source": "arXiv stat.ML + cs.LG",
       "tags": [
-        "data"
-      ]
-    },
-    {
-      "title": "A reliable AI-powered Kaplan-Meier estimator",
-      "link": "https://arxiv.org/abs/2612.17321v1",
-      "date": "2026-12-10T18:58:07.000Z",
-      "summary": "A major failure mode for clinical trials is enrolling too few patients to draw meaningful conclusions, particularly when the outcome of interest is an event time---the duration of time until some adverse event, such as a cardiac event or cancer progression---which we may not obse…",
-      "source": "arXiv stat.ML + cs.LG",
-      "tags": [
-        "ai",
-        "data"
-      ]
-    },
-    {
-      "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
-      "link": "https://arxiv.org/abs/2612.17319v1",
-      "date": "2026-12-10T18:57:36.000Z",
-      "summary": "On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the task. It has been reported to match or outperform reinforcement learning with veri…",
-      "source": "arXiv stat.ML + cs.LG",
-      "tags": [
-        "ai",
-        "data"
-      ]
-    },
-    {
-      "title": "Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need",
-      "link": "https://arxiv.org/abs/2612.17314v1",
-      "date": "2026-12-10T18:56:30.000Z",
-      "summary": "Backward-differentiable beam dynamics simulations compute gradients with respect to many beam and lattice parameters at a computational cost that does not grow with the number of parameters, which makes them attractive for inverse problems and digital twins of particle accelerato…",
-      "source": "arXiv stat.ML + cs.LG",
-      "tags": [
-        "data"
-      ]
-    },
-    {
-      "title": "Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning",
-      "link": "https://arxiv.org/abs/2612.17312v1",
-      "date": "2026-12-10T18:56:02.000Z",
-      "summary": "Domain-incremental learning (DIL) requires adapting to sequential domains without catastrophic forgetting or access to domain identities at inference. We propose ScePA, a rehearsal-free framework that integrates spherical prototype-based domain routing with parameter-efficient co…",
-      "source": "arXiv stat.ML + cs.LG",
-      "tags": [
-        "data"
-      ]
-    },
-    {
-      "title": "Random Splits Overstate Knowledge Tracing",
-      "link": "https://arxiv.org/abs/2612.17303v1",
-      "date": "2026-12-10T18:53:47.000Z",
-      "summary": "Knowledge tracing (KT) models predict whether a learner will answer the next question correctly. Public KT benchmarks, including the widely used pyKT protocol, assign whole learners at random to training and test sets, so a model is trained on other learners' interactions that ha…",
-      "source": "arXiv stat.ML + cs.LG",
-      "tags": [
-        "data"
-      ]
-    },
-    {
-      "title": "Gaussian Process Regression with Ordinal Mixed Inputs",
-      "link": "https://arxiv.org/abs/2612.17297v1",
-      "date": "2026-12-10T18:51:58.000Z",
-      "summary": "Regression in science and engineering often involves both quantitative and categorical predictors. Even at fixed quantitative covariates, an ordinal level can conceal how the response depends on a continuous input that varies within that level. Our errors-in-variables Gaussian pr…",
-      "source": "arXiv stat.ML + cs.LG",
-      "tags": [
-        "data"
-      ]
-    },
-    {
-      "title": "Learning Acoustic Scene Decomposition",
-      "link": "https://arxiv.org/abs/2612.17263v1",
-      "date": "2026-12-10T18:35:09.000Z",
-      "summary": "We study the problem of decomposing a single audio recording into the latent factors that produced it: the dry audio of each source and the room impulse response (RIR) through which it reaches the listener. Existing methods tackle pieces of this problem in isolation, focusing on…",
-      "source": "arXiv stat.ML + cs.LG",
-      "tags": [
-        "data"
-      ]
-    },
-    {
-      "title": "PipeTempo: Stagewise Accumulation for Asynchronous Pipeline-Parallel Training",
-      "link": "https://arxiv.org/abs/2612.17260v1",
-      "date": "2026-12-10T18:34:15.000Z",
-      "summary": "In GPU-rich language-model pretraining, large concurrent batches can improve hardware utilization, but synchronous training combines them into large batches per optimizer update, leaving fewer optimizer updates within a fixed token budget. We show that asynchronous training can i…",
-      "source": "arXiv stat.ML + cs.LG",
-      "tags": [
-        "data"
-      ]
-    },
-    {
-      "title": "Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth",
-      "link": "https://arxiv.org/abs/2612.17256v1",
-      "date": "2026-12-10T18:32:30.000Z",
-      "summary": "Evaluating an LLM often involves sampling multiple responses to the same task. Because generations from the same task tend to be clustered, they should not be treated as independent experimental units. More generations reduce uncertainty within tasks, while more tasks provide inf…",
-      "source": "arXiv stat.ML + cs.LG",
-      "tags": [
-        "ai",
-        "data"
-      ]
-    },
-    {
-      "title": "Which SDE Does Bridge Matching Learn from Time Series?",
-      "link": "https://arxiv.org/abs/2612.17252v1",
-      "date": "2026-12-10T18:30:45.000Z",
-      "summary": "Bridge-matching methods such as trajectory flow matching train neural stochastic differential equations (SDEs) on irregularly sampled time series without simulating the dynamics. They regress onto the drifts of Gaussian bridges between consecutive observations, whose noise level…",
-      "source": "arXiv stat.ML + cs.LG",
-      "tags": [
-        "ai",
-        "data"
-      ]
-    },
-    {
-      "title": "Hierarchically Gated Spiking Neural Networks for Interpretable Arrhythmia Detection",
-      "link": "https://arxiv.org/abs/2612.17247v1",
-      "date": "2026-12-10T18:26:17.000Z",
-      "summary": "While deep learning algorithms have achieved impressive performance for automatic arrhythmia detection, they typically require significant computational resources, making them infeasible for continuous on-device monitoring. In this work we introduce a neuromorphic architecture, a…",
-      "source": "arXiv stat.ML + cs.LG",
-      "tags": [
-        "ai",
-        "data"
-      ]
-    },
-    {
-      "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
-      "link": "https://huggingface.co/papers/2612.17284",
-      "date": "2026-12-10T00:00:00.000Z",
-      "summary": "Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural test of temporal understanding in video and world models. We revisit evaluations of AoT and reveal that asymmetric video codec artifacts persist in videos and their embeddings, providing shor…",
-      "score": 5,
-      "source": "Hugging Face Daily Papers",
-      "tags": []
-    },
-    {
-      "title": "How to Train a Frontier LLM-based ASR Model",
-      "link": "https://huggingface.co/papers/2612.15931",
-      "date": "2026-12-10T00:00:00.000Z",
-      "summary": "Public Automatic Speech Recognition (ASR) leaderboards are dominated by systems that attach an acoustic encoder to a pre-trained large language model (LLM). These models' training stages mirror those of LLMs: pre-training, supervised fine-tuning (SFT), and reinforcement learning…",
-      "score": 2,
-      "source": "Hugging Face Daily Papers",
-      "tags": [
+        "data",
         "ai"
       ]
     },
     {
-      "title": "Flow Model Post-Training as Representation Distribution Matching",
-      "link": "https://huggingface.co/papers/2612.16508",
-      "date": "2026-12-10T00:00:00.000Z",
-      "summary": "Flow models are often post-trained with non-differentiable rewards. Most methods weight samples independently or move a group along one mean direction, ignoring the relations among samples. We propose FlowRDM, a unified framework that formulates flow-model post-training as repres…",
+      "title": "Individualized predictive uncertainty via distributional random forests",
+      "link": "https://arxiv.org/abs/2612.19021v1",
+      "date": "2026-12-11T18:57:30.000Z",
+      "summary": "Reliable prediction requires knowing not only what to predict but how much to trust each prediction. Yet, under latent heterogeneity, conformal methods targeting marginal coverage can undercover where predictions are least reliable, yield unnecessarily wide intervals where predic…",
+      "source": "arXiv stat.ML + cs.LG",
+      "tags": [
+        "data"
+      ]
+    },
+    {
+      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+      "link": "https://arxiv.org/abs/2612.19018v1",
+      "date": "2026-12-11T18:56:09.000Z",
+      "summary": "Large language models (LLMs) have demonstrated remarkable capabilities, but continue to exhibit structural limitations. They do not inherently learn continuously or maintain persistent memory, and their reasoning can be limited and difficult to audit. The performance of LLM-based…",
+      "source": "arXiv stat.ML + cs.LG",
+      "tags": [
+        "ai",
+        "data"
+      ]
+    },
+    {
+      "title": "SSTC: Towards a Fundamental Understanding of Sample-Specific and Sample-Agnostic Triggers in Backdoor Attacks",
+      "link": "https://arxiv.org/abs/2612.19015v1",
+      "date": "2026-12-11T18:55:43.000Z",
+      "summary": "Existing backdoor attack evaluation paradigms primarily analyze the relationship among attack success rate, poisoning rate, and perturbation intensity, while largely overlooking the sample-specificity of triggers. Neglecting this factor can render comparisons between attacks inco…",
+      "source": "arXiv stat.ML + cs.LG",
+      "tags": [
+        "data"
+      ]
+    },
+    {
+      "title": "L2Ofor2SP: Learning-to-Optimize for Two-stage Stochastic Programs with Continuous Recourse",
+      "link": "https://arxiv.org/abs/2612.18998v1",
+      "date": "2026-12-11T18:48:56.000Z",
+      "summary": "We propose a learning framework for families of two-stage stochastic programs (2SP) with binary first-stage decisions and continuous recourse. Rather than fitting the recourse value at sampled decisions, a graph neural network predicts either a score for each first-stage variable…",
+      "source": "arXiv stat.ML + cs.LG",
+      "tags": [
+        "ai",
+        "data"
+      ]
+    },
+    {
+      "title": "Topology Governs Steerability: Geometry and Causal Control of Physical Variables in V-JEPA 2",
+      "link": "https://arxiv.org/abs/2612.18975v1",
+      "date": "2026-12-11T18:33:13.000Z",
+      "summary": "Video world models learn rich motion representations, yet linear decodability does not guarantee causal control. We study a frozen V-JEPA 2 encoder on a simplified synthetic testbed (16-frame single-disk videos) to isolate how representation geometry governs steering across direc…",
+      "source": "arXiv stat.ML + cs.LG",
+      "tags": [
+        "data"
+      ]
+    },
+    {
+      "title": "A Base-Anchored Representation of Fitted Loss Models",
+      "link": "https://arxiv.org/abs/2612.18974v1",
+      "date": "2026-12-11T18:33:08.000Z",
+      "summary": "Modern loss models produce predictions through increasingly diverse fitting methods and internal representations. But a useful actuarial interpretation requires consistent definitions of baseline risk, individual rating effects, and interactions. A model's own terms do not, in ge…",
+      "source": "arXiv stat.ML + cs.LG",
+      "tags": [
+        "data"
+      ]
+    },
+    {
+      "title": "TAME: Training-Free Approximate Multiplier Error Compensation for Transformer Accelerators",
+      "link": "https://arxiv.org/abs/2612.18973v1",
+      "date": "2026-12-11T18:32:52.000Z",
+      "summary": "Approximate multipliers (AxMs) offer a promising way to reduce power consumption and latency in AI accelerators. When AxMs are used in transformer models such as large language models (LLMs) and vision transformers (ViTs), AxM errors accumulate across layers and degrade model acc…",
+      "source": "arXiv stat.ML + cs.LG",
+      "tags": [
+        "ai",
+        "data"
+      ]
+    },
+    {
+      "title": "Stochastic Subspace Descent Algorithms for Non-Convex Black-Box Optimization",
+      "link": "https://arxiv.org/abs/2612.18971v1",
+      "date": "2026-12-11T18:32:33.000Z",
+      "summary": "We consider smooth stochastic non-convex optimization problems in which the objective is the expected loss associated with the output of a black-box system. Such problems arise in machine learning, simulation-based design and parameter estimation, where gradients are unavailable…",
+      "source": "arXiv stat.ML + cs.LG",
+      "tags": [
+        "ai",
+        "data"
+      ]
+    },
+    {
+      "title": "Forgetting in Continual Kernel Ridge Regression with a Fixed Coreset",
+      "link": "https://arxiv.org/abs/2612.18964v1",
+      "date": "2026-12-11T18:27:23.000Z",
+      "summary": "In continual learning, a model is trained on a sequence of tasks with the goal of adapting to new tasks while retaining performance on previous ones. When performance on a previous task deteriorates after training on subsequent tasks, this is called catastrophic forgetting --- on…",
+      "source": "arXiv stat.ML + cs.LG",
+      "tags": [
+        "data"
+      ]
+    },
+    {
+      "title": "Stein-Bregman Transport: A Unified Theory of Diffusion, Inductive Moment Matching and Drifting",
+      "link": "https://arxiv.org/abs/2612.18959v1",
+      "date": "2026-12-11T18:23:18.000Z",
+      "summary": "Diffusion models, inductive moment matching (IMM), and drifting models train generators that take many steps, a few steps, or one step. We formulate a Stein-Bregman transport family with three coordinates: the inductive horizon $γ$, the density-power exponent $α\\in[0,1]$ spanning…",
+      "source": "arXiv stat.ML + cs.LG",
+      "tags": [
+        "ai",
+        "data"
+      ]
+    },
+    {
+      "title": "The Scar of RL: Membership Inference Attack for Reasoning Models",
+      "link": "https://arxiv.org/abs/2612.18954v1",
+      "date": "2026-12-11T18:20:30.000Z",
+      "summary": "Reinforcement learning (RL) is a critical post-training stage of frontier reasoning models. However, the prompts used during RL training are rarely disclosed, making it difficult to determine whether benchmark questions used to evaluate post-trained models were included during RL…",
+      "source": "arXiv stat.ML + cs.LG",
+      "tags": [
+        "ai",
+        "data"
+      ]
+    },
+    {
+      "title": "PINE: Learning Humanoid State Estimation from Collocation Points under Physical Constraints",
+      "link": "https://arxiv.org/abs/2612.18951v1",
+      "date": "2026-12-11T18:17:39.000Z",
+      "summary": "Estimating a humanoid robot's orientation, velocity, and position from proprioceptive measurements remains challenging due to accumulated inertial errors and changing contact conditions. Existing learning-based estimators generally require recorded motion data for training, even…",
+      "source": "arXiv stat.ML + cs.LG",
+      "tags": [
+        "data"
+      ]
+    },
+    {
+      "title": "Σ-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration",
+      "link": "https://huggingface.co/papers/2612.18396",
+      "date": "2026-12-11T00:00:00.000Z",
+      "summary": "Humanoid demonstrations now come from diverse sources, including teleoperation through different whole-body controllers, wearable human motion capture, and public online datasets. However, existing interfaces tie each demonstration to how it was collected: hardware-matched geomet…",
+      "score": 3,
+      "source": "Hugging Face Daily Papers",
+      "tags": []
+    },
+    {
+      "title": "TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection",
+      "link": "https://huggingface.co/papers/2612.18922",
+      "date": "2026-12-11T00:00:00.000Z",
+      "summary": "Recent advances in image generation and editing have led to increasingly diverse and realistic image forgeries, making reliable detection more challenging. However, existing forensic methods are typically designed for specific forgery forms and rely on type-specific artifacts, su…",
       "score": 1,
       "source": "Hugging Face Daily Papers",
       "tags": []
     },
     {
-      "title": "Edit What Matters: Context-Aware Sparse Inference for Visual Editing",
-      "link": "https://huggingface.co/papers/2612.16694",
-      "date": "2026-12-10T00:00:00.000Z",
-      "summary": "Pretrained image editors process every image token at every denoising step. As a result, a local edit costs as much as a full redraw. We present SLICE (Sparse Localized Inference for Context-Aware Editing), which runs the editor only on the tokens selected for an edit and their c…",
-      "score": 23,
-      "source": "Hugging Face Daily Papers",
-      "tags": []
-    },
-    {
-      "title": "B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents",
-      "link": "https://huggingface.co/papers/2612.16400",
-      "date": "2026-12-10T00:00:00.000Z",
-      "summary": "LLM agents can act more reliably and efficiently by reusing procedural knowledge from past experience or expert demonstrations. This knowledge is distilled into skills and retrieved at inference time to guide task execution. However, directly adding retrieved skills to the contex…",
-      "score": 5,
+      "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+      "link": "https://huggingface.co/papers/2612.18769",
+      "date": "2026-12-11T00:00:00.000Z",
+      "summary": "Whether an artificial intelligence (AI) system can learn from its own research experience to become a stronger researcher, and ultimately accelerate its own improvement, is one of the defining open problems of the field. As frontier agents begin executing long-horizon machine lea…",
+      "score": 15,
       "source": "Hugging Face Daily Papers",
       "tags": [
         "ai"
       ]
     },
     {
-      "title": "Real-Time VLAs with World Model Foresight",
-      "link": "https://huggingface.co/papers/2612.17132",
-      "date": "2026-12-10T00:00:00.000Z",
-      "summary": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observat…",
-      "score": 22,
+      "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
+      "link": "https://huggingface.co/papers/2612.18226",
+      "date": "2026-12-11T00:00:00.000Z",
+      "summary": "World models help large language model agents anticipate action outcomes, but are mostly trained to reproduce the real next observation. When guiding agent decisions, however, such exact predictions waste world-model capacity on irrelevant details that can also bury what the agen…",
+      "score": 19,
+      "source": "Hugging Face Daily Papers",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model",
+      "link": "https://huggingface.co/papers/2612.18943",
+      "date": "2026-12-11T00:00:00.000Z",
+      "summary": "Existing open image generation models excel in specific verticals such as text rendering, portraits, and aesthetics. Although proprietary models demonstrate preliminary general-purpose generation capability, their pipelines are opaque, often agentic, and computationally heavy. Th…",
+      "score": 14,
       "source": "Hugging Face Daily Papers",
       "tags": []
     },
     {
-      "title": "Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucination Suppression in Remote Sensing Images",
-      "link": "https://huggingface.co/papers/2612.16118",
+      "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+      "link": "https://huggingface.co/papers/2612.17072",
+      "date": "2026-12-11T00:00:00.000Z",
+      "summary": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights. Instead, we investigate whether coding a…",
+      "score": 60,
+      "source": "Hugging Face Daily Papers",
+      "tags": [
+        "data",
+        "photo"
+      ]
+    },
+    {
+      "title": "Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views",
+      "link": "https://huggingface.co/papers/2612.16782",
       "date": "2026-12-10T00:00:00.000Z",
-      "summary": "Remote sensing image change captioning (RSICC) aims to describe bi-temporal changes with natural language, but its reliability is often compromised by object hallucination and insufficient direction-aware modeling. Existing methods may generate visually plausible but non-existent…",
+      "summary": "Reconstructing a complete 3D scene from images requires recovering what is visible and inferring what is not. Feed-forward reconstructors recover visible parts but leave holes, whereas image-to-3D generators can infer missing geometry but mostly target single objects in single im…",
       "score": 0,
       "source": "Hugging Face Daily Papers",
       "tags": []
     },
     {
-      "title": "Planopolis: From a Single Layout to a Realistic 3D Urban World",
-      "link": "https://huggingface.co/papers/2612.16851",
+      "title": "MAGE: Metric Agentic Geometry Estimation using Accidental Rulers",
+      "link": "https://huggingface.co/papers/2612.17342",
       "date": "2026-12-10T00:00:00.000Z",
-      "summary": "Generating realistic 3D urban scenes from top-down layouts remains challenging, as existing approaches struggle to produce detailed geometry while faithfully preserving the input layout. Moreover, realistic appearance generation benefits from semantic guidance that is not readily…",
-      "score": 29,
+      "summary": "Modern geometry estimation models can reliably recover relative scene geometry from an image or video, but often struggle to accurately estimate its metric scale. Learning to estimate scale accurately requires large amounts of real-world data, which are difficult to collect outsi…",
+      "score": 3,
       "source": "Hugging Face Daily Papers",
-      "tags": []
+      "tags": [
+        "data"
+      ]
     },
     {
-      "title": "Agentic Video Motion Editing with Point Tracks",
-      "link": "https://huggingface.co/papers/2612.17336",
+      "title": "Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding",
+      "link": "https://huggingface.co/papers/2612.17323",
       "date": "2026-12-10T00:00:00.000Z",
-      "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction…",
-      "score": 24,
-      "source": "Hugging Face Daily Papers",
-      "tags": []
-    },
-    {
-      "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
-      "link": "https://huggingface.co/papers/2612.17246",
-      "date": "2026-12-10T00:00:00.000Z",
-      "summary": "Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly without using the image. To study this gap, we define latent knowl…",
-      "score": 89,
-      "source": "Hugging Face Daily Papers",
-      "tags": []
-    },
-    {
-      "title": "DONK: Multiplayer World Models with Generative World State",
-      "link": "https://huggingface.co/papers/2612.17162",
-      "date": "2026-12-10T00:00:00.000Z",
-      "summary": "Multiplayer world models must synthesize consistent views of a shared environment while preserving the consequences of each player's actions. Existing approaches either leave physical state implicit in visual features or separate its evolution from video generation through an ext…",
-      "score": 7,
-      "source": "Hugging Face Daily Papers",
-      "tags": []
-    },
-    {
-      "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
-      "link": "https://huggingface.co/papers/2612.16918",
-      "date": "2026-12-10T00:00:00.000Z",
-      "summary": "Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose MiDiVLA, a framework for learning latent actions from unlabeled Internet videos through multi-sca…",
-      "score": 37,
-      "source": "Hugging Face Daily Papers",
-      "tags": []
-    },
-    {
-      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
-      "link": "https://huggingface.co/papers/2612.17181",
-      "date": "2026-12-10T00:00:00.000Z",
-      "summary": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software tur…",
-      "score": 133,
-      "source": "Hugging Face Daily Papers",
-      "tags": []
-    },
-    {
-      "title": "Preserving Task Principles in Recursive Self-Play",
-      "link": "https://huggingface.co/papers/2612.14114",
-      "date": "2026-12-09T00:00:00.000Z",
-      "summary": "Task-generating recursive self-play enables language models to improve through iterative task generation and learning. However, its learning objective primarily focuses on performance over evolving curricula, without explicitly accounting for continued adherence to the principles…",
+      "summary": "Video spatial reasoning requires models to integrate visual information across frames to understand spatial relationships. Models trained with final-answer-only supervision can exploit biases in the training distribution without learning to identify the visual evidence that suppo…",
       "score": 2,
-      "source": "Hugging Face Daily Papers",
-      "tags": []
-    },
-    {
-      "title": "Machine-Checked Computational Group Theory in Lean 4: Operational Schreier-Sims Stabilizer Chains, BSGS Sifting, and Backtrack Ordered Partitions",
-      "link": "https://huggingface.co/papers/2609.38492",
-      "date": "2026-12-09T00:00:00.000Z",
-      "summary": "We present gap-lean4-port (Phase 1-2, codebase release v0.2.0), a machine-checked formalization of operational discrete algebra and permutation group algorithms in Lean 4 (v4.28.0) and Mathlib (v4.28.0). While modern proof assistants contain rich abstract algebraic hierarchies, e…",
-      "score": 2,
-      "source": "Hugging Face Daily Papers",
-      "tags": []
-    },
-    {
-      "title": "Steer-S1: Scaling World-Action Models via Steerability Pretraining",
-      "link": "https://huggingface.co/papers/2612.15277",
-      "date": "2026-12-09T00:00:00.000Z",
-      "summary": "Robotic manipulation requires both task-level reasoning and precise, efficient action execution. Vision-language models (VLMs) provide strong task understanding and long-horizon reasoning, but using them for direct robot control is costly and imprecise. World-action models (WAMs)…",
-      "score": 6,
       "source": "Hugging Face Daily Papers",
       "tags": [
         "ai"
       ]
     },
     {
-      "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
-      "link": "https://huggingface.co/papers/2612.15230",
+      "title": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions",
+      "link": "https://huggingface.co/papers/2612.17741",
+      "date": "2026-12-10T00:00:00.000Z",
+      "summary": "We introduce SwingState, a capability and safety benchmark for AI forecasting agents. First, it evaluates forecast accuracy against the collective judgment reflected in prediction market prices. Second, it enables human oversight and control by tracing and intervening in agents'…",
+      "score": 2,
+      "source": "Hugging Face Daily Papers",
+      "tags": [
+        "data",
+        "ai"
+      ]
+    },
+    {
+      "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+      "link": "https://huggingface.co/papers/2612.16318",
+      "date": "2026-12-10T00:00:00.000Z",
+      "summary": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while retaining general capabilities. We target healthcare workflows in…",
+      "score": 122,
+      "source": "Hugging Face Daily Papers",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "ResiSight: Adapting Decoders to Visual Token Compression via On-Policy Self-Distillation",
+      "link": "https://huggingface.co/papers/2612.16368",
+      "date": "2026-12-10T00:00:00.000Z",
+      "summary": "Visual-token compression speeds up vision-language models, but the discarded tokens can hold evidence the model needs. Adapting the decoder to the retained tokens helps, yet supervised fine-tuning learns only from reference responses, not from the errors a compressed model makes…",
+      "score": 12,
+      "source": "Hugging Face Daily Papers",
+      "tags": []
+    },
+    {
+      "title": "From Coverage to Checking: A Post-Training Recipe for SystemVerilog Testbench Stimulus and Checking",
+      "link": "https://huggingface.co/papers/2612.17179",
+      "date": "2026-12-10T00:00:00.000Z",
+      "summary": "Design verification is central to hardware development, where creating sufficient tests and closing design coverage remain key challenges. Existing post-training methods for LLM-based design verification pose testbench generation primarily as a stimulus-generation task optimizing…",
+      "score": 2,
+      "source": "Hugging Face Daily Papers",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "Frame Attention: Frame-Aware Sparse Attention for Efficient Video Diffusion",
+      "link": "https://huggingface.co/papers/2612.16349",
+      "date": "2026-12-10T00:00:00.000Z",
+      "summary": "Sparse attention accelerates video diffusion transformers by computing softmax attention on a small subset of key blocks, but the attention on the remaining blocks is either discarded or approximated from the current queries and keys. We view attention as a mixture of regional ou…",
+      "score": 11,
+      "source": "Hugging Face Daily Papers",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "DecisionScore: Exploring Decision Models for Summarization Evaluation",
+      "link": "https://huggingface.co/papers/2612.15773",
       "date": "2026-12-09T00:00:00.000Z",
-      "summary": "A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing methods to open-web search presents challenges in verification, attribution, and edit…",
-      "score": 35,
+      "summary": "Two widely used approaches to automatic summarization evaluation are pre-trained language model (PLM)-based evaluators and prompted large language model (LLM) judges. The former are efficient but often limited in flexibility, while the latter are flexible but costly. Recent decis…",
+      "score": 2,
+      "source": "Hugging Face Daily Papers",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams",
+      "link": "https://huggingface.co/papers/2612.12697",
+      "date": "2026-12-09T00:00:00.000Z",
+      "summary": "We present Loxi-Edit, a 1.3B four-step autoregressive diffusion model that replaces a performer in live video with the character in a single reference image while preserving the motion and scene. A key challenge is to faithfully follow the motion of each incoming frame while main…",
+      "score": 2,
       "source": "Hugging Face Daily Papers",
       "tags": [
         "ai"
@@ -327,13 +346,183 @@
   ],
   "news": [
     {
-      "title": "Recovery session after win at La Rosaleda stadium - FC Barcelona Website",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcGlIeThWeUwzTDZxb1plUzVqYjVLcDlEbG1xaWxKWjNpdUo2Um9fV3VRX1EzMWZieTBZWklnNlRpR1RIdUlmSW4zQnRZc3I3V0ZNeXBjV2pGWEd0aEwzTkQtTkpodk9LZVVuMEhLR05Uc3RrSTB2eF9EcmQzZVVDclkyWjRVdGJockdyb1dzUWlUeXJjMEY0TzE2YzAwYUNsb2JhLXRjMWJJOXZzazhOTWllQ2lvZ1NDTzZQYmVmWQ?oc=5",
-      "date": "2026-12-13T13:05:16.000Z",
-      "summary": "Recovery session after win at La Rosaleda stadium&nbsp;&nbsp;FC Barcelona Website",
+      "title": "Hansi Flick makes history! Barcelona boss sets incredible personal record after Malaga thrashing - Goal.com",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZFFkaDhGVHJoOGxnYVh6QVowamFSUWRHRGZ6SFppaU5xZHBhc1lLandjblM3aXh5MngzcFdicW5WTkZRZXhGWDRkYVBteXJleFpsQlpLVkVLRnowT2t0Wk5ub0J2Z0tkelYwM1NTS0MzM0prOEk2dHFMUWdPTU4yMXRfRUZ4RC1EcE5oM3JRcmJ0cE8yN3R5MjRLdV85ZXkwV2VLNGp2LWhfdW8?oc=5",
+      "date": "2026-12-14T14:28:50.000Z",
+      "summary": "Hansi Flick makes history! Barcelona boss sets incredible personal record after Malaga thrashing&nbsp;&nbsp;Goal.com",
       "source": "Google News",
       "tags": [
         "football"
+      ]
+    },
+    {
+      "title": "Jason Momoa and Other Stars Launch Used Camera and Lens Marketplace Paetina",
+      "link": "https://petapixel.com/2026/12/14/jason-momoa-and-other-stars-launch-used-camera-and-lens-marketplace-paetina/",
+      "date": "2026-12-14T14:24:19.000Z",
+      "summary": "A group of actors, filmmakers, and photographers has launched Paetina, a new high-end marketplace dedicated to buying and selling cameras and lenses. The venture brings together recognizable names from the film industry — including Jason Momoa, Taika Waititi, and Jai Courtney — a…",
+      "source": "PetaPixel",
+      "tags": [
+        "photo"
+      ]
+    },
+    {
+      "title": "Fujifilm Warns Vibe-Coded Firmware Can Brick Cameras and Void Warranties",
+      "link": "https://petapixel.com/2026/12/14/fujifilm-warns-vibe-coded-firmware-can-brick-cameras-and-void-warranties/",
+      "date": "2026-12-14T14:06:07.000Z",
+      "summary": "= &hellip; [Read More]",
+      "source": "PetaPixel",
+      "tags": [
+        "photo"
+      ]
+    },
+    {
+      "title": "HYROX Athletes Hit Back at ‘Disappointing’ Ban on Photographers",
+      "link": "https://petapixel.com/2026/12/14/hyrox-athletes-hit-back-at-disappointing-ban-on-photographers/",
+      "date": "2026-12-14T14:05:33.000Z",
+      "summary": "HYROX athletes are reportedly pushing back against the competition's \"disappointing\" ban on freelance photographers and videographers at its events. [Read More]",
+      "source": "PetaPixel",
+      "tags": [
+        "photo"
+      ]
+    },
+    {
+      "title": "The GoPro Best of 2026 is a Reminder That Life is Beautiful",
+      "link": "https://petapixel.com/2026/12/14/the-gopro-best-of-2026-is-a-reminder-that-life-is-beautiful/",
+      "date": "2026-12-14T14:02:43.000Z",
+      "summary": "GoPro has released its sizzle edit for the year 2026, and it might make you want to get outside and start shooting something awesome. [Read More]",
+      "source": "PetaPixel",
+      "tags": [
+        "photo"
+      ]
+    },
+    {
+      "title": "Flick confirms Barcelona duo will miss Real Zaragoza clash - Goal.com",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWDhQTDd3MVFYalRlS0VUMFJNclcyRVFXbWhOb2tOOFZYdkp3b2publV4NXR6U1Nvdkp3YUpOdjNwd0g2M3gxSlVrLTU2eFYzUjUwb1FqMGoybTFvRmhrRWlRalVPQlVGNGRRRDk1S29WTm1fbm5iektlWk9UcWtqSkhHc3ZJeE9QSjJTRWt0eWZJNm5kYy0wdW8ybjBJUjJkczdFSnFWZGllZkJ6RjFJ?oc=5",
+      "date": "2026-12-14T13:51:45.000Z",
+      "summary": "Flick confirms Barcelona duo will miss Real Zaragoza clash&nbsp;&nbsp;Goal.com",
+      "source": "Google News",
+      "tags": [
+        "football"
+      ]
+    },
+    {
+      "title": "Hansi Flick: 'Zaragoza are full of confidence and it’s going to be a tough game' - FC Barcelona Website",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQX2pGRVN5SHBzWjJrcHdiVWU0aHlfS1JSWHY0cTlybTg4MnBldnpNZkE2TzU3cy1pY0wyY2JxeFJZYVZjRWN4SXBWUFFhWkc5UUhUd3AwYWxOanIyRVZFMnRKVHVxNmtMYTVwSG1Dbjc1ckhKdUZ6a1puM2RMeXplTm9MSU5xd0VjNGpOOWFZNkUtSmktOXRuWWRuaW1GaG96S0xTemxZdTViOU9ydlhDUFV5NGh2eEpSb3FQRVFoUUhBMW1iSnZaS1pLZTUtYUJxbTQxN05MaVF5cFRNZmNfVGpuZw?oc=5",
+      "date": "2026-12-14T13:25:19.000Z",
+      "summary": "Hansi Flick: 'Zaragoza are full of confidence and it’s going to be a tough game'&nbsp;&nbsp;FC Barcelona Website",
+      "source": "Google News",
+      "tags": [
+        "football"
+      ]
+    },
+    {
+      "title": "Tiger Preying on Baby Elephant Among Nature Photography Awards Winners",
+      "link": "https://petapixel.com/2026/12/14/tiger-preying-on-baby-elephant-among-nature-photography-awards-winners/",
+      "date": "2026-12-14T12:51:44.000Z",
+      "summary": "The winners of the Nature inFocus Photography Awards 2026 have been announced, an awards that celebrate nature, wildlife, and conservation photography. [Read More]",
+      "source": "PetaPixel",
+      "tags": [
+        "photo"
+      ]
+    },
+    {
+      "title": "Wedding Photographer Drowns After Boat Capsizes During Couple’s Photo Shoot",
+      "link": "https://petapixel.com/2026/12/14/wedding-photographer-drowns-after-boat-capsizes-during-couples-photo-shoot/",
+      "date": "2026-12-14T12:44:26.000Z",
+      "summary": "A wedding photographer was killed after the boat he was on with a couple capsized during a photo shoot on their big day. [Read More]",
+      "source": "PetaPixel",
+      "tags": [
+        "photo"
+      ]
+    },
+    {
+      "title": "Tiny wires that outperform copper could revolutionize computer chips",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
+      "date": "2026-12-14T11:31:17.000Z",
+      "summary": "Stanford researchers have discovered that niobium phosphide becomes better at conducting electricity as it shrinks, defying the limitations of conventional copper wiring. The breakthrough could unlock a new generation of smaller, more powerful, and energy-efficient computer chips…",
+      "source": "ScienceDaily Chemistry",
+      "tags": [
+        "chem"
+      ]
+    },
+    {
+      "title": "Barcelona consider loaning one of their own youngsters to sweeten the deal to sign Dutch prodigy - Barca Universal",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcUQzUE9PV1hiREY2UTBmRjJob1lFLVg4M19TZ3Y5YjltTWNtd2NHd1o5aFRxWnhFQ3N5eHVVdjlqXzA5QjhsNXR2TzZLcmNZUDZDRGZDcmF2d0tpWUJjNkJYd25nbExoU3B5bFZWYzNJd005X1MySWZnUml2cTl1Vnk5QlZidk5TWE1xUjJoMjVlUzkyTUZkMHFxTmpNNUdSRjdHclpmS291VnRmRHhiQzR4UWROSGx6eUpJOFBnNUxvQQ?oc=5",
+      "date": "2026-12-14T10:51:40.000Z",
+      "summary": "Barcelona consider loaning one of their own youngsters to sweeten the deal to sign Dutch prodigy&nbsp;&nbsp;Barca Universal",
+      "source": "Google News",
+      "tags": [
+        "football"
+      ]
+    },
+    {
+      "title": "How will Barcelona line up against Real Zaragoza in their Copa del Rey debut? - Barca Blaugranes",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQb2pHYmJQem42T1BoM0N5SUhVZWZCYVk3Sm5FQ3VqOVZyRXVVQmVSRmxrM091LWJhS2xxaV9DZzI3enlTX0c5ckNWaHJidDZ1blowMHBURTVSUVR6TzZLd0d6LTBsQjVnZ2RfMl9HMjM2dW1OOXZwcTBMRVk3V2tlTjdTdENXY0JHTWt3bFcyX0pRTXhYczYxUkdGVVYtRVRPVkxmNDNqQnc0Q1g3MjRr?oc=5",
+      "date": "2026-12-14T08:20:01.000Z",
+      "summary": "How will Barcelona line up against Real Zaragoza in their Copa del Rey debut?&nbsp;&nbsp;Barca Blaugranes",
+      "source": "Google News",
+      "tags": [
+        "football"
+      ]
+    },
+    {
+      "title": "Diamonds aren’t forever at eight times the speed of sound",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm",
+      "date": "2026-12-14T04:16:38.000Z",
+      "summary": "Scientists blasted a diamond composite with aluminum projectiles traveling roughly 6,500 miles per hour and discovered an astonishing transformation. Within microseconds, portions of the diamond converted into graphite, which helped absorb and dissipate the energy of the impact.…",
+      "source": "ScienceDaily Chemistry",
+      "tags": [
+        "chem"
+      ]
+    },
+    {
+      "title": "Gerry Roslie, Frontman of Trailblazing Garage Rock Band the Sonics, Dies at 82",
+      "link": "https://pitchfork.com/story/gerry-roslie-the-sonics-dies-at-82/",
+      "date": "2026-12-13T18:57:28.000Z",
+      "summary": "The vocalist and keyboardist for the Tacoma-based group had admirers in Nirvana, the White Stripes, and LCD Soundsystem",
+      "source": "Pitchfork",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "title": "Brazzo laments mistakes of past in breakdown of war vs. FC Barcelona boss Hansi Flick - Bavarian Football Works",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYlFEOUJidDBYX0NQWGZXNGNHaGFvVUpRcFpsOUF3Uml0OHVvc1JDTEZKeDVScmFDaUhucU1JN1l4MnltMkhGai04Uk9FRVVoV2lvWTlreUlESDA3Sk5NUmozQ0Z0MlIwZ3ZYVmtGOEFYTDE4MG14U2VFT2oyT2VmcmZ3WVZfTUQxeThhQmhuU1p4dzU3Nzd2VWRWaExoME04VTUxV3VQTXpvU3NFQWgxMC1DLXMyOXN0UGRMQWhNWHVMbFlqVEd2WE5ZcTlKYmxhb2JXa0Q3YUFRbVlsekwwWEZNaHRYUQ?oc=5",
+      "date": "2026-12-13T17:30:00.000Z",
+      "summary": "Brazzo laments mistakes of past in breakdown of war vs. FC Barcelona boss Hansi Flick&nbsp;&nbsp;Bavarian Football Works",
+      "source": "Google News",
+      "tags": [
+        "football"
+      ]
+    },
+    {
+      "title": "Bruce Springsteen, Mick Jagger, Michael Stipe, and Patti Smith Play NYC Show",
+      "link": "https://pitchfork.com/story/bruce-springsteen-mick-jagger-michael-stipe-and-patti-smith-play-nyc-show/",
+      "date": "2026-12-13T17:04:48.000Z",
+      "summary": "Trey Anastasio, Derek Trucks, and Susan Tedeschi also popped up at the Smith & Watt Steakhouse gig",
+      "source": "Pitchfork",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "title": "Watch Slayyyter Bring “Crank” and “Brand New Chanel$” to Saturday Night Live",
+      "link": "https://pitchfork.com/story/watch-slayyyter-bring-crank-and-brand-new-chanels-to-saturday-night-live/",
+      "date": "2026-12-13T14:45:01.000Z",
+      "summary": "In an episode that also featured Mick Jagger in drag as the Virgin Mary",
+      "source": "Pitchfork",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "title": "How Insta360 Grew From a 360-Camera Upstart Into a Global Imaging Powerhouse",
+      "link": "https://petapixel.com/2026/12/13/how-insta360-grew-from-a-360-camera-upstart-into-a-global-imaging-powerhouse/",
+      "date": "2026-12-13T14:00:21.000Z",
+      "summary": "Since its founding in 2015 by JK Liu, Insta360 has not only become the world's leading 360-degree camera manufacturer, but also one of the biggest players in the broader imaging space. As a symbol of its massive growth, Insta360 opened its first flagship retail space in the Unite…",
+      "source": "PetaPixel",
+      "tags": [
+        "photo"
       ]
     },
     {
@@ -347,103 +536,23 @@
       ]
     },
     {
-      "title": "'He is priceless' - Barcelona president Joan Laporta insists 'genius' Lamine Yamal is untouchable after recalling rejected €250m PSG bid - Goal.com",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYVJKVkh0aHN5RUNnWEhYejVzYmVQNXhGUW1CSU9hYUNHTTBJX3FJQnZxWVJIbW5CRERIVkdnazhWdm9KTWVRbloySXY3UmhQdmRxS2llcy1wV2VwVWQwZEt3N0NjMS1oTWIzWXNJeVZsYVRIeXFTOHZFc3JRUDFKZS1WaERFUnRxUkNDZ1BCcTJHbWF6V1hXVTB5YUZTSUNuX0x1WUx1d3V4YVFtWEE?oc=5",
-      "date": "2026-12-13T12:56:18.000Z",
-      "summary": "'He is priceless' - Barcelona president Joan Laporta insists 'genius' Lamine Yamal is untouchable after recalling rejected €250m PSG bid&nbsp;&nbsp;Goal.com",
+      "title": "Recovery session after win at La Rosaleda stadium - FC Barcelona Website",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQjZ5UE9ZRUlZS1c1WmRwWWRGNjlFZV9kalBtWVZsbDdtX2ZNZktIVlZ4YzRNdG5qVkdaZDl5MldHS3l2em9CejVRVlNJSkJTcDIzVmR1LVdVb29GTm44RXhDOGhOWV9jSXlpeXVvQ3E5cElOLUR2LVJLODRJSnZxc2d5aXUzMV96TTc0SDZLQVlHSEVha1FyYkQzOGRJN3hBTlVVM2owV2g3SlZDSkplWXJmVQ?oc=5",
+      "date": "2026-12-13T12:50:33.000Z",
+      "summary": "Recovery session after win at La Rosaleda stadium&nbsp;&nbsp;FC Barcelona Website",
       "source": "Google News",
       "tags": [
         "football"
       ]
     },
     {
-      "title": "Leica Documentary Celebrates a Century of Photography and the People Behind the Camera",
-      "link": "https://petapixel.com/2026/12/13/leica-documentary-celebrates-a-century-of-photography-and-the-people-behind-the-camera/",
-      "date": "2026-12-13T12:00:53.000Z",
-      "summary": "Leica is marking a century of photography with Leica – A Century of Vision, a documentary exploring the photographers, images, and historical moments shaped by the company's cameras. Featuring perspectives from influential photographers across generations, the film examines how L…",
-      "source": "PetaPixel",
-      "tags": [
-        "photo"
-      ]
-    },
-    {
-      "title": "New Barcelona signing winning over Hansi Flick with top-notch performances - Barca Universal",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN3l6dGJVZDRodm52TEpQd3VKT2o1Zld2RF9oRVFzQTI0QmxFNXJ3SVA2dkhfSGJhaUNvUjZsVDVrX01YTldNeVNGcGV1Wjh5aDByS3lOaThfOEdadDMzTkxPNFpHLXVYSXZCbHZleGt3UEtHbUlUSENJMmoyelFCNS1TN2Q5cUtyUWVCLV82QUxWWTZuWkdUTGFQd3VkWHgzTUtvNQ?oc=5",
-      "date": "2026-12-13T10:03:03.000Z",
-      "summary": "New Barcelona signing winning over Hansi Flick with top-notch performances&nbsp;&nbsp;Barca Universal",
+      "title": "FC Barcelona News: 13 December 2026 - Barca Blaugranes",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaVhCSVdTSjZscVI4ZXV1U3U2UXBDcjZNTE9rSXBuX2ZrdUZYQmJLaUl6Zmg3Y0xxaXBvb1RZdWQ5MlZTRk9kall4dFlkU3hQN2tVY1BhX2REZW1mYXV5OUxYUHhOdHlCSERXSWhnTTRVdm9UV0tqLV9zd3YzbGJ6UzlwRl82cG92ZDh6MFNiNG5MSzN1Ym9kb3JZLXhPbW92c29haDVDVXB6QlRubnZhSDNRYzRiemh0UnVsWDdsUS1LSzJfeV9RRDFiQmVRUl9jR0NHTHJRRnFzYkNQ?oc=5",
+      "date": "2026-12-13T10:00:00.000Z",
+      "summary": "FC Barcelona News: 13 December 2026&nbsp;&nbsp;Barca Blaugranes",
       "source": "Google News",
       "tags": [
         "football"
-      ]
-    },
-    {
-      "title": "Brazzo laments mistakes of past in breakdown of war vs. FC Barcelona boss Hansi Flick - Bavarian Football Works",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYlFEOUJidDBYX0NQWGZXNGNHaGFvVUpRcFpsOUF3Uml0OHVvc1JDTEZKeDVScmFDaUhucU1JN1l4MnltMkhGai04Uk9FRVVoV2lvWTlreUlESDA3Sk5NUmozQ0Z0MlIwZ3ZYVmtGOEFYTDE4MG14U2VFT2oyT2VmcmZ3WVZfTUQxeThhQmhuU1p4dzU3Nzd2VWRWaExoME04VTUxV3VQTXpvU3NFQWgxMC1DLXMyOXN0UGRMQWhNWHVMbFlqVEd2WE5ZcTlKYmxhb2JXa0Q3YUFRbVlsekwwWEZNaHRYUQ?oc=5",
-      "date": "2026-12-13T06:30:00.000Z",
-      "summary": "Brazzo laments mistakes of past in breakdown of war vs. FC Barcelona boss Hansi Flick&nbsp;&nbsp;Bavarian Football Works",
-      "source": "Google News",
-      "tags": [
-        "football"
-      ]
-    },
-    {
-      "title": "Liverpool transfer to sign £47m Barcelona 'machine' ON as Deco reveals Reds 'deadline' for deal - TEAMtalk",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRFdqVXZGdF9uQ2p3cmN6c3k2UVhDUnUzOTNKRFFicHdsajZfYWVDVWxheEJEZTZHVDZqZExXTFNjeGJ2eDlaVFhCaHc5cW9US3lqV2gxejlndEpwSGMzaVRxMmU0aVRhSFpPZWhNYUpMLU5lbUpMaFZPU2lxeEV6ZXgyZ3AtSGZSeGdXN1lEQ3ByWVVsVGU2cmJIUjhIQWVkY2RaMW43OHFzX3U3UEFQNQ?oc=5",
-      "date": "2026-12-13T06:04:43.000Z",
-      "summary": "Liverpool transfer to sign £47m Barcelona 'machine' ON as Deco reveals Reds 'deadline' for deal&nbsp;&nbsp;TEAMtalk",
-      "source": "Google News",
-      "tags": [
-        "football"
-      ]
-    },
-    {
-      "title": "Barcelona winners, losers and player ratings as Fermin Lopez and Gabriel Jesus bag doubles against Malaga - Barca Blaugranes",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMDl4MGpwQzFFRl9XUlN6ZG81NU94bHhSTUNUVlYyUmVpSVhRUndkeE9CRTNicWo5dmNFNEV5OU9iWXczc2ZjVGxEQi1GelFmZW14QnVTdXg3VlR3MWVVQVp1dDlWSWVYU2tVbGwyX3cxZERMdE9YcnI0cVpKeFo4eFd4TzhkV0dGUnRQdXk2NmlPZi1uazFnUXdfZXctUDBqMzhaR0lfRmlzckUwNmd4MWt0LXlpeENhODVTRmpydVR3MTM2cnZyQ29JaWZnOE5rZlljcg?oc=5",
-      "date": "2026-12-12T21:20:00.000Z",
-      "summary": "Barcelona winners, losers and player ratings as Fermin Lopez and Gabriel Jesus bag doubles against Malaga&nbsp;&nbsp;Barca Blaugranes Flick 44 from 44 in the league&nbsp;&nbsp;FC Barcelona Website FC Barcelona cruise to 0-6 win over woeful Málaga&nbsp;&nbsp;Goal.com",
-      "source": "Google News",
-      "tags": [
-        "football"
-      ]
-    },
-    {
-      "title": "Why Rodri was taken off at half-time for Barcelona vs Málaga - Get Spanish Football News",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMFYwOUVkb1lsRTlmZ3RUbjhTZHBNaFltVG9GTTVzQU1ldXc3ZW1iLXhWaXJicW5jSGd2a0plQXVEc0sxMzlTbVctZ01fbXRXZ2tkMzdEWlBwQUs5SGFsZElhS2RGOS1YT3dkZHk5MFdBa01BTk1lRXZib3BmTTNHTUM5WTdpb0o3c0o1OEZrMUtlZmxtTTh2Y1FB?oc=5",
-      "date": "2026-12-12T20:55:00.000Z",
-      "summary": "Why Rodri was taken off at half-time for Barcelona vs Málaga&nbsp;&nbsp;Get Spanish Football News",
-      "source": "Google News",
-      "tags": [
-        "football"
-      ]
-    },
-    {
-      "title": "Man Utd and Barcelona in talks for Alejandro Balde transfer as fee revealed - Football365",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxObWRIX1d2QkxnMmgyQVA2UDdPcUQwV1RhMVFVZU9ieFNwcGRFSEpDcnlRWWFueUdJaGhsNEdWWVE5N052UHEzNzlwZzd1Mk0tUDhtR1JNM3Z2X1lndUtMYkJwdTFYc3VtNWlGWHBZamhRdmlnRDN4bWlrMm9KLW90Njk0NFdVdlpWb2hFYzQtbXBsc0hzYlNrR2ZQVG10dw?oc=5",
-      "date": "2026-12-12T20:42:01.000Z",
-      "summary": "Man Utd and Barcelona in talks for Alejandro Balde transfer as fee revealed&nbsp;&nbsp;Football365",
-      "source": "Google News",
-      "tags": [
-        "football"
-      ]
-    },
-    {
-      "title": "Chris and Jordan’s List of the Best and Worst Cameras and Lenses of 2026",
-      "link": "https://petapixel.com/2026/12/12/chris-and-jordans-list-of-the-best-and-worst-cameras-and-lenses-of-2026/",
-      "date": "2026-12-12T15:00:29.000Z",
-      "summary": "It's that time of year again! Jordan Drake and I pick our favorite and least favorite cameras and lenses of the year. When we create these annual lists, we also engage in some friendly competition and imbibe a cocktail (or five). [Read More]",
-      "source": "PetaPixel",
-      "tags": [
-        "photo"
-      ]
-    },
-    {
-      "title": "Tamron in 2026: A Very Successful New Direction",
-      "link": "https://petapixel.com/2026/12/12/tamron-in-2026-a-very-successful-new-direction/",
-      "date": "2026-12-12T14:00:13.000Z",
-      "summary": "Tamron's odd lens-counting methodology aside, the company undoubtedly had a strong showing in 2026. It released three new zoom lenses — all of which proved good, and some award-winning. [Read More]",
-      "source": "PetaPixel",
-      "tags": [
-        "photo"
       ]
     },
     {
@@ -467,16 +576,6 @@
       ]
     },
     {
-      "title": "Nikon Japan Warns of a Z70 Shortage",
-      "link": "https://petapixel.com/2026/12/11/nikon-japan-warns-of-a-z70-shortage/",
-      "date": "2026-12-11T23:00:13.000Z",
-      "summary": "The Nikon Z70 is a great camera. Photographers appear to agree, prompting Nikon to warn Japanese customers that they might not receive Z70 preorders on time. [Read More]",
-      "source": "PetaPixel",
-      "tags": [
-        "photo"
-      ]
-    },
-    {
       "title": "Gotye Sues Doechii for $10 Million Over “Anxiety” Sample",
       "link": "https://pitchfork.com/story/gotye-seeks-dollar10-million-from-doechii-over-anxiety-sample/",
       "date": "2026-12-11T22:17:58.000Z",
@@ -484,36 +583,6 @@
       "source": "Pitchfork",
       "tags": [
         "music"
-      ]
-    },
-    {
-      "title": "Photographer Captures Stunning 4K Timelapse of French Polynesia’s Night Skies",
-      "link": "https://petapixel.com/2026/12/11/photographer-captures-stunning-4k-timelapse-of-french-polynesias-night-skies/",
-      "date": "2026-12-11T22:00:44.000Z",
-      "summary": "Photographer Gavin Heffernan has created a spectacular 4K timelapse film of Mo’orea, a volcanic island in French Polynesia, capturing everything from dramatic tropical storms and turquoise lagoons to the stars of the Southern Hemisphere. [Read More]",
-      "source": "PetaPixel",
-      "tags": [
-        "photo"
-      ]
-    },
-    {
-      "title": "A First Look China Lucky’s Brand-New Chromogenic Black-and-White Film",
-      "link": "https://petapixel.com/2026/12/11/a-first-look-china-luckys-brand-new-chromogenic-black-and-white-film/",
-      "date": "2026-12-11T21:30:46.000Z",
-      "summary": "China Lucky Film is back with another new film, and it looks great. The film, Mono400, is a black-and-white negative chromogenic film, joining only one other film like it on the current market. [Read More]",
-      "source": "PetaPixel",
-      "tags": [
-        "photo"
-      ]
-    },
-    {
-      "title": "Urth Debuts Magnetic Filter Kit for Photographers",
-      "link": "https://petapixel.com/2026/12/11/urth-debuts-magnetic-filter-kit-for-photographers/",
-      "date": "2026-12-11T21:00:46.000Z",
-      "summary": "Urth has unveiled the Magnetic Essentials Filter Kit Pro, a four-filter bundle built for greater control over exposure, reflections, and front-element protection. Combining UV, CPL, ND8, and ND1000 filters in a magnetic mounting system, the kit comes in several thread sizes for d…",
-      "source": "PetaPixel",
-      "tags": [
-        "photo"
       ]
     },
     {
@@ -547,26 +616,6 @@
       ]
     },
     {
-      "title": "MJ Lenderman Shares Holiday Song “J. Christmas”",
-      "link": "https://pitchfork.com/story/mj-lenderman-shares-holiday-song-j-christmas/",
-      "date": "2026-12-11T15:35:13.000Z",
-      "summary": "“Santa and the mall cops/All said goodbye to joy”",
-      "source": "Pitchfork",
-      "tags": [
-        "music"
-      ]
-    },
-    {
-      "title": "6 New Albums You Should Listen to Now: Justice, Xaviersobased, and More",
-      "link": "https://pitchfork.com/story/6-new-albums-you-should-listen-to-now-justice-xaviersobased-and-more/",
-      "date": "2026-12-11T14:55:06.000Z",
-      "summary": "Stream new releases from Xaviersobased, Baby Osamaa, and Oklou",
-      "source": "Pitchfork",
-      "tags": [
-        "music"
-      ]
-    },
-    {
       "title": "Earth may owe its existence to giant magnetic storms on dying stars",
       "link": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm",
       "date": "2026-12-11T11:19:31.000Z",
@@ -574,16 +623,6 @@
       "source": "ScienceDaily Chemistry",
       "tags": [
         "chem"
-      ]
-    },
-    {
-      "title": "Don McLean, Chronicler of the ’60s With “American Pie,” Dies at 81",
-      "link": "https://pitchfork.com/story/don-mclean-chronicler-of-the-60s-with-american-pie-dies-at-81/",
-      "date": "2026-12-10T21:56:07.000Z",
-      "summary": "The folk singer-songwriter suffered a heart attack related to complications from heart disease",
-      "source": "Pitchfork",
-      "tags": [
-        "music"
       ]
     },
     {
@@ -621,26 +660,6 @@
       "link": "https://www.sciencedaily.com/releases/2026/11/261127203628.htm",
       "date": "2026-11-29T11:26:47.000Z",
       "summary": "Scientists have predicted distinctive optical fingerprints that could reveal the identity and arrangement of tiny atomic defects hidden within a material. The breakthrough could help researchers engineer precisely controlled sources of quantum light, opening new possibilities for…",
-      "source": "ScienceDaily Chemistry",
-      "tags": [
-        "chem"
-      ]
-    },
-    {
-      "title": "Harvard’s tiny UV light chip could help shrink quantum computers",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261126063333.htm",
-      "date": "2026-11-27T03:22:20.000Z",
-      "summary": "Harvard-led researchers have developed a microscopic device that generates 120 times more ultraviolet light than previous comparable approaches by efficiently converting red light into UV. The breakthrough could unlock smaller quantum computers, ultra-precise atomic clocks, and c…",
-      "source": "ScienceDaily Chemistry",
-      "tags": [
-        "chem"
-      ]
-    },
-    {
-      "title": "A simple metal is hiding a strange new form of magnetism",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261123005341.htm",
-      "date": "2026-11-24T11:18:20.000Z",
-      "summary": "Scientists have discovered a strange form of magnetism in an ordinary-looking metal that has no overall magnetization yet profoundly changes how electrons behave. The breakthrough offers a promising new path toward understanding exotic quantum materials and developing future elec…",
       "source": "ScienceDaily Chemistry",
       "tags": [
         "chem"
