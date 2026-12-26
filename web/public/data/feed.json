@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T06:44:02.988Z",
+  "generatedAt": "2026-12-26T06:26:52.940Z",
   "interests": [
     {
       "id": "football",
@@ -27,17 +27,6 @@
     }
   ],
   "papers": [
-    {
-      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
-      "link": "https://arxiv.org/abs/2612.41432v1",
-      "date": "2026-12-24T18:56:31.000Z",
-      "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs.…",
-      "source": "arXiv stat.ML + cs.LG",
-      "tags": [
-        "ai",
-        "data"
-      ]
-    },
     {
       "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
       "link": "https://arxiv.org/abs/2612.41428v1",
@@ -175,6 +164,132 @@
       ]
     },
     {
+      "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+      "link": "https://huggingface.co/papers/2612.41052",
+      "date": "2026-12-24T00:00:00.000Z",
+      "summary": "GPU-parallel controllers for contact-rich manipulation face three coupled failure modes. Planners exploit deterministic 4-bit quantization staircases to hallucinate reward. QP filters stall under divisions and warp divergence. Meanwhile, fixed-model barrier shields lock up when c…",
+      "score": 0,
+      "source": "Hugging Face Daily Papers",
+      "tags": []
+    },
+    {
+      "title": "Knowledge Distillation as Conditional Generation",
+      "link": "https://huggingface.co/papers/2507.14503",
+      "date": "2026-12-24T00:00:00.000Z",
+      "summary": "Knowledge distillation (KD) typically transfers knowledge by matching paired teacher and student representations or predictions, overlooking potential variations in the predictability of teacher knowledge from student representations. In this paper, we reformulate KD as a conditi…",
+      "score": 1,
+      "source": "Hugging Face Daily Papers",
+      "tags": []
+    },
+    {
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "link": "https://huggingface.co/papers/2612.41450",
+      "date": "2026-12-24T00:00:00.000Z",
+      "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term w…",
+      "score": 103,
+      "source": "Hugging Face Daily Papers",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
+      "link": "https://huggingface.co/papers/2612.41229",
+      "date": "2026-12-24T00:00:00.000Z",
+      "summary": "LLMs increasingly help both write and review scientific papers. This overlap raises a fairness question: do LLM reviewers favor LLM-rewritten manuscripts over human-written versions of the same work? Such a preference could disadvantage authors who do not use LLMs, even when the…",
+      "score": 3,
+      "source": "Hugging Face Daily Papers",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
+      "link": "https://huggingface.co/papers/2612.41084",
+      "date": "2026-12-24T00:00:00.000Z",
+      "summary": "Video world models leverage video diffusion models to generate dynamic and interactive virtual worlds, yet struggle to maintain persistent world states and causal consistency. Code World Models (CWMs) address these challenges through executable code and explicit 3D proxies. Howev…",
+      "score": 2,
+      "source": "Hugging Face Daily Papers",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast",
+      "link": "https://huggingface.co/papers/2612.40749",
+      "date": "2026-12-24T00:00:00.000Z",
+      "summary": "On-Policy Self-Distillation (OPSD) offers an appealing approach to improving the reasoning capabilities of large language models by leveraging privileged context, such as reference solutions or environment feedback. However, recent studies show that such context does not reliably…",
+      "score": 7,
+      "source": "Hugging Face Daily Papers",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
+      "link": "https://huggingface.co/papers/2612.40954",
+      "date": "2026-12-24T00:00:00.000Z",
+      "summary": "Embodied AI policies are increasingly capable, but their growing computational demands strain robots' limited onboard compute and energy budgets. Improving efficiency requires a systematic understanding of execution costs and bottlenecks. Yet existing evaluations (1) lack compara…",
+      "score": 3,
+      "source": "Hugging Face Daily Papers",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+      "link": "https://huggingface.co/papers/2612.40502",
+      "date": "2026-12-24T00:00:00.000Z",
+      "summary": "Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B). We compress all layers' keys and values o…",
+      "score": 10,
+      "source": "Hugging Face Daily Papers",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "link": "https://huggingface.co/papers/2612.41432",
+      "date": "2026-12-24T00:00:00.000Z",
+      "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs.…",
+      "score": 8,
+      "source": "Hugging Face Daily Papers",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "link": "https://huggingface.co/papers/2612.41291",
+      "date": "2026-12-24T00:00:00.000Z",
+      "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the…",
+      "score": 134,
+      "source": "Hugging Face Daily Papers",
+      "tags": []
+    },
+    {
+      "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
+      "link": "https://huggingface.co/papers/2612.40532",
+      "date": "2026-12-24T00:00:00.000Z",
+      "summary": "We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands. Every model uses the same harness: at each decision it sees three camera images and a text state report and answers with tool calls that locate points, move th…",
+      "score": 3,
+      "source": "Hugging Face Daily Papers",
+      "tags": [
+        "photo"
+      ]
+    },
+    {
+      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+      "link": "https://huggingface.co/papers/2612.41368",
+      "date": "2026-12-24T00:00:00.000Z",
+      "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harn…",
+      "score": 31,
+      "source": "Hugging Face Daily Papers",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
       "title": "DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models",
       "link": "https://huggingface.co/papers/2612.39173",
       "date": "2026-12-24T00:00:00.000Z",
@@ -188,158 +303,138 @@
       "link": "https://huggingface.co/papers/2612.41332",
       "date": "2026-12-24T00:00:00.000Z",
       "summary": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts. We study this question th…",
-      "score": 4,
+      "score": 8,
       "source": "Hugging Face Daily Papers",
       "tags": []
     },
     {
-      "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
-      "link": "https://huggingface.co/papers/2612.40097",
-      "date": "2026-12-24T00:00:00.000Z",
-      "summary": "LLM agents build on prior work, whether resuming their own tasks or collaborating with others. Natural language offers a flexible way to carry working state across stages. Yet even an agent with a perfect understanding of the past must decide what to carry forward before it knows…",
-      "score": 2,
+      "title": "Adaptive Gradient Descent Breaks the Silver Rate",
+      "link": "https://huggingface.co/papers/2612.38130",
+      "date": "2026-12-23T00:00:00.000Z",
+      "summary": "Determining the optimal convergence rate of adaptive gradient descent is a fundamental problem in first-order optimization. For smooth convex minimization, the Silver Stepsize Schedule attains the optimal worst-case rate Θ(T^{-s}) among deterministic schedules fixed in advance, w…",
+      "score": 9,
+      "source": "Hugging Face Daily Papers",
+      "tags": []
+    },
+    {
+      "title": "Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work",
+      "link": "https://huggingface.co/papers/2612.39025",
+      "date": "2026-12-23T00:00:00.000Z",
+      "summary": "Your electricity meter may know when you leave home. Your snack bag may remember the music playing nearby. Even the rhythm of an AI's reply may reveal which deployment it came from. Extracting information from such side channels has traditionally required specialized expertise, a…",
+      "score": 12,
       "source": "Hugging Face Daily Papers",
       "tags": [
         "ai"
       ]
     },
     {
-      "title": "Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?",
-      "link": "https://huggingface.co/papers/2612.41441",
-      "date": "2026-12-24T00:00:00.000Z",
-      "summary": "Camera redirection aims to replay a monocular source video along a target trajectory. Recent video models generate plausible redirected videos, but evaluations miss clear failures. A generated video may ignore the trajectory, distort the moving subject, or misplace it in the targ…",
-      "score": 9,
+      "title": "R^2: Geometric Regressors Are Effective Point Cloud Registration Learners",
+      "link": "https://huggingface.co/papers/2612.37025",
+      "date": "2026-12-22T00:00:00.000Z",
+      "summary": "We propose R^2, a point cloud registration framework that recasts registration as one-shot shared geometry regression. Instead of learning explicit correspondences or descriptors, R^2 predicts a shared, pair-conditioned canonical space for both partial observations. Using a compa…",
+      "score": 1,
       "source": "Hugging Face Daily Papers",
+      "tags": [
+        "data"
+      ]
+    }
+  ],
+  "news": [
+    {
+      "title": "Bayern Munich News: FC Barcelona, FC Bayern vying for Aston Villa star? - Bavarian Football Works",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxObTMxU2xvdGF2YXZoaXZ3eU5RbWRBWGlYWlFHQ0VtQlMySHN1eG96OUd5VGVWT0YtQVNrYkVOTWx1bzJGWlVJZmMwRVVSRTJ1OTlTVlhhYmM3NW91NUd4c0ljOVpJM2VRS0lndDdhYTdXNHRLblZMUVdVN2dBTFdXWm9sY2dXX0l5WGdVaHJxcGlURUROMHJJZTl1MlVhajdUTXFQWmFCNl9GVUNTOVVJRVN6d1pROUpSN2dfZUUwUjNXdmtqdUxOblF1dVBGeUFtZVp4b212VnFfOHVxdFE5SkgwUUNKTEJHM3NtQkJKM1NyamdvUmt5Vmh4YWVqUFF2UE9fSGJSWjN3UQ?oc=5",
+      "date": "2026-12-26T05:00:00.000Z",
+      "summary": "Bayern Munich News: FC Barcelona, FC Bayern vying for Aston Villa star?&nbsp;&nbsp;Bavarian Football Works",
+      "source": "Google News",
+      "tags": [
+        "football"
+      ]
+    },
+    {
+      "title": "Raphinha, Fermin Lopez and Hansi Flick nominated for La Liga’s December awards - Barca Blaugranes",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaWtWdHR4NW02d3dKeGJ2ZDVwVmRUUkRjc3J6MDhRb0tySG95V1RpbFhwNU5STjVMckt2V1BHVzE5czJ0WXlCd01LZWphQllKYTdnN0d5NDVnakxHLUQ0TkJYNFlBbkRVc3ljalZIbERCaThBY1g2TVo3R1gwN3F3dmxkeDZNUGhzMFN5Z0RBeG55U3ctelY1NkRIQVFQWndkXzE3cVY5RG9rcVZDTzdONzUtaHZSX21waEFBQmpraTJLVG8?oc=5",
+      "date": "2026-12-25T21:00:00.000Z",
+      "summary": "Raphinha, Fermin Lopez and Hansi Flick nominated for La Liga’s December awards&nbsp;&nbsp;Barca Blaugranes",
+      "source": "Google News",
+      "tags": [
+        "football"
+      ]
+    },
+    {
+      "title": "Barcelona captain Raphinha on track to break several historical records at his current scoring rate - Barca Universal",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNFI3VGRCS0JFTUlpZ3RIYjIwX05QekdPZE5VcC1FTHZCLXZGbDFiSnlITUdYVmZzWXFsNGNYVVNadDlhclZ4ZHRVUHh2aDFuRjRMN2p0bFAySXZ0blJ0Q1QySzFEaFo1YnBZbTJaTjZjUFdnUFdraUlSOEVpVjFYNkxReWNMbkJCXzZBVnlWeHk5WVQ1VjdLSnh0Y0dDbXdDS0FWSkU2YXA2Sm5Daks1emtnYjloM1R3R25pWmQ5NFRBREZfY3c?oc=5",
+      "date": "2026-12-25T18:58:32.000Z",
+      "summary": "Barcelona captain Raphinha on track to break several historical records at his current scoring rate&nbsp;&nbsp;Barca Universal",
+      "source": "Google News",
+      "tags": [
+        "football"
+      ]
+    },
+    {
+      "title": "Leica Celebrates Christmas By Showing Off Some of its Rarest Cameras",
+      "link": "https://petapixel.com/2026/12/25/leica-celebrates-christmas-by-showing-off-some-of-its-rarest-cameras/",
+      "date": "2026-12-25T18:30:52.000Z",
+      "summary": "Just like it did last year, Leica has tapped its archives for a very special photography-themed advent calendar: 24 days, 24 different handpicked, ultra-rare items from Leica's illustrious archives. [Read More]",
+      "source": "PetaPixel",
       "tags": [
         "photo"
       ]
     },
     {
-      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
-      "link": "https://huggingface.co/papers/2612.41454",
-      "date": "2026-12-24T00:00:00.000Z",
-      "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B,…",
-      "score": 8,
-      "source": "Hugging Face Daily Papers",
+      "title": "Raphinha, Lamine Yamal and Barcelona’s best goals and moments of the 2026-27 season so far - Barca Blaugranes",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMmMzMzQ0TFJYUmFmTHRzek92bFloLU5GMUp0NlNEdzk5dlQ0OHZXSnZibWZvdWx0QWZNY3ZIeGlpUFpLLXdRQXFLTTZLaFZpYzBhZ21WSm9HOE9EMkhWM3BjU3R3QlJ0Z1B6REpjRENMekdFcFRVZEpyMFZ5RVg0THBicEVfSWhpVzl2Y2hUVXNBNWlJOVhsME1xaFZpS1NBNmJnOTZSYS11dw?oc=5",
+      "date": "2026-12-25T15:00:00.000Z",
+      "summary": "Raphinha, Lamine Yamal and Barcelona’s best goals and moments of the 2026-27 season so far&nbsp;&nbsp;Barca Blaugranes",
+      "source": "Google News",
       "tags": [
-        "data"
+        "football"
       ]
     },
     {
-      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
-      "link": "https://huggingface.co/papers/2612.41443",
-      "date": "2026-12-24T00:00:00.000Z",
-      "summary": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map t…",
-      "score": 19,
-      "source": "Hugging Face Daily Papers",
-      "tags": []
-    },
-    {
-      "title": "Nesterov Policy Optimization",
-      "link": "https://huggingface.co/papers/2612.41057",
-      "date": "2026-12-24T00:00:00.000Z",
-      "summary": "Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch, exposes a sharp trade-of…",
-      "score": 5,
-      "source": "Hugging Face Daily Papers",
+      "title": "This 19th-Century Inventor Used Photography To Create a Precursor To 3D Printing",
+      "link": "https://petapixel.com/2026/12/25/this-19th-century-inventor-used-photography-to-create-a-precursor-to-3d-printing/",
+      "date": "2026-12-25T14:00:14.000Z",
+      "summary": "An exhibition explores an early attempt to use photography to create three-dimensional portraits, offering a glimpse into an unusual chapter of photographic history. [Read More]",
+      "source": "PetaPixel",
       "tags": [
-        "ai"
+        "photo"
       ]
     },
     {
-      "title": "MoRA-World: A World Robots Can Practice In",
-      "link": "https://huggingface.co/papers/2612.40964",
-      "date": "2026-12-24T00:00:00.000Z",
-      "summary": "Robot learning depends on environments in which to collect data, train policies, and evaluate their performance. On real robots, hardware costs and repeated scene resets make it difficult to run many trials in parallel. We present MoRA-World, a hybrid neural simulator that combin…",
-      "score": 14,
-      "source": "Hugging Face Daily Papers",
+      "title": "Festive Film Friday: The Best Color Films to Fill Your Christmas Stocking",
+      "link": "https://petapixel.com/2026/12/25/festive-film-friday-the-best-color-films-to-fill-your-christmas-stocking/",
+      "date": "2026-12-25T12:00:25.000Z",
+      "summary": "‘Tis the holiday season and however you celebrate it we wanted to give you one more reason, so today we are launching our first Color Film Friday as a bit of a Christmas present from us to all of you. Today’s celebration covers every film stock in our inventory, from Polaroid to…",
+      "source": "PetaPixel",
       "tags": [
-        "data",
-        "ai"
+        "photo"
       ]
     },
     {
-      "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
-      "link": "https://huggingface.co/papers/2612.31967",
-      "date": "2026-12-24T00:00:00.000Z",
-      "summary": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still…",
-      "score": 26,
-      "source": "Hugging Face Daily Papers",
+      "title": "FC Barcelona News: 25 December 2026; Merry Christmas! - Barca Blaugranes",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ2R0Z0NWdnZ0UTkyYVlCdEVSZGN1NXpHVmFyc1Ezd01vdmxlU09jWGZ5bjctQUJZVUdNMDVqYkROTElTaE0zNHFZWlFyYUFUX004YWhOa0tiQ1g4SENEQ0FJLTUzcUM4ZkY3OWpJZnBhd0pGR0JzZ1pycnV6V0lPSWNpV0NYdEppS1lRdDlUZnRKdHZvVkZobzB0U3BZMjFUY0tZbjhXQQ?oc=5",
+      "date": "2026-12-25T10:00:00.000Z",
+      "summary": "FC Barcelona News: 25 December 2026; Merry Christmas!&nbsp;&nbsp;Barca Blaugranes",
+      "source": "Google News",
       "tags": [
-        "ai"
+        "football"
       ]
     },
     {
-      "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
-      "link": "https://huggingface.co/papers/2612.39353",
-      "date": "2026-12-23T00:00:00.000Z",
-      "summary": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified Loop with a Unified Gat…",
-      "score": 43,
-      "source": "Hugging Face Daily Papers",
-      "tags": []
-    },
-    {
-      "title": "CalibFlow: Self-Calibrated Spectral Flow for Training-Free Model Merging",
-      "link": "https://huggingface.co/papers/2612.38977",
-      "date": "2026-12-23T00:00:00.000Z",
-      "summary": "When specialist models share a pretrained checkpoint, their weights reveal what changed but rarely which inputs depend on each change. Naive parameter averaging and weight-only objectives struggle when specialist updates overlap across domains and vary widely in norm, while activ…",
-      "score": 3,
-      "source": "Hugging Face Daily Papers",
-      "tags": []
-    },
-    {
-      "title": "Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space",
-      "link": "https://huggingface.co/papers/2612.39846",
-      "date": "2026-12-23T00:00:00.000Z",
-      "summary": "We introduce Spatial Coding First Exam, a benchmark for evaluating the native spatial coding capabilities of vision-language models (VLMs) in metric space. The benchmark assesses the ability of VLMs to reconstruct real-world scenes as executable 3D programs across driving, indoor…",
-      "score": 7,
-      "source": "Hugging Face Daily Papers",
-      "tags": []
-    },
-    {
-      "title": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
-      "link": "https://huggingface.co/papers/2612.39800",
-      "date": "2026-12-23T00:00:00.000Z",
-      "summary": "Recent advances in 3D generation have enabled high-quality object synthesis, yet most generated assets remain static, limiting their use in physical simulation and embodied learning. A simulation-ready articulated asset must specify not only its geometry and appearance, but also…",
-      "score": 7,
-      "source": "Hugging Face Daily Papers",
-      "tags": []
-    },
-    {
-      "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
-      "link": "https://huggingface.co/papers/2612.38897",
-      "date": "2026-12-23T00:00:00.000Z",
-      "summary": "High-frame-rate visual perception is important for computer-use agents and embodied AI. For example, GPT-6.3 Astra can perceive motion directly from video and revisit key moments at a higher frame rate. This requires efficient encoding of dense visual inputs and continuous percep…",
-      "score": 15,
-      "source": "Hugging Face Daily Papers",
+      "title": "Barça's 2026 in 26 photos - FC Barcelona",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5CQU52NTFaTUF6WUJJU2V5bWp4WmUtLTE5T0JoZHQ0VzBBVWZsSlU4aEdUTmw5eTRNdV9BQmxvWEhUalVoVndDdVppVGNPQ1U4Q1VlYkdGNnRNbDA3Rk5YTlhxSjg3c3lwTzRoN3QyOGwwdmo1dU44Nkx4ckU0UQ?oc=5",
+      "date": "2026-12-25T09:00:07.000Z",
+      "summary": "Barça's 2026 in 26 photos&nbsp;&nbsp;FC Barcelona",
+      "source": "Google News",
       "tags": [
-        "ai"
+        "football"
       ]
     },
     {
-      "title": "WorldVerse: Any Views To Compose, One World To Traverse",
-      "link": "https://huggingface.co/papers/2612.39578",
-      "date": "2026-12-23T00:00:00.000Z",
-      "summary": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing trajectory smoothness, whereas trajectory-based vi…",
-      "score": 29,
-      "source": "Hugging Face Daily Papers",
-      "tags": []
-    },
-    {
-      "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
-      "link": "https://huggingface.co/papers/2612.39741",
-      "date": "2026-12-23T00:00:00.000Z",
-      "summary": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforce…",
-      "score": 4,
-      "source": "Hugging Face Daily Papers",
-      "tags": []
-    }
-  ],
-  "news": [
-    {
-      "title": "Sergino Dest transfer talks hots up as Barcelona eye windfall - Barca Blaugranes",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcG1pOWpBUFNBTXBRR0cxNFN6VENNLWRWSnBFRnJveG9oT2JVQ1J1S2RncXhtUmN0a1FaZlFSaW1SZzhGc0ZoQWhzTlJJNC1MN1llNWR4NlpEQkpkU04tSXZCSEI4ZjYwRVY5d19sbmRNZVd6LTNMcElMMGM2X3hFbWhjeEFnSm4yeklSYjhncEprRDNqVjIwSExPcC1QOEhGYWxSUERNMkx0U2pnbDI1d0ludDFoVDJOeTNjOVBQYmVxUzRkQkRWNGdzNjZoS1k?oc=5",
-      "date": "2026-12-25T04:00:00.000Z",
-      "summary": "Sergino Dest transfer talks hots up as Barcelona eye windfall&nbsp;&nbsp;Barca Blaugranes",
+      "title": "Historic Real Madrid-Barcelona final: thrilling predictions for European football in 2027 - Goal.com",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdktOdUU0UzVLVURPRzYzbVRzbVRkUlY0YWlmaU8zVWVLS0FSaXVlU09hbkZ4YWNWbDUxZjBpRUR2Q2VBSW92QXlZdXRDT1d1WE1RWk9POTFGNzNFN3RsVFNoSWNWQmxvdHhpdzk5blptME9EdDNxaXRLZjN3dkdiVld5YWdJeVdWMUlSQ1ItcXNZNmtUbC0zeDdmcEJfYXg2VWZuSTMzU2I2SXBQemliOFRUM0ZoUzg5QWQycWx6UDBwWVpmR2EtakxBTG9LRlBJWWZnZ3gzNA?oc=5",
+      "date": "2026-12-25T08:16:42.000Z",
+      "summary": "Historic Real Madrid-Barcelona final: thrilling predictions for European football in 2027&nbsp;&nbsp;Goal.com",
       "source": "Google News",
       "tags": [
         "football"
@@ -398,16 +493,6 @@
       ]
     },
     {
-      "title": "‘More than 30’ - Raphinha talks goal targets and matching Lionel Messi at Barcelona - Barca Blaugranes",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUkNOQ09YOXR0VDZITmNJTV83dzMtNVJQYjV6c2xleVZNRzlwQTRTekdQQ2UzSm9QTTJ6VVNoZjBYMUx0RFV5Uk5ZU1ZZeGM0a3c1SWVQV3BwVlE0TmJzdjZYN2FSSkUtYVR5V1l6VlRpOXhPaVFmM2JrMzBkZTh5Nk16X2ktQVhjRExtZVVnXzdQRWxwSEpENFZpcGN0bGtUVm9Da2xSc1psWnFKVUZlRFhR?oc=5",
-      "date": "2026-12-24T20:00:00.000Z",
-      "summary": "‘More than 30’ - Raphinha talks goal targets and matching Lionel Messi at Barcelona&nbsp;&nbsp;Barca Blaugranes",
-      "source": "Google News",
-      "tags": [
-        "football"
-      ]
-    },
-    {
       "title": "Learn Wildlife Filmmaking From BBC, Netflix, and Nat Geo Veterans",
       "link": "https://petapixel.com/2026/12/24/learn-wildlife-filmmaking-from-bbc-netflix-and-nat-geo-veterans/",
       "date": "2026-12-24T19:00:58.000Z",
@@ -415,16 +500,6 @@
       "source": "PetaPixel",
       "tags": [
         "photo"
-      ]
-    },
-    {
-      "title": "Hansi Flick sets Barcelona target for 2027: 'If I had to choose one, it would be the Champions League' - Barca Universal",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY3FNZkN2RDJkT3Y0X3hyU19MLTBYVW5PQ0JuSHFZNlJNaGtmVTRCRjlJM0gzd3RsUFNZUGd2dDdKVmswSHBtbXhYLUZEdUlrS1E0ZGlUb3VfcGE5TWNBUk1Cdks0VFBGNGFHYVFkOFEtLUxPcmExTXpQNXFLZ2hQWm84TkRXLWR2UTl0Wk12UlA0OE5FSFI0ZHRjUVZTNmJaZk4yTUFZcnJhb3Z4dTVMbUpWSHI1LUFXOVhlSlhvM3B3QjZJ?oc=5",
-      "date": "2026-12-24T17:50:59.000Z",
-      "summary": "Hansi Flick sets Barcelona target for 2027: 'If I had to choose one, it would be the Champions League'&nbsp;&nbsp;Barca Universal",
-      "source": "Google News",
-      "tags": [
-        "football"
       ]
     },
     {
@@ -445,86 +520,6 @@
       "source": "PetaPixel",
       "tags": [
         "photo"
-      ]
-    },
-    {
-      "title": "Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona? - ESPN India",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMDlqWDRIMHZIV0JDQ2NMdUNwUU8xTlNhRzhmYWdxVTE0TDZyQWxRek9JQjBTZDVQXzltUWZONjZWdVlEb2hMV3d1YWUzRDdjRVBDUFBabUR2YXY2b1EyRTRhcW1iQnpUVWZnTDNwN3dFTmZZNzF1Y0ZCNmJTSXpBU185LTh0c0hPbWUzVWZBUFJ1WTVPa1h1RGtn?oc=5",
-      "date": "2026-12-24T15:25:00.000Z",
-      "summary": "Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?&nbsp;&nbsp;ESPN India",
-      "source": "Google News",
-      "tags": [
-        "football"
-      ]
-    },
-    {
-      "title": "The Smithsonian Celebrates Aviation and Space History in New Photo Book",
-      "link": "https://petapixel.com/2026/12/24/the-smithsonian-celebrates-aviation-and-space-history-in-new-photo-book/",
-      "date": "2026-12-24T15:00:17.000Z",
-      "summary": "The Smithsonian's National Air and Space Museum has published a new book that explores 365 milestones in aviation and space history, with one significant event for every day of the year. [Read More]",
-      "source": "PetaPixel",
-      "tags": [
-        "photo"
-      ]
-    },
-    {
-      "title": "Dutch Court Orders Meta to Halt Smart Glasses Sales Over Privacy Fears",
-      "link": "https://petapixel.com/2026/12/24/dutch-court-orders-meta-to-halt-smart-glasses-sales-over-privacy-fears/",
-      "date": "2026-12-24T14:43:16.000Z",
-      "summary": "A Dutch court has ordered Meta to immediately stop selling its camera-equipped smart glasses in the Netherlands, ruling that the devices lack sufficient safeguards to protect the privacy of people who may be recorded without their knowledge. [Read More]",
-      "source": "PetaPixel",
-      "tags": [
-        "photo"
-      ]
-    },
-    {
-      "title": "Asus Unveils Five New Bright and Fast ROG OLED Monitors",
-      "link": "https://petapixel.com/2026/12/24/asus-unveils-five-new-bright-and-fast-rog-oled-monitors/",
-      "date": "2026-12-24T13:00:01.000Z",
-      "summary": "Asus is introducing five new ROG OLED monitors at CES 2027, including two 4K displays with Tandem QD-OLED panels, HDR peak brightness up to 1,800 nits, and specs that could appeal to photographers and video editors. [Read More]",
-      "source": "PetaPixel",
-      "tags": [
-        "photo"
-      ]
-    },
-    {
-      "title": "Barcelona’s kit for La Liga’s 2027 retro day leaked - Barca Blaugranes",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPejVJNnhnSk13RWtaMTdRT3V5T0dHcVhqYWNCNDJMU241dzJPVGp6QmJhWjhYLS1TYU5HQVM0QkJla3dCRWN5cE8yUGNKU0ZZdzFkeEM1cjFQcWtzZFJvaDdiMF8ybnpPZnBRNkNVeEdCZHpldms1UlVQV2pGbHBuVmU1Z1pVa0RvRHF3VGc3aUEtbmF2b3ZHTnRLM2gzd2w2R0d0RDkweVZ4MHdH?oc=5",
-      "date": "2026-12-24T13:00:00.000Z",
-      "summary": "Barcelona’s kit for La Liga’s 2027 retro day leaked&nbsp;&nbsp;Barca Blaugranes",
-      "source": "Google News",
-      "tags": [
-        "football"
-      ]
-    },
-    {
-      "title": "Lamine Yamal: An unforgettable 2026 - FC Barcelona",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWEM1eWFnWGRZbFk5a2VESEJBb1J6Y29xZ1lEaVFOS3NlejZ1WUxpaTZsUUR0d3IwbDRTUmdQNjdUVkNjUkR2MDRVa1NYMHZxbGZtVzdPRUp0SlQ5N3pId1lneEV4UFlQVFJwMzlwMkRKbkZOYkw1Wm1qbF9OR2NVRk5JbkI?oc=5",
-      "date": "2026-12-24T09:26:10.000Z",
-      "summary": "Lamine Yamal: An unforgettable 2026&nbsp;&nbsp;FC Barcelona",
-      "source": "Google News",
-      "tags": [
-        "football"
-      ]
-    },
-    {
-      "title": "Unlike the Premier League: why don't Real Madrid and Barcelona play over Christmas? - Goal.com",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSVJNWV9EdU9nY3pCclMwd1hmY2lPdmRLcmk1Tk5QdG9KMmVUZ3RYUFFPdlhLdlgzeVN2QWlwZGpFWWFxMnpEdlNDckVRLWNpd0pzZVR0OXZ2emZkTlg4YXhUQUpCM09GMVRtaXZIYl9HcmdyWmYxUVZiV3VHcTFxNDBvLUhNTjZFQmY2bHdjZ3dCOWViS0ZWVXE3ZVlKdF9EOFByVFZ6WmNNb2thSGpYT2JCazRJNHdRX0ZyTjJMekp5U2h0cE1uV1hwVHZUdw?oc=5",
-      "date": "2026-12-24T08:57:26.000Z",
-      "summary": "Unlike the Premier League: why don't Real Madrid and Barcelona play over Christmas?&nbsp;&nbsp;Goal.com",
-      "source": "Google News",
-      "tags": [
-        "football"
-      ]
-    },
-    {
-      "title": "Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmdxx9xkz5d9o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-24T07:57:18.000Z",
-      "summary": "Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?",
-      "source": "BBC Sport",
-      "tags": [
-        "football"
       ]
     },
     {
