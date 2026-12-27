@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T06:26:52.940Z",
+  "generatedAt": "2026-12-27T06:17:37.210Z",
   "interests": [
     {
       "id": "football",
@@ -177,7 +177,7 @@
       "link": "https://huggingface.co/papers/2507.14503",
       "date": "2026-12-24T00:00:00.000Z",
       "summary": "Knowledge distillation (KD) typically transfers knowledge by matching paired teacher and student representations or predictions, overlooking potential variations in the predictability of teacher knowledge from student representations. In this paper, we reformulate KD as a conditi…",
-      "score": 1,
+      "score": 2,
       "source": "Hugging Face Daily Papers",
       "tags": []
     },
@@ -186,7 +186,7 @@
       "link": "https://huggingface.co/papers/2612.41450",
       "date": "2026-12-24T00:00:00.000Z",
       "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term w…",
-      "score": 103,
+      "score": 181,
       "source": "Hugging Face Daily Papers",
       "tags": [
         "ai"
@@ -197,7 +197,7 @@
       "link": "https://huggingface.co/papers/2612.41229",
       "date": "2026-12-24T00:00:00.000Z",
       "summary": "LLMs increasingly help both write and review scientific papers. This overlap raises a fairness question: do LLM reviewers favor LLM-rewritten manuscripts over human-written versions of the same work? Such a preference could disadvantage authors who do not use LLMs, even when the…",
-      "score": 3,
+      "score": 4,
       "source": "Hugging Face Daily Papers",
       "tags": [
         "ai"
@@ -219,7 +219,7 @@
       "link": "https://huggingface.co/papers/2612.40749",
       "date": "2026-12-24T00:00:00.000Z",
       "summary": "On-Policy Self-Distillation (OPSD) offers an appealing approach to improving the reasoning capabilities of large language models by leveraging privileged context, such as reference solutions or environment feedback. However, recent studies show that such context does not reliably…",
-      "score": 7,
+      "score": 8,
       "source": "Hugging Face Daily Papers",
       "tags": [
         "ai"
@@ -241,7 +241,7 @@
       "link": "https://huggingface.co/papers/2612.40502",
       "date": "2026-12-24T00:00:00.000Z",
       "summary": "Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B). We compress all layers' keys and values o…",
-      "score": 10,
+      "score": 13,
       "source": "Hugging Face Daily Papers",
       "tags": [
         "ai"
@@ -252,7 +252,7 @@
       "link": "https://huggingface.co/papers/2612.41432",
       "date": "2026-12-24T00:00:00.000Z",
       "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs.…",
-      "score": 8,
+      "score": 10,
       "source": "Hugging Face Daily Papers",
       "tags": [
         "ai"
@@ -263,7 +263,7 @@
       "link": "https://huggingface.co/papers/2612.41291",
       "date": "2026-12-24T00:00:00.000Z",
       "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the…",
-      "score": 134,
+      "score": 158,
       "source": "Hugging Face Daily Papers",
       "tags": []
     },
@@ -272,7 +272,7 @@
       "link": "https://huggingface.co/papers/2612.40532",
       "date": "2026-12-24T00:00:00.000Z",
       "summary": "We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands. Every model uses the same harness: at each decision it sees three camera images and a text state report and answers with tool calls that locate points, move th…",
-      "score": 3,
+      "score": 4,
       "source": "Hugging Face Daily Papers",
       "tags": [
         "photo"
@@ -283,7 +283,7 @@
       "link": "https://huggingface.co/papers/2612.41368",
       "date": "2026-12-24T00:00:00.000Z",
       "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harn…",
-      "score": 31,
+      "score": 34,
       "source": "Hugging Face Daily Papers",
       "tags": [
         "ai"
@@ -294,7 +294,7 @@
       "link": "https://huggingface.co/papers/2612.39173",
       "date": "2026-12-24T00:00:00.000Z",
       "summary": "Action-conditioned world models (ACWMs) predict future observations from past frames and robot actions, and are increasingly used in place of real-world interaction for policy learning, planning, and evaluation. In these settings, a prediction is useful only if it faithfully refl…",
-      "score": 4,
+      "score": 5,
       "source": "Hugging Face Daily Papers",
       "tags": []
     },
@@ -303,7 +303,7 @@
       "link": "https://huggingface.co/papers/2612.41332",
       "date": "2026-12-24T00:00:00.000Z",
       "summary": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts. We study this question th…",
-      "score": 8,
+      "score": 10,
       "source": "Hugging Face Daily Papers",
       "tags": []
     },
@@ -312,7 +312,7 @@
       "link": "https://huggingface.co/papers/2612.38130",
       "date": "2026-12-23T00:00:00.000Z",
       "summary": "Determining the optimal convergence rate of adaptive gradient descent is a fundamental problem in first-order optimization. For smooth convex minimization, the Silver Stepsize Schedule attains the optimal worst-case rate Θ(T^{-s}) among deterministic schedules fixed in advance, w…",
-      "score": 9,
+      "score": 10,
       "source": "Hugging Face Daily Papers",
       "tags": []
     },
@@ -341,30 +341,120 @@
   ],
   "news": [
     {
-      "title": "Bayern Munich News: FC Barcelona, FC Bayern vying for Aston Villa star? - Bavarian Football Works",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxObTMxU2xvdGF2YXZoaXZ3eU5RbWRBWGlYWlFHQ0VtQlMySHN1eG96OUd5VGVWT0YtQVNrYkVOTWx1bzJGWlVJZmMwRVVSRTJ1OTlTVlhhYmM3NW91NUd4c0ljOVpJM2VRS0lndDdhYTdXNHRLblZMUVdVN2dBTFdXWm9sY2dXX0l5WGdVaHJxcGlURUROMHJJZTl1MlVhajdUTXFQWmFCNl9GVUNTOVVJRVN6d1pROUpSN2dfZUUwUjNXdmtqdUxOblF1dVBGeUFtZVp4b212VnFfOHVxdFE5SkgwUUNKTEJHM3NtQkJKM1NyamdvUmt5Vmh4YWVqUFF2UE9fSGJSWjN3UQ?oc=5",
-      "date": "2026-12-26T05:00:00.000Z",
-      "summary": "Bayern Munich News: FC Barcelona, FC Bayern vying for Aston Villa star?&nbsp;&nbsp;Bavarian Football Works",
+      "title": "‘People underestimate Pedri’ – Pau Cubarsi hails Barcelona team-mate - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbThyRE9RUkY5SkpRVmxWZ1ZKdWg2VkNmYV9aYUFRd3pMMndYcjBNUzNESV9tRGJpQ05Vc3R3MGU4ejJWSzF4SkE2N1ZtdGN5VEh2WUpKbWpWTFdQN1BBMVljY041V3Z2NlJmNWRrbnI2S3JlNTZyWDlwVVJRMGJBNF9lN0dua201eTdBQndreWxTc2xHbEplMnVn?oc=5",
+      "date": "2026-12-27T03:00:00.000Z",
+      "summary": "‘People underestimate Pedri’ – Pau Cubarsi hails Barcelona team-mate&nbsp;&nbsp;Yahoo Sports",
       "source": "Google News",
       "tags": [
         "football"
       ]
     },
     {
-      "title": "Raphinha, Fermin Lopez and Hansi Flick nominated for La Liga’s December awards - Barca Blaugranes",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaWtWdHR4NW02d3dKeGJ2ZDVwVmRUUkRjc3J6MDhRb0tySG95V1RpbFhwNU5STjVMckt2V1BHVzE5czJ0WXlCd01LZWphQllKYTdnN0d5NDVnakxHLUQ0TkJYNFlBbkRVc3ljalZIbERCaThBY1g2TVo3R1gwN3F3dmxkeDZNUGhzMFN5Z0RBeG55U3ctelY1NkRIQVFQWndkXzE3cVY5RG9rcVZDTzdONzUtaHZSX21waEFBQmpraTJLVG8?oc=5",
-      "date": "2026-12-25T21:00:00.000Z",
-      "summary": "Raphinha, Fermin Lopez and Hansi Flick nominated for La Liga’s December awards&nbsp;&nbsp;Barca Blaugranes",
+      "title": "'FC Barcelona set to move for Eredivisie sensation' - Goal.com",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM3NRV1p5YU9RdWtpNEt2MkdPRm5aUlBGd0ZFSHU2MnlZUEFGYmxRbVQ3NUhrN3ZQU1BiRlh1emMxTWJIbnZJdlVsSXFLOVhoMjJzcVhvd2Z0dHF1RkExLVBtbjh3c0dOUHhwRUFGYlJYUTBjWXcxb01TQjlNMC1PcWNzQ1BRQkZhMWp1cDVBY0pyakZWbjhvZkhjYXZPT3hraDl3?oc=5",
+      "date": "2026-12-26T19:56:13.000Z",
+      "summary": "'FC Barcelona set to move for Eredivisie sensation'&nbsp;&nbsp;Goal.com",
       "source": "Google News",
       "tags": [
         "football"
       ]
     },
     {
-      "title": "Barcelona captain Raphinha on track to break several historical records at his current scoring rate - Barca Universal",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNFI3VGRCS0JFTUlpZ3RIYjIwX05QekdPZE5VcC1FTHZCLXZGbDFiSnlITUdYVmZzWXFsNGNYVVNadDlhclZ4ZHRVUHh2aDFuRjRMN2p0bFAySXZ0blJ0Q1QySzFEaFo1YnBZbTJaTjZjUFdnUFdraUlSOEVpVjFYNkxReWNMbkJCXzZBVnlWeHk5WVQ1VjdLSnh0Y0dDbXdDS0FWSkU2YXA2Sm5Daks1emtnYjloM1R3R25pWmQ5NFRBREZfY3c?oc=5",
-      "date": "2026-12-25T18:58:32.000Z",
-      "summary": "Barcelona captain Raphinha on track to break several historical records at his current scoring rate&nbsp;&nbsp;Barca Universal",
+      "title": "Hansi Flick blocks January exit from Barcelona for Alejandro Balde - Barca Blaugranes",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQa1BRdnJ2WlI3bVdhbTdPRmNpdTFQd1lNeThGRXZpWFFXY1VhWDVWWmRUekFRLXlDQ0JJVGZoX2hWWGNGWUxKT25ENXFVQ3R5U3RTYTJCNkV4eE54Y3hjZkxYT0JleXpLVWxPS0JnVWJ6ZkJVNHRzX05OblU0X1NSVWVPNnRsaWxyaEVLbDlxYmJ5M1RaNGhhZEduVXE3NXY0NjVnMjA2UXZGeTZHdzRNdlM0TF8wNUJRSzVMeFFwZWJPN3pPNkJRcDZBc0dJRmticEZ5YU93?oc=5",
+      "date": "2026-12-26T18:52:18.000Z",
+      "summary": "Hansi Flick blocks January exit from Barcelona for Alejandro Balde&nbsp;&nbsp;Barca Blaugranes Transfer rumors, news: Liverpool, Man Utd, Barça monitoring Arsenal's Ben White&nbsp;&nbsp;ESPN India Barcelona defender keen on Liverpool move as superagent prepares meetings with club…",
+      "source": "Google News",
+      "tags": [
+        "football"
+      ]
+    },
+    {
+      "title": "Xavi Espart reflects on life-changing 2026 after Barcelona breakthrough: 'Everything has happened very quickly' - Barca Universal",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUmRyUHR2dDRjODJzZl9pazRZbE9TZkpieEcxbTJRcmp3SDVwT2dDblRTQmxuaWZxcVN6elUyMEp4T1FoY01TdEF0Y29ZZGhObXFIZVRiOUF2LTloZ3dvNXlYQktBcjNDSHhXT2hIeDBSbFhQQlJYUUFKUzl1ZF95bG9NOTJfTjhWa0x0WkZWUktVX2tiYXFLcWN4T0F0ak5HOC1WWVJGNHd0YnZCN2Vjb0RqcjJtZ2hIaEplcDg1bG5HNjNKSXRkNm5RWEsxX3pmZFE?oc=5",
+      "date": "2026-12-26T17:55:38.000Z",
+      "summary": "Xavi Espart reflects on life-changing 2026 after Barcelona breakthrough: 'Everything has happened very quickly'&nbsp;&nbsp;Barca Universal",
+      "source": "Google News",
+      "tags": [
+        "football"
+      ]
+    },
+    {
+      "title": "Year-ender: Barcelona win their 29th La Liga title in 2026 - NewsBytes",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNnF1YUJlVWRaMTNWUXNZNDhHal8tOGhWWmZuVnJ5a3VGa3pTNGtYMFhmRWctc2kxSk1WV29KMG5TRENVR2UtSlhSdGpvVk41SFlKV2t6YS1wNXVuM0xuYUNZRzhrUWdvZHZsTmc1UWg5U3dTTEhXYk5wVlVxN01vUm9EZTk0MkhFaUpab1FPMWpOdExnQ3RIYQ?oc=5",
+      "date": "2026-12-26T17:47:32.000Z",
+      "summary": "Year-ender: Barcelona win their 29th La Liga title in 2026&nbsp;&nbsp;NewsBytes",
+      "source": "Google News",
+      "tags": [
+        "football"
+      ]
+    },
+    {
+      "title": "From Snow Leopards to Whales: The Wildlife Conservation Society’s 12 Favorite Photos of 2026",
+      "link": "https://petapixel.com/2026/12/26/from-snow-leopards-to-whales-the-wildlife-conservation-societys-12-favorite-photos-of-2026/",
+      "date": "2026-12-26T17:00:24.000Z",
+      "summary": "The Wildlife Conservation Society (WCS) has shared its 12 favorite stories and photos from 2026, each showcasing what happens when science and passion for conservation come together. [Read More]",
+      "source": "PetaPixel",
+      "tags": [
+        "photo"
+      ]
+    },
+    {
+      "title": "Asus ProArt PX13 GoPro Edition Review: You Don’t Need a GoPro to Want This 2-in-1 Laptop",
+      "link": "https://petapixel.com/2026/12/26/asus-proart-px13-gopro-edition-review-you-dont-need-a-gopro-to-want-this-2-in-1-laptop/",
+      "date": "2026-12-26T15:00:30.000Z",
+      "summary": "Years ago, an Asus x GoPro collaboration might’ve felt like the latter carrying the former, but it’s much the opposite in this case. [Read More]",
+      "source": "PetaPixel",
+      "tags": [
+        "photo"
+      ]
+    },
+    {
+      "title": "Photographer Captures the Tensions and Contradictions of Human Relationships",
+      "link": "https://petapixel.com/2026/12/26/photographer-captures-the-tensions-and-contradictions-of-human-relationships/",
+      "date": "2026-12-26T14:00:34.000Z",
+      "summary": "A photographer’s images capture the complexities of human relationships, examining the tension between our desire for closeness and our need for individuality. [Read More]",
+      "source": "PetaPixel",
+      "tags": [
+        "photo"
+      ]
+    },
+    {
+      "title": "Photography Deals Are the Gift That Keeps Giving",
+      "link": "https://petapixel.com/2026/12/26/photography-deals-are-the-gift-that-keeps-giving/",
+      "date": "2026-12-26T13:30:40.000Z",
+      "summary": "Christmas may be over, but if you have holiday money left—or didn't quite get the camera gear you were hoping for—B&H has plenty of discounts worth putting toward a gift for yourself. [Read More]",
+      "source": "PetaPixel",
+      "tags": [
+        "photo"
+      ]
+    },
+    {
+      "title": "How a 19th-Century Farmer Photographed the First-Ever Snowflake",
+      "link": "https://petapixel.com/2026/12/26/how-a-19th-century-farmer-photographed-the-first-ever-snowflake/",
+      "date": "2026-12-26T12:00:18.000Z",
+      "summary": "Photography has unlocked so many of life's secrets, and the pioneering spirit of its early practitioners is perhaps best exemplified by Wilson Bentley, known as the \"Snowflake Man.\" [Read More]",
+      "source": "PetaPixel",
+      "tags": [
+        "photo"
+      ]
+    },
+    {
+      "title": "FC Barcelona News: 26 December 2026 - Barca Blaugranes",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMmx1NTJFUkVuT2FKT3lzYTB1TGRadW5HZnR2bFczZTl2WmhSNHFKTHpxMFRDLU5EY0lLQldGTElwUU14S2ZpSXdidXo1QktCZmE0OTdHSHotZVRsQzlVemFiTTlNWEJOQ2c4c1cwX1JxRDFwVU00QWdFQjZ5MXR3dDI3WWhVNVd0eThvZWZaZHZPVVJlSWtYcVRDdVc0YnB0MFRRcUVMSWQwSjcyRE1TejlLTjZYZE1kcG8tREhzNHBqWEhCWjYxR19IbDUxaHp5NW1SdC1BLVZjc3E1TnFNSw?oc=5",
+      "date": "2026-12-26T10:00:00.000Z",
+      "summary": "FC Barcelona News: 26 December 2026&nbsp;&nbsp;Barca Blaugranes",
+      "source": "Google News",
+      "tags": [
+        "football"
+      ]
+    },
+    {
+      "title": "Barcelona’s 2027 January Transfer Wishlist: Flick Needs Defensive Upgrades to Complement Attack - Sports Illustrated",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMnNYbjBmeHNZejhtYWhqbmVlSUY2NzRnNnFsbjAwc1FnODVEOFFwelI1NERxbFk0YTNvYjJnaHJHT2d2Rlk1d0Ytc0dDUGpSQml0R1ZjdGJVa3FfRkVZTGtTOUlCNlpWN1ppaDhxdnB0bjdCOHVIOW9VOTJuaFNCZEwxa2lCX001RHhBS1BuNGk3RlZONzNaMkt2dGhNTV82aGd0aFpUWWlzNFk3elE?oc=5",
+      "date": "2026-12-25T21:00:01.000Z",
+      "summary": "Barcelona’s 2027 January Transfer Wishlist: Flick Needs Defensive Upgrades to Complement Attack&nbsp;&nbsp;Sports Illustrated",
       "source": "Google News",
       "tags": [
         "football"
@@ -378,16 +468,6 @@
       "source": "PetaPixel",
       "tags": [
         "photo"
-      ]
-    },
-    {
-      "title": "Raphinha, Lamine Yamal and Barcelona’s best goals and moments of the 2026-27 season so far - Barca Blaugranes",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMmMzMzQ0TFJYUmFmTHRzek92bFloLU5GMUp0NlNEdzk5dlQ0OHZXSnZibWZvdWx0QWZNY3ZIeGlpUFpLLXdRQXFLTTZLaFZpYzBhZ21WSm9HOE9EMkhWM3BjU3R3QlJ0Z1B6REpjRENMekdFcFRVZEpyMFZ5RVg0THBicEVfSWhpVzl2Y2hUVXNBNWlJOVhsME1xaFZpS1NBNmJnOTZSYS11dw?oc=5",
-      "date": "2026-12-25T15:00:00.000Z",
-      "summary": "Raphinha, Lamine Yamal and Barcelona’s best goals and moments of the 2026-27 season so far&nbsp;&nbsp;Barca Blaugranes",
-      "source": "Google News",
-      "tags": [
-        "football"
       ]
     },
     {
@@ -411,44 +491,13 @@
       ]
     },
     {
-      "title": "FC Barcelona News: 25 December 2026; Merry Christmas! - Barca Blaugranes",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ2R0Z0NWdnZ0UTkyYVlCdEVSZGN1NXpHVmFyc1Ezd01vdmxlU09jWGZ5bjctQUJZVUdNMDVqYkROTElTaE0zNHFZWlFyYUFUX004YWhOa0tiQ1g4SENEQ0FJLTUzcUM4ZkY3OWpJZnBhd0pGR0JzZ1pycnV6V0lPSWNpV0NYdEppS1lRdDlUZnRKdHZvVkZobzB0U3BZMjFUY0tZbjhXQQ?oc=5",
-      "date": "2026-12-25T10:00:00.000Z",
-      "summary": "FC Barcelona News: 25 December 2026; Merry Christmas!&nbsp;&nbsp;Barca Blaugranes",
+      "title": "\"Being Barcelona captain is a privilege\" - BeSoccer Livescore",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWjlESHB4X29wRDdMVDdKUjJSQ25zM0F2QndRQW12TEhhcGFMbEVjY1FyeFRZMXJjaUU2eVRjYUk4eHMtaGRJeERLbU9vTHhBWFJUVHJNOU85LVlzSVI0MmMxXy16RXlJOEQ4MUhVNWphbV9OZEItVTR2VE40ZWloNQ?oc=5",
+      "date": "2026-12-25T10:36:36.000Z",
+      "summary": "\"Being Barcelona captain is a privilege\"&nbsp;&nbsp;BeSoccer Livescore",
       "source": "Google News",
       "tags": [
         "football"
-      ]
-    },
-    {
-      "title": "Barça's 2026 in 26 photos - FC Barcelona",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5CQU52NTFaTUF6WUJJU2V5bWp4WmUtLTE5T0JoZHQ0VzBBVWZsSlU4aEdUTmw5eTRNdV9BQmxvWEhUalVoVndDdVppVGNPQ1U4Q1VlYkdGNnRNbDA3Rk5YTlhxSjg3c3lwTzRoN3QyOGwwdmo1dU44Nkx4ckU0UQ?oc=5",
-      "date": "2026-12-25T09:00:07.000Z",
-      "summary": "Barça's 2026 in 26 photos&nbsp;&nbsp;FC Barcelona",
-      "source": "Google News",
-      "tags": [
-        "football"
-      ]
-    },
-    {
-      "title": "Historic Real Madrid-Barcelona final: thrilling predictions for European football in 2027 - Goal.com",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdktOdUU0UzVLVURPRzYzbVRzbVRkUlY0YWlmaU8zVWVLS0FSaXVlU09hbkZ4YWNWbDUxZjBpRUR2Q2VBSW92QXlZdXRDT1d1WE1RWk9POTFGNzNFN3RsVFNoSWNWQmxvdHhpdzk5blptME9EdDNxaXRLZjN3dkdiVld5YWdJeVdWMUlSQ1ItcXNZNmtUbC0zeDdmcEJfYXg2VWZuSTMzU2I2SXBQemliOFRUM0ZoUzg5QWQycWx6UDBwWVpmR2EtakxBTG9LRlBJWWZnZ3gzNA?oc=5",
-      "date": "2026-12-25T08:16:42.000Z",
-      "summary": "Historic Real Madrid-Barcelona final: thrilling predictions for European football in 2027&nbsp;&nbsp;Goal.com",
-      "source": "Google News",
-      "tags": [
-        "football"
-      ]
-    },
-    {
-      "title": "Edd Carr Printed Cyanotypes Onto Thrifted Denim for Girl in Red’s ‘Blue’ Music Video",
-      "link": "https://petapixel.com/2026/12/24/edd-carr-printed-cyanotypes-onto-thrifted-denim-for-girl-in-reds-blue-music-video/",
-      "date": "2026-12-24T23:00:45.000Z",
-      "summary": "Photographer and filmmaker Edd Carr, an expert in cyanotype photographic processes, recently collaborated with Norwegian musician Girl in Red on a cyanotype-infused music video for her song \"Blue.\" [Read More]",
-      "source": "PetaPixel",
-      "tags": [
-        "music",
-        "photo"
       ]
     },
     {
@@ -472,37 +521,6 @@
       ]
     },
     {
-      "title": "Panasonic Lumix in 2026: What a Weird Mix of New Cameras",
-      "link": "https://petapixel.com/2026/12/24/panasonic-lumix-in-2026-what-a-weird-mix-of-new-cameras/",
-      "date": "2026-12-24T21:00:02.000Z",
-      "summary": "Panasonic Lumix celebrated its 25th anniversary this year by releasing some pretty interesting products, though it's not obvious that the company did quite enough to please longtime fans. [Read More]",
-      "source": "PetaPixel",
-      "tags": [
-        "photo"
-      ]
-    },
-    {
-      "title": "Director Says HBO’s ‘Harry Potter’ Has ‘Not One Iota’ of Generative AI",
-      "link": "https://petapixel.com/2026/12/24/director-says-hbos-harry-potter-has-not-one-iota-of-generative-ai/",
-      "date": "2026-12-24T20:00:42.000Z",
-      "summary": "HBO's long-awaited Harry Potter series debuts with a two-episode premiere tomorrow, Christmas Day, and the team behind it says no AI was used in production. [Read More]",
-      "source": "PetaPixel",
-      "tags": [
-        "ai",
-        "photo"
-      ]
-    },
-    {
-      "title": "Learn Wildlife Filmmaking From BBC, Netflix, and Nat Geo Veterans",
-      "link": "https://petapixel.com/2026/12/24/learn-wildlife-filmmaking-from-bbc-netflix-and-nat-geo-veterans/",
-      "date": "2026-12-24T19:00:58.000Z",
-      "summary": "A new wildlife filmmaking education series launches in January 2027, giving aspiring filmmakers a chance to learn from experienced cinematographers, documentary directors, and editors working in natural history production. [Read More]",
-      "source": "PetaPixel",
-      "tags": [
-        "photo"
-      ]
-    },
-    {
       "title": "Listen to DJ Sabrina the Teenage DJ’s New Three-Hour Album",
       "link": "https://pitchfork.com/story/listen-to-dj-sabrina-the-teenage-djs-new-three-hour-album/",
       "date": "2026-12-24T17:09:26.000Z",
@@ -510,16 +528,6 @@
       "source": "Pitchfork",
       "tags": [
         "music"
-      ]
-    },
-    {
-      "title": "PGYTECH’s $400 Roller Air Camera Case 21 Rolls Into the Carry-On Camera Case Market",
-      "link": "https://petapixel.com/2026/12/24/pgytechs-400-roller-air-camera-case-21-rolls-into-the-carry-on-camera-case-market/",
-      "date": "2026-12-24T17:00:18.000Z",
-      "summary": "PGYTECH is entering the hard-shell rolling camera case market with the Roller Air Camera Case 21, a 29-liter carry-on built to protect and organize gear during air travel. [Read More]",
-      "source": "PetaPixel",
-      "tags": [
-        "photo"
       ]
     },
     {
@@ -650,16 +658,6 @@
       "source": "ScienceDaily Chemistry",
       "tags": [
         "chem"
-      ]
-    },
-    {
-      "title": "Barcelona 2-1 Manchester City: UEFA Champions League – as it happened - Al Jazeera",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOS1sQ18tOTNsR0JlX1pjTTZCVF9SSU9EbWhQUnpCWHR3a2Fyd09lM1l1Uk1wRHJ3cHJZandPQ2JuNXlNQjkzYTJib1Jsc0xOQkszRW0xMk1LZ2thQ2p3THgyeld6cGh3QXR0Mmk0cmtxbmJyZ25jc3FmbDE5eDZtS0RZQWNRc2tkSDNMNXVJS1ZJckRuOHV5UWt5Y1g0ZVExclHSAacBQVVfeXFMUHd2X0wxQXlqRHN1aG84bUZGeTRkTVg1UGYwbkdQRFhYSjhGUXdnd2JWdnFobkwyTXVLaklaSWtvVnFFamlhVVBmQmpwdHdnWl9ocmQ4V1RfNFhYVHZUc3VUeEJSSGlrRHVUMFptZmtMb3BDZWxicXQwZl95T3dnZmJ0Qk9LVnlLdWVCbzVaT1B1TUxCYkMxNzdJLTNkZm1fWXJYQ1ZmeVE?oc=5",
-      "date": "2026-12-08T08:00:00.000Z",
-      "summary": "Barcelona 2-1 Manchester City: UEFA Champions League – as it happened&nbsp;&nbsp;Al Jazeera",
-      "source": "Google News",
-      "tags": [
-        "football"
       ]
     }
   ]
